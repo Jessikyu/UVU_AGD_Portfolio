@@ -16,7 +16,7 @@ public class Goober_Spawner : MonoBehaviour
     [SerializeField][NonReorderable]WaveContent[] waves;
     int currentWave = 0;
     float spawnRange = 10;
-    public int goobersKilled;
+    public List <GameObject> currentGoober;
 
     void Start()
     {
@@ -25,7 +25,7 @@ public class Goober_Spawner : MonoBehaviour
 
     void Update()
     {
-        if(goobersKilled >= waves[currentWave].GetGooberSpawnList().Length)
+        if(currentGoober.Count == 0)
         {
             currentWave++;
             goobersKilled = 0;
@@ -37,8 +37,11 @@ public class Goober_Spawner : MonoBehaviour
     {
         for(int i=0; i<waves[currentWave].GetGooberSpawnList().Length; i++)
         {
+            GameObject newgoober = Instantiate(waves[currentWave].GetGooberSpawnList()[i], FindGooberSpawnPosition(), Quaternion.identity);
+            currentGoober.Add(newgoober);
 
-            Instantiate(waves[currentWave].GetGooberSpawnList()[i],FindGooberSpawnPosition(),Quaternion.identity);
+            Enemy enemy = newgoober.GetComponent<Enemy>();
+            EnemyHealth.SetSpawner(this);
         }
     }
     Vector3 FindGooberSpawnPosition()
