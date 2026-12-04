@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public class Goober_Spawner : MonoBehaviour
 {
@@ -16,11 +17,13 @@ public class Goober_Spawner : MonoBehaviour
     [SerializeField][NonReorderable]WaveContent[] waves;
     int currentWave = 0;
     float spawnRange = 10;
+    public EnemyHealth enemyHealth;
     public List <GameObject> currentGoober;
 
     void Start()
     {
-       SpawnGoobers();
+        enemyHealth = GetComponent<EnemyHealth>();
+        SpawnGoobers();
     }
 
     void Update()
@@ -28,7 +31,7 @@ public class Goober_Spawner : MonoBehaviour
         if(currentGoober.Count == 0)
         {
             currentWave++;
-            goobersKilled = 0;
+            //goobersKilled = 0;
             SpawnGoobers();
         }
     }
@@ -41,7 +44,7 @@ public class Goober_Spawner : MonoBehaviour
             currentGoober.Add(newgoober);
 
             Enemy enemy = newgoober.GetComponent<Enemy>();
-            EnemyHealth.SetSpawner(this);
+            enemyHealth.SetSpawner(this);
         }
     }
     Vector3 FindGooberSpawnPosition()
