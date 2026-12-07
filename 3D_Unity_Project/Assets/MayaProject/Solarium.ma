@@ -1,6 +1,6 @@
 //Maya ASCII 2025ff03 scene
 //Name: Solarium.ma
-//Last modified: Fri, Dec 04, 2026 06:21:08 PM
+//Last modified: Fri, Dec 04, 2026 07:09:27 PM
 //Codeset: UTF-8
 requires maya "2025ff03";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" -nodeType "aiImagerDenoiserOidn"
@@ -11,21 +11,21 @@ fileInfo "product" "Maya 2025";
 fileInfo "version" "2025";
 fileInfo "cutIdentifier" "202512041342-b90de33065";
 fileInfo "osv" "Mac OS X 20.6.2";
-fileInfo "UUID" "EBD8BD29-654A-742A-6565-DF9B2E364554";
+fileInfo "UUID" "EBCEDD36-5D48-F289-1CFC-7B9115B273E3";
 createNode transform -s -n "persp";
 	rename -uid "C6A95A26-A24B-1310-1411-C997FC89CAA1";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 2.4747174814702024 3.0279891144792312 -5.0566006521562361 ;
-	setAttr ".r" -type "double3" -20.738352728767705 1049.0000000022626 9.276353282442152e-16 ;
+	setAttr ".t" -type "double3" 9.6958914390720548 22.965909503929993 8.4865993875811121 ;
+	setAttr ".r" -type "double3" -55.53835272876983 1164.200000002159 -3.1473097385365969e-14 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "14B721F5-5F44-B0E9-F1DF-BF93D031D19D";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 3.2393887783370974;
+	setAttr ".coi" 29.995257599834741;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" -4.6689257621765137 1.7187967300415039 5.5523214340209961 ;
+	setAttr ".tp" -type "double3" 3.2302893400192261 1.7294265031814575 -8.0039339065551758 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "1AD5AE67-CF40-38E2-390D-3597E5910EA7";
@@ -20720,8 +20720,8 @@ createNode mesh -n "polySurfaceShape9" -p "Cigar_Box";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
 	rename -uid "ACD6BD32-3E4A-E1A4-6DB6-A49E19B7EFDC";
-	setAttr -s 9 ".lnk";
-	setAttr -s 9 ".slnk";
+	setAttr -s 13 ".lnk";
+	setAttr -s 13 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
 	rename -uid "8A1C832B-4C4F-7D81-1806-EB80A71BD1DB";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
@@ -20765,9 +20765,9 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n"
 		+ "            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n"
 		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n"
-		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
+		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
 		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
-		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1806\n            -height 1140\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
+		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1802\n            -height 1140\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n"
 		+ "            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n"
 		+ "            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n"
@@ -20791,8 +20791,8 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n"
 		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n"
 		+ "\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1806\\n    -height 1140\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1806\\n    -height 1140\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1802\\n    -height 1140\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1802\\n    -height 1140\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -21028,222 +21028,6 @@ createNode file -n "Solarium_Bench_standardSurface1_Roughness_1";
 	setAttr ".cs" -type "string" "sRGB";
 createNode place2dTexture -n "place2dTexture30";
 	rename -uid "BF3B279B-CA4A-EACF-2DA3-CB91D673A1E6";
-createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "E32CCC61-224B-DEC2-6402-29BB9BF4D2DD";
-	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" -3648.4424517894504 -4233.3400712440534 ;
-	setAttr ".tgi[0].vh" -type "double2" 2702.9234160485198 237.333703748494 ;
-	setAttr -s 70 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" -157.41276550292969;
-	setAttr ".tgi[0].ni[0].y" -871.35845947265625;
-	setAttr ".tgi[0].ni[0].nvs" 1923;
-	setAttr ".tgi[0].ni[1].x" -413.63226318359375;
-	setAttr ".tgi[0].ni[1].y" -337.80886840820312;
-	setAttr ".tgi[0].ni[1].nvs" 1923;
-	setAttr ".tgi[0].ni[2].x" 373.53958129882812;
-	setAttr ".tgi[0].ni[2].y" -728.50128173828125;
-	setAttr ".tgi[0].ni[2].nvs" 1923;
-	setAttr ".tgi[0].ni[3].x" -103.02171325683594;
-	setAttr ".tgi[0].ni[3].y" -1835.9630126953125;
-	setAttr ".tgi[0].ni[3].nvs" 1923;
-	setAttr ".tgi[0].ni[4].x" -174.15090942382812;
-	setAttr ".tgi[0].ni[4].y" -2179.57568359375;
-	setAttr ".tgi[0].ni[4].nvs" 1923;
-	setAttr ".tgi[0].ni[5].x" -889.90289306640625;
-	setAttr ".tgi[0].ni[5].y" -54.696369171142578;
-	setAttr ".tgi[0].ni[5].nvs" 2131;
-	setAttr ".tgi[0].ni[6].x" -1449.3580322265625;
-	setAttr ".tgi[0].ni[6].y" -1644.19482421875;
-	setAttr ".tgi[0].ni[6].nvs" 1923;
-	setAttr ".tgi[0].ni[7].x" -1378.2763671875;
-	setAttr ".tgi[0].ni[7].y" -990.43511962890625;
-	setAttr ".tgi[0].ni[7].nvs" 1923;
-	setAttr ".tgi[0].ni[8].x" -1439.4036865234375;
-	setAttr ".tgi[0].ni[8].y" -1364.71923828125;
-	setAttr ".tgi[0].ni[8].nvs" 1923;
-	setAttr ".tgi[0].ni[9].x" -1217.9752197265625;
-	setAttr ".tgi[0].ni[9].y" -1364.71923828125;
-	setAttr ".tgi[0].ni[9].nvs" 1923;
-	setAttr ".tgi[0].ni[10].x" -1379.8863525390625;
-	setAttr ".tgi[0].ni[10].y" -1148.6922607421875;
-	setAttr ".tgi[0].ni[10].nvs" 1923;
-	setAttr ".tgi[0].ni[11].x" -1229.5394287109375;
-	setAttr ".tgi[0].ni[11].y" -1788.9832763671875;
-	setAttr ".tgi[0].ni[11].nvs" 1923;
-	setAttr ".tgi[0].ni[12].x" -1437.646484375;
-	setAttr ".tgi[0].ni[12].y" -1506.140625;
-	setAttr ".tgi[0].ni[12].nvs" 1923;
-	setAttr ".tgi[0].ni[13].x" -671.88128662109375;
-	setAttr ".tgi[0].ni[13].y" -2336.249755859375;
-	setAttr ".tgi[0].ni[13].nvs" 1923;
-	setAttr ".tgi[0].ni[14].x" -664.2144775390625;
-	setAttr ".tgi[0].ni[14].y" -2605.650634765625;
-	setAttr ".tgi[0].ni[14].nvs" 1923;
-	setAttr ".tgi[0].ni[15].x" -205.31306457519531;
-	setAttr ".tgi[0].ni[15].y" -75.113632202148438;
-	setAttr ".tgi[0].ni[15].nvs" 1923;
-	setAttr ".tgi[0].ni[16].x" -887.1654052734375;
-	setAttr ".tgi[0].ni[16].y" -2189.908447265625;
-	setAttr ".tgi[0].ni[16].nvs" 1923;
-	setAttr ".tgi[0].ni[17].x" -665.73681640625;
-	setAttr ".tgi[0].ni[17].y" -2189.908447265625;
-	setAttr ".tgi[0].ni[17].nvs" 1923;
-	setAttr ".tgi[0].ni[18].x" -1169.0936279296875;
-	setAttr ".tgi[0].ni[18].y" -30.656049728393555;
-	setAttr ".tgi[0].ni[18].nvs" 1923;
-	setAttr ".tgi[0].ni[19].x" -197.32807922363281;
-	setAttr ".tgi[0].ni[19].y" -206.48902893066406;
-	setAttr ".tgi[0].ni[19].nvs" 1923;
-	setAttr ".tgi[0].ni[20].x" -885.64306640625;
-	setAttr ".tgi[0].ni[20].y" -2605.650634765625;
-	setAttr ".tgi[0].ni[20].nvs" 1923;
-	setAttr ".tgi[0].ni[21].x" -310.16461181640625;
-	setAttr ".tgi[0].ni[21].y" -1407.3916015625;
-	setAttr ".tgi[0].ni[21].nvs" 1923;
-	setAttr ".tgi[0].ni[22].x" -1156.847900390625;
-	setAttr ".tgi[0].ni[22].y" -990.43511962890625;
-	setAttr ".tgi[0].ni[22].nvs" 1923;
-	setAttr ".tgi[0].ni[23].x" -393.12704467773438;
-	setAttr ".tgi[0].ni[23].y" -1009.4536743164062;
-	setAttr ".tgi[0].ni[23].nvs" 1923;
-	setAttr ".tgi[0].ni[24].x" -1158.457763671875;
-	setAttr ".tgi[0].ni[24].y" -1148.6922607421875;
-	setAttr ".tgi[0].ni[24].nvs" 1923;
-	setAttr ".tgi[0].ni[25].x" -1145.1363525390625;
-	setAttr ".tgi[0].ni[25].y" -835.5450439453125;
-	setAttr ".tgi[0].ni[25].nvs" 1923;
-	setAttr ".tgi[0].ni[26].x" 133.53958129882812;
-	setAttr ".tgi[0].ni[26].y" -728.50128173828125;
-	setAttr ".tgi[0].ni[26].nvs" 2131;
-	setAttr ".tgi[0].ni[27].x" -1450.968017578125;
-	setAttr ".tgi[0].ni[27].y" -1788.9832763671875;
-	setAttr ".tgi[0].ni[27].nvs" 1923;
-	setAttr ".tgi[0].ni[28].x" -395.50802612304688;
-	setAttr ".tgi[0].ni[28].y" -714.215576171875;
-	setAttr ".tgi[0].ni[28].nvs" 1923;
-	setAttr ".tgi[0].ni[29].x" -674.69976806640625;
-	setAttr ".tgi[0].ni[29].y" -2475.939208984375;
-	setAttr ".tgi[0].ni[29].nvs" 1923;
-	setAttr ".tgi[0].ni[30].x" -858.61798095703125;
-	setAttr ".tgi[0].ni[30].y" -1354.61767578125;
-	setAttr ".tgi[0].ni[30].nvs" 2131;
-	setAttr ".tgi[0].ni[31].x" -88.736045837402344;
-	setAttr ".tgi[0].ni[31].y" -1407.3916015625;
-	setAttr ".tgi[0].ni[31].nvs" 1923;
-	setAttr ".tgi[0].ni[32].x" 388.16732788085938;
-	setAttr ".tgi[0].ni[32].y" -1405.1253662109375;
-	setAttr ".tgi[0].ni[32].nvs" 1923;
-	setAttr ".tgi[0].ni[33].x" 148.16732788085938;
-	setAttr ".tgi[0].ni[33].y" -1405.1253662109375;
-	setAttr ".tgi[0].ni[33].nvs" 2131;
-	setAttr ".tgi[0].ni[34].x" -1401.490234375;
-	setAttr ".tgi[0].ni[34].y" -180.77569580078125;
-	setAttr ".tgi[0].ni[34].nvs" 1923;
-	setAttr ".tgi[0].ni[35].x" -381.22225952148438;
-	setAttr ".tgi[0].ni[35].y" -1161.8345947265625;
-	setAttr ".tgi[0].ni[35].nvs" 1923;
-	setAttr ".tgi[0].ni[36].x" -1149.757080078125;
-	setAttr ".tgi[0].ni[36].y" -158.88905334472656;
-	setAttr ".tgi[0].ni[36].nvs" 1923;
-	setAttr ".tgi[0].ni[37].x" -159.79368591308594;
-	setAttr ".tgi[0].ni[37].y" -1161.8345947265625;
-	setAttr ".tgi[0].ni[37].nvs" 1923;
-	setAttr ".tgi[0].ni[38].x" -885.580810546875;
-	setAttr ".tgi[0].ni[38].y" -673.920654296875;
-	setAttr ".tgi[0].ni[38].nvs" 2131;
-	setAttr ".tgi[0].ni[39].x" -192.20368957519531;
-	setAttr ".tgi[0].ni[39].y" -337.80886840820312;
-	setAttr ".tgi[0].ni[39].nvs" 1923;
-	setAttr ".tgi[0].ni[40].x" -640.2073974609375;
-	setAttr ".tgi[0].ni[40].y" -673.920654296875;
-	setAttr ".tgi[0].ni[40].nvs" 1923;
-	setAttr ".tgi[0].ni[41].x" -1390.5220947265625;
-	setAttr ".tgi[0].ni[41].y" -30.656049728393555;
-	setAttr ".tgi[0].ni[41].nvs" 1923;
-	setAttr ".tgi[0].ni[42].x" -1370.079345703125;
-	setAttr ".tgi[0].ni[42].y" -655.40118408203125;
-	setAttr ".tgi[0].ni[42].nvs" 1923;
-	setAttr ".tgi[0].ni[43].x" -322.0693359375;
-	setAttr ".tgi[0].ni[43].y" -1695.48681640625;
-	setAttr ".tgi[0].ni[43].nvs" 1923;
-	setAttr ".tgi[0].ni[44].x" -317.30746459960938;
-	setAttr ".tgi[0].ni[44].y" -1552.6297607421875;
-	setAttr ".tgi[0].ni[44].nvs" 1923;
-	setAttr ".tgi[0].ni[45].x" -1419.14306640625;
-	setAttr ".tgi[0].ni[45].y" -344.65289306640625;
-	setAttr ".tgi[0].ni[45].nvs" 1923;
-	setAttr ".tgi[0].ni[46].x" -1216.2178955078125;
-	setAttr ".tgi[0].ni[46].y" -1506.140625;
-	setAttr ".tgi[0].ni[46].nvs" 1923;
-	setAttr ".tgi[0].ni[47].x" -169.31753540039062;
-	setAttr ".tgi[0].ni[47].y" -714.215576171875;
-	setAttr ".tgi[0].ni[47].nvs" 1923;
-	setAttr ".tgi[0].ni[48].x" -649.90289306640625;
-	setAttr ".tgi[0].ni[48].y" -54.696369171142578;
-	setAttr ".tgi[0].ni[48].nvs" 1923;
-	setAttr ".tgi[0].ni[49].x" 130.88589477539062;
-	setAttr ".tgi[0].ni[49].y" -104.3533935546875;
-	setAttr ".tgi[0].ni[49].nvs" 2131;
-	setAttr ".tgi[0].ni[50].x" -1148.6507568359375;
-	setAttr ".tgi[0].ni[50].y" -655.40118408203125;
-	setAttr ".tgi[0].ni[50].nvs" 1923;
-	setAttr ".tgi[0].ni[51].x" -100.64077758789062;
-	setAttr ".tgi[0].ni[51].y" -1695.48681640625;
-	setAttr ".tgi[0].ni[51].nvs" 1923;
-	setAttr ".tgi[0].ni[52].x" -1227.929443359375;
-	setAttr ".tgi[0].ni[52].y" -1644.19482421875;
-	setAttr ".tgi[0].ni[52].nvs" 1923;
-	setAttr ".tgi[0].ni[53].x" -95.878890991210938;
-	setAttr ".tgi[0].ni[53].y" -1552.6297607421875;
-	setAttr ".tgi[0].ni[53].nvs" 1923;
-	setAttr ".tgi[0].ni[54].x" -1208.921875;
-	setAttr ".tgi[0].ni[54].y" -479.6202392578125;
-	setAttr ".tgi[0].ni[54].nvs" 1923;
-	setAttr ".tgi[0].ni[55].x" -1393.3115234375;
-	setAttr ".tgi[0].ni[55].y" -471.20230102539062;
-	setAttr ".tgi[0].ni[55].nvs" 1923;
-	setAttr ".tgi[0].ni[56].x" -205.5987548828125;
-	setAttr ".tgi[0].ni[56].y" -475.863037109375;
-	setAttr ".tgi[0].ni[56].nvs" 1923;
-	setAttr ".tgi[0].ni[57].x" -893.309814453125;
-	setAttr ".tgi[0].ni[57].y" -2336.249755859375;
-	setAttr ".tgi[0].ni[57].nvs" 1923;
-	setAttr ".tgi[0].ni[58].x" -896.1282958984375;
-	setAttr ".tgi[0].ni[58].y" -2475.939208984375;
-	setAttr ".tgi[0].ni[58].nvs" 1923;
-	setAttr ".tgi[0].ni[59].x" -324.45028686523438;
-	setAttr ".tgi[0].ni[59].y" -1835.9630126953125;
-	setAttr ".tgi[0].ni[59].nvs" 1923;
-	setAttr ".tgi[0].ni[60].x" -1366.56494140625;
-	setAttr ".tgi[0].ni[60].y" -835.5450439453125;
-	setAttr ".tgi[0].ni[60].nvs" 1923;
-	setAttr ".tgi[0].ni[61].x" 401.19046020507812;
-	setAttr ".tgi[0].ni[61].y" -97.619041442871094;
-	setAttr ".tgi[0].ni[61].nvs" 1923;
-	setAttr ".tgi[0].ni[62].x" -584.94622802734375;
-	setAttr ".tgi[0].ni[62].y" -1364.71923828125;
-	setAttr ".tgi[0].ni[62].nvs" 1923;
-	setAttr ".tgi[0].ni[63].x" -378.84133911132812;
-	setAttr ".tgi[0].ni[63].y" -871.35845947265625;
-	setAttr ".tgi[0].ni[63].nvs" 1923;
-	setAttr ".tgi[0].ni[64].x" -414.15090942382812;
-	setAttr ".tgi[0].ni[64].y" -2179.57568359375;
-	setAttr ".tgi[0].ni[64].nvs" 2131;
-	setAttr ".tgi[0].ni[65].x" -171.69845581054688;
-	setAttr ".tgi[0].ni[65].y" -1009.4536743164062;
-	setAttr ".tgi[0].ni[65].nvs" 1923;
-	setAttr ".tgi[0].ni[66].x" -430.39450073242188;
-	setAttr ".tgi[0].ni[66].y" -462.39431762695312;
-	setAttr ".tgi[0].ni[66].nvs" 1923;
-	setAttr ".tgi[0].ni[67].x" -421.69085693359375;
-	setAttr ".tgi[0].ni[67].y" -103.734619140625;
-	setAttr ".tgi[0].ni[67].nvs" 1923;
-	setAttr ".tgi[0].ni[68].x" -1189.296630859375;
-	setAttr ".tgi[0].ni[68].y" -326.1334228515625;
-	setAttr ".tgi[0].ni[68].nvs" 1923;
-	setAttr ".tgi[0].ni[69].x" -418.75665283203125;
-	setAttr ".tgi[0].ni[69].y" -206.48902893066406;
-	setAttr ".tgi[0].ni[69].nvs" 1923;
 createNode groupId -n "groupId5";
 	rename -uid "D9109822-BA40-EECF-C699-ACA046143418";
 	setAttr ".ihi" 0;
@@ -21515,6 +21299,482 @@ createNode polyTweakUV -n "polyTweakUV7";
 		 0 -0.30560791 0 -0.30560791 0 -0.30560791 0 -0.30560791 0 -0.30560791 0 -0.30560791
 		 0 -0.56440818 0.42996353 -0.56440818 0.42996353 -0.56440818 0.42996353 -0.56440818
 		 0.42996353 -0.30560791 0 -0.096260309 0.023318999 -0.30560791 0 -0.096260309 0.023318999;
+createNode openPBRSurface -n "Solarium_Cup_Mat";
+	rename -uid "CC5D908B-5F4A-F015-FBB9-3DBFAEE26959";
+createNode shadingEngine -n "openPBRSurface8SG";
+	rename -uid "D242BC69-0D48-AAEC-23BA-F4A8B086EC5E";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo8";
+	rename -uid "6E8977AC-8348-B75B-7BFD-64AB5FF83DD1";
+createNode file -n "Solarium_Cup_standardSurface1_BaseColor_1";
+	rename -uid "AD2C7A2D-2341-85F7-586D-A98ECFDE3D28";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Cup_standardSurface1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture31";
+	rename -uid "4C975AAE-6447-2CA4-1861-0F936FD08D4D";
+createNode file -n "Solarium_Cup_standardSurface1_Normal_1";
+	rename -uid "BF0F8AF2-C74B-3DAA-44C3-91B996BC73C7";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Cup_standardSurface1_Normal.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture33";
+	rename -uid "092B55C9-5B4E-BA1C-A7D4-3FAAF6805930";
+createNode file -n "Solarium_Cup_standardSurface1_Roughness_1";
+	rename -uid "BB618997-3642-FB8F-515F-FF900449F42D";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Cup_standardSurface1_Roughness.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture34";
+	rename -uid "1C4F6836-DB4E-9945-742E-E19BA28F5AF1";
+createNode place2dTexture -n "place2dTexture32";
+	rename -uid "5C86D07C-5948-27BE-A2D4-68ABBCB815F1";
+createNode file -n "Solarium_Cup_standardSurface1_Metallic_1";
+	rename -uid "623EFCBA-9F4F-3BC8-7D0F-8DA4D512BA5A";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Cup_standardSurface1_Metallic.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode openPBRSurface -n "Solarium_Plate_Mat";
+	rename -uid "59204BDA-6B47-9D90-EF7C-19B480790231";
+createNode shadingEngine -n "openPBRSurface9SG";
+	rename -uid "6DAF75E0-034E-FBB9-0C60-D98891B5C95C";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo9";
+	rename -uid "1FBFCAA7-AC4F-A5DB-B49F-639F8B87CAA9";
+createNode file -n "Solarium_Plate_standardSurface1_BaseColor_1";
+	rename -uid "C2F569BB-C746-C6B1-EAD0-66AE4676E5C1";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Plate_standardSurface1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture35";
+	rename -uid "036B56BE-A444-F285-CA85-4D873676BBA2";
+createNode file -n "Solarium_Plate_standardSurface1_Metallic_1";
+	rename -uid "499D535B-B94C-325C-427E-EB8F3CD65834";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Plate_standardSurface1_Metallic.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture36";
+	rename -uid "404DB363-6F4B-4FF4-2D11-1BB0E6529C1D";
+createNode file -n "Solarium_Plate_standardSurface1_Normal_1";
+	rename -uid "6FC0E578-C34D-3042-3528-E5B6A51818B6";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Plate_standardSurface1_Normal.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture37";
+	rename -uid "0F660ACE-0647-B891-2996-9C911B094A17";
+createNode file -n "Solarium_Plate_standardSurface1_Roughness_1";
+	rename -uid "A8D56780-E742-C875-326D-E19400B88681";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture38";
+	rename -uid "289B61BE-1F4A-E69B-2681-DF90CE1317B1";
+createNode openPBRSurface -n "Solarium_Side_Table_Mat";
+	rename -uid "4D22A45C-8E40-3D38-C13C-4CBB182034A0";
+createNode shadingEngine -n "openPBRSurface10SG";
+	rename -uid "D8E363EC-6445-B0D7-ACC6-D88C43F9A178";
+	setAttr ".ihi" 0;
+	setAttr -s 3 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo10";
+	rename -uid "62222897-054C-53C9-F802-CCB2570C6149";
+createNode file -n "Solarium_Side_Table_standardSurface1_BaseColor_1";
+	rename -uid "94B52F9A-9347-136D-8A8C-E48E8D5EEB2A";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Side_Table_standardSurface1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture39";
+	rename -uid "96F37901-184C-4397-EB67-ABBF20DAAC4F";
+createNode file -n "Solarium_Side_Table_standardSurface1_Metallic_1";
+	rename -uid "FE4BC9CA-2B45-4346-7E94-8594A0FC4A97";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Side_Table_standardSurface1_Metallic.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture42";
+	rename -uid "AE953E01-4041-591B-F081-4F9F22CF826A";
+createNode file -n "Solarium_Side_Table_standardSurface1_Normal_1";
+	rename -uid "D4CCDF55-6F43-E2F3-8468-5CB4580F217D";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Side_Table_standardSurface1_Normal.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture43";
+	rename -uid "0701DCC9-B442-284D-894C-BC82815ECAE8";
+createNode place2dTexture -n "place2dTexture40";
+	rename -uid "8D7B229E-964E-BB55-4017-848287D6955E";
+createNode file -n "Solarium_Side_Table_standardSurface1_BaseMap_1";
+	rename -uid "1EEEFB7C-284B-AD2B-AB0E-BCB6FC7422D6";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Side_Table_standardSurface1_BaseMap.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode openPBRSurface -n "Solarium_Cigar_Box_Mat";
+	rename -uid "5A175EF1-3848-7A09-C23F-28B6EEDA0A11";
+createNode shadingEngine -n "openPBRSurface11SG";
+	rename -uid "F4D39515-9A4B-D5DC-44BD-51AFB7E888D6";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo11";
+	rename -uid "0655E460-8E43-73FF-FB76-A29D0BD21860";
+createNode file -n "Solarium_Cigar_Box_standardSurface1_BaseColor_1";
+	rename -uid "C62A702F-3D42-A62B-AEE5-4D8821869C9D";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Cigar_Box_standardSurface1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture44";
+	rename -uid "FB029AD5-9E44-DFC5-5EFE-5E9E1CE4105C";
+createNode file -n "Solarium_Cigar_Box_standardSurface1_Height_1";
+	rename -uid "90358A5B-3241-378F-2617-B1AFB1F231D3";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Cigar_Box_standardSurface1_Height.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture45";
+	rename -uid "839A7351-7041-70A8-D916-57808B1A117D";
+createNode file -n "Solarium_Cigar_Box_standardSurface1_Metallic_1";
+	rename -uid "750A6096-384A-1413-4D0F-D1AE75CF83A2";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Cigar_Box_standardSurface1_Metallic.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture46";
+	rename -uid "77D3C4A1-914E-794A-DFDA-F5B0496CCD47";
+createNode file -n "Solarium_Cigar_Box_standardSurface1_Normal_1";
+	rename -uid "E794142C-D346-AF60-4697-AEBEEE39D670";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Cigar_Box_standardSurface1_Normal.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture47";
+	rename -uid "3EB8272E-3B4C-B5DE-2D86-4E8570519277";
+createNode file -n "Solarium_Cigar_Box_standardSurface1_Roughness_1";
+	rename -uid "9DDFC004-EC45-5137-8A14-00BA97FBA35A";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Solarium_Textures/Solarium_Cigar_Box_standardSurface1_Roughness.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture48";
+	rename -uid "AC4CC434-8947-3F8C-6A4B-1B9AAE6FBBDC";
+createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
+	rename -uid "899E27DD-C84D-75CF-85D8-6385237EEFB7";
+	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
+	setAttr ".tgi[0].vl" -type "double2" -4064.8550493635462 -4111.6453355820504 ;
+	setAttr ".tgi[0].vh" -type "double2" -438.26955954717636 -1558.9218774371948 ;
+	setAttr -s 112 ".tgi[0].ni";
+	setAttr ".tgi[0].ni[0].x" -1393.3115234375;
+	setAttr ".tgi[0].ni[0].y" -471.20230102539062;
+	setAttr ".tgi[0].ni[0].nvs" 1923;
+	setAttr ".tgi[0].ni[1].x" -393.12704467773438;
+	setAttr ".tgi[0].ni[1].y" -1009.4536743164062;
+	setAttr ".tgi[0].ni[1].nvs" 1923;
+	setAttr ".tgi[0].ni[2].x" -414.15090942382812;
+	setAttr ".tgi[0].ni[2].y" -2179.57568359375;
+	setAttr ".tgi[0].ni[2].nvs" 2131;
+	setAttr ".tgi[0].ni[3].x" -2401.53271484375;
+	setAttr ".tgi[0].ni[3].y" -2423.663330078125;
+	setAttr ".tgi[0].ni[3].nvs" 1923;
+	setAttr ".tgi[0].ni[4].x" -1741.0479736328125;
+	setAttr ".tgi[0].ni[4].y" -2239.57275390625;
+	setAttr ".tgi[0].ni[4].nvs" 2131;
+	setAttr ".tgi[0].ni[5].x" 130.88589477539062;
+	setAttr ".tgi[0].ni[5].y" -104.3533935546875;
+	setAttr ".tgi[0].ni[5].nvs" 2131;
+	setAttr ".tgi[0].ni[6].x" -317.30746459960938;
+	setAttr ".tgi[0].ni[6].y" -1552.6297607421875;
+	setAttr ".tgi[0].ni[6].nvs" 1923;
+	setAttr ".tgi[0].ni[7].x" -1370.079345703125;
+	setAttr ".tgi[0].ni[7].y" -655.40118408203125;
+	setAttr ".tgi[0].ni[7].nvs" 1923;
+	setAttr ".tgi[0].ni[8].x" -1149.757080078125;
+	setAttr ".tgi[0].ni[8].y" -158.88905334472656;
+	setAttr ".tgi[0].ni[8].nvs" 1923;
+	setAttr ".tgi[0].ni[9].x" -889.90289306640625;
+	setAttr ".tgi[0].ni[9].y" -54.696369171142578;
+	setAttr ".tgi[0].ni[9].nvs" 2131;
+	setAttr ".tgi[0].ni[10].x" -1450.968017578125;
+	setAttr ".tgi[0].ni[10].y" -1788.9832763671875;
+	setAttr ".tgi[0].ni[10].nvs" 1923;
+	setAttr ".tgi[0].ni[11].x" -664.2144775390625;
+	setAttr ".tgi[0].ni[11].y" -2605.650634765625;
+	setAttr ".tgi[0].ni[11].nvs" 1923;
+	setAttr ".tgi[0].ni[12].x" -1189.296630859375;
+	setAttr ".tgi[0].ni[12].y" -326.1334228515625;
+	setAttr ".tgi[0].ni[12].nvs" 1923;
+	setAttr ".tgi[0].ni[13].x" -1208.921875;
+	setAttr ".tgi[0].ni[13].y" -479.6202392578125;
+	setAttr ".tgi[0].ni[13].nvs" 1923;
+	setAttr ".tgi[0].ni[14].x" -413.63226318359375;
+	setAttr ".tgi[0].ni[14].y" -337.80886840820312;
+	setAttr ".tgi[0].ni[14].nvs" 1923;
+	setAttr ".tgi[0].ni[15].x" -1439.4036865234375;
+	setAttr ".tgi[0].ni[15].y" -1364.71923828125;
+	setAttr ".tgi[0].ni[15].nvs" 1923;
+	setAttr ".tgi[0].ni[16].x" -1401.490234375;
+	setAttr ".tgi[0].ni[16].y" -180.77569580078125;
+	setAttr ".tgi[0].ni[16].nvs" 1923;
+	setAttr ".tgi[0].ni[17].x" -885.64306640625;
+	setAttr ".tgi[0].ni[17].y" -2605.650634765625;
+	setAttr ".tgi[0].ni[17].nvs" 1923;
+	setAttr ".tgi[0].ni[18].x" -674.69976806640625;
+	setAttr ".tgi[0].ni[18].y" -2475.939208984375;
+	setAttr ".tgi[0].ni[18].nvs" 1923;
+	setAttr ".tgi[0].ni[19].x" -1437.646484375;
+	setAttr ".tgi[0].ni[19].y" -1506.140625;
+	setAttr ".tgi[0].ni[19].nvs" 1923;
+	setAttr ".tgi[0].ni[20].x" -100.64077758789062;
+	setAttr ".tgi[0].ni[20].y" -1695.48681640625;
+	setAttr ".tgi[0].ni[20].nvs" 1923;
+	setAttr ".tgi[0].ni[21].x" -171.69845581054688;
+	setAttr ".tgi[0].ni[21].y" -1009.4536743164062;
+	setAttr ".tgi[0].ni[21].nvs" 1923;
+	setAttr ".tgi[0].ni[22].x" -1145.1363525390625;
+	setAttr ".tgi[0].ni[22].y" -835.5450439453125;
+	setAttr ".tgi[0].ni[22].nvs" 1923;
+	setAttr ".tgi[0].ni[23].x" -322.0693359375;
+	setAttr ".tgi[0].ni[23].y" -1695.48681640625;
+	setAttr ".tgi[0].ni[23].nvs" 1923;
+	setAttr ".tgi[0].ni[24].x" -887.1654052734375;
+	setAttr ".tgi[0].ni[24].y" -2189.908447265625;
+	setAttr ".tgi[0].ni[24].nvs" 1923;
+	setAttr ".tgi[0].ni[25].x" -665.73681640625;
+	setAttr ".tgi[0].ni[25].y" -2189.908447265625;
+	setAttr ".tgi[0].ni[25].nvs" 1923;
+	setAttr ".tgi[0].ni[26].x" -885.580810546875;
+	setAttr ".tgi[0].ni[26].y" -673.920654296875;
+	setAttr ".tgi[0].ni[26].nvs" 2131;
+	setAttr ".tgi[0].ni[27].x" -649.90289306640625;
+	setAttr ".tgi[0].ni[27].y" -54.696369171142578;
+	setAttr ".tgi[0].ni[27].nvs" 1923;
+	setAttr ".tgi[0].ni[28].x" -430.39450073242188;
+	setAttr ".tgi[0].ni[28].y" -462.39431762695312;
+	setAttr ".tgi[0].ni[28].nvs" 1923;
+	setAttr ".tgi[0].ni[29].x" -1216.2178955078125;
+	setAttr ".tgi[0].ni[29].y" -1506.140625;
+	setAttr ".tgi[0].ni[29].nvs" 1923;
+	setAttr ".tgi[0].ni[30].x" -1156.847900390625;
+	setAttr ".tgi[0].ni[30].y" -990.43511962890625;
+	setAttr ".tgi[0].ni[30].nvs" 1923;
+	setAttr ".tgi[0].ni[31].x" -421.69085693359375;
+	setAttr ".tgi[0].ni[31].y" -103.734619140625;
+	setAttr ".tgi[0].ni[31].nvs" 1923;
+	setAttr ".tgi[0].ni[32].x" -2173.86865234375;
+	setAttr ".tgi[0].ni[32].y" -2260.94873046875;
+	setAttr ".tgi[0].ni[32].nvs" 1923;
+	setAttr ".tgi[0].ni[33].x" -2547.41259765625;
+	setAttr ".tgi[0].ni[33].y" -1525.959716796875;
+	setAttr ".tgi[0].ni[33].nvs" 1923;
+	setAttr ".tgi[0].ni[34].x" -1501.0479736328125;
+	setAttr ".tgi[0].ni[34].y" -2239.57275390625;
+	setAttr ".tgi[0].ni[34].nvs" 1923;
+	setAttr ".tgi[0].ni[35].x" -2325.98388671875;
+	setAttr ".tgi[0].ni[35].y" -1525.959716796875;
+	setAttr ".tgi[0].ni[35].nvs" 1923;
+	setAttr ".tgi[0].ni[36].x" -2178.48095703125;
+	setAttr ".tgi[0].ni[36].y" -2111.251220703125;
+	setAttr ".tgi[0].ni[36].nvs" 1923;
+	setAttr ".tgi[0].ni[37].x" -2395.29736328125;
+	setAttr ".tgi[0].ni[37].y" -2260.94873046875;
+	setAttr ".tgi[0].ni[37].nvs" 1923;
+	setAttr ".tgi[0].ni[38].x" -2399.90966796875;
+	setAttr ".tgi[0].ni[38].y" -2111.251220703125;
+	setAttr ".tgi[0].ni[38].nvs" 1923;
+	setAttr ".tgi[0].ni[39].x" -205.5987548828125;
+	setAttr ".tgi[0].ni[39].y" -475.863037109375;
+	setAttr ".tgi[0].ni[39].nvs" 1923;
+	setAttr ".tgi[0].ni[40].x" -197.32807922363281;
+	setAttr ".tgi[0].ni[40].y" -206.48902893066406;
+	setAttr ".tgi[0].ni[40].nvs" 1923;
+	setAttr ".tgi[0].ni[41].x" -1419.14306640625;
+	setAttr ".tgi[0].ni[41].y" -344.65289306640625;
+	setAttr ".tgi[0].ni[41].nvs" 1923;
+	setAttr ".tgi[0].ni[42].x" -1378.2763671875;
+	setAttr ".tgi[0].ni[42].y" -990.43511962890625;
+	setAttr ".tgi[0].ni[42].nvs" 1923;
+	setAttr ".tgi[0].ni[43].x" -192.20368957519531;
+	setAttr ".tgi[0].ni[43].y" -337.80886840820312;
+	setAttr ".tgi[0].ni[43].nvs" 1923;
+	setAttr ".tgi[0].ni[44].x" -1379.8863525390625;
+	setAttr ".tgi[0].ni[44].y" -1148.6922607421875;
+	setAttr ".tgi[0].ni[44].nvs" 1923;
+	setAttr ".tgi[0].ni[45].x" 388.16732788085938;
+	setAttr ".tgi[0].ni[45].y" -1405.1253662109375;
+	setAttr ".tgi[0].ni[45].nvs" 1923;
+	setAttr ".tgi[0].ni[46].x" 148.16732788085938;
+	setAttr ".tgi[0].ni[46].y" -1405.1253662109375;
+	setAttr ".tgi[0].ni[46].nvs" 2131;
+	setAttr ".tgi[0].ni[47].x" -95.878890991210938;
+	setAttr ".tgi[0].ni[47].y" -1552.6297607421875;
+	setAttr ".tgi[0].ni[47].nvs" 1923;
+	setAttr ".tgi[0].ni[48].x" -159.79368591308594;
+	setAttr ".tgi[0].ni[48].y" -1161.8345947265625;
+	setAttr ".tgi[0].ni[48].nvs" 1923;
+	setAttr ".tgi[0].ni[49].x" -1158.457763671875;
+	setAttr ".tgi[0].ni[49].y" -1148.6922607421875;
+	setAttr ".tgi[0].ni[49].nvs" 1923;
+	setAttr ".tgi[0].ni[50].x" -1227.929443359375;
+	setAttr ".tgi[0].ni[50].y" -1644.19482421875;
+	setAttr ".tgi[0].ni[50].nvs" 1923;
+	setAttr ".tgi[0].ni[51].x" -157.41276550292969;
+	setAttr ".tgi[0].ni[51].y" -871.35845947265625;
+	setAttr ".tgi[0].ni[51].nvs" 1923;
+	setAttr ".tgi[0].ni[52].x" -418.75665283203125;
+	setAttr ".tgi[0].ni[52].y" -206.48902893066406;
+	setAttr ".tgi[0].ni[52].nvs" 1923;
+	setAttr ".tgi[0].ni[53].x" -640.2073974609375;
+	setAttr ".tgi[0].ni[53].y" -673.920654296875;
+	setAttr ".tgi[0].ni[53].nvs" 1923;
+	setAttr ".tgi[0].ni[54].x" 133.53958129882812;
+	setAttr ".tgi[0].ni[54].y" -728.50128173828125;
+	setAttr ".tgi[0].ni[54].nvs" 2131;
+	setAttr ".tgi[0].ni[55].x" -858.61798095703125;
+	setAttr ".tgi[0].ni[55].y" -1354.61767578125;
+	setAttr ".tgi[0].ni[55].nvs" 2131;
+	setAttr ".tgi[0].ni[56].x" -896.1282958984375;
+	setAttr ".tgi[0].ni[56].y" -2475.939208984375;
+	setAttr ".tgi[0].ni[56].nvs" 1923;
+	setAttr ".tgi[0].ni[57].x" -310.16461181640625;
+	setAttr ".tgi[0].ni[57].y" -1407.3916015625;
+	setAttr ".tgi[0].ni[57].nvs" 1923;
+	setAttr ".tgi[0].ni[58].x" 373.53958129882812;
+	setAttr ".tgi[0].ni[58].y" -728.50128173828125;
+	setAttr ".tgi[0].ni[58].nvs" 1923;
+	setAttr ".tgi[0].ni[59].x" -88.736045837402344;
+	setAttr ".tgi[0].ni[59].y" -1407.3916015625;
+	setAttr ".tgi[0].ni[59].nvs" 1923;
+	setAttr ".tgi[0].ni[60].x" -1449.3580322265625;
+	setAttr ".tgi[0].ni[60].y" -1644.19482421875;
+	setAttr ".tgi[0].ni[60].nvs" 1923;
+	setAttr ".tgi[0].ni[61].x" -395.50802612304688;
+	setAttr ".tgi[0].ni[61].y" -714.215576171875;
+	setAttr ".tgi[0].ni[61].nvs" 1923;
+	setAttr ".tgi[0].ni[62].x" -205.31306457519531;
+	setAttr ".tgi[0].ni[62].y" -75.113632202148438;
+	setAttr ".tgi[0].ni[62].nvs" 1923;
+	setAttr ".tgi[0].ni[63].x" -174.15090942382812;
+	setAttr ".tgi[0].ni[63].y" -2179.57568359375;
+	setAttr ".tgi[0].ni[63].nvs" 1923;
+	setAttr ".tgi[0].ni[64].x" -381.22225952148438;
+	setAttr ".tgi[0].ni[64].y" -1161.8345947265625;
+	setAttr ".tgi[0].ni[64].nvs" 1923;
+	setAttr ".tgi[0].ni[65].x" -169.31753540039062;
+	setAttr ".tgi[0].ni[65].y" -714.215576171875;
+	setAttr ".tgi[0].ni[65].nvs" 1923;
+	setAttr ".tgi[0].ni[66].x" -1390.5220947265625;
+	setAttr ".tgi[0].ni[66].y" -30.656049728393555;
+	setAttr ".tgi[0].ni[66].nvs" 1923;
+	setAttr ".tgi[0].ni[67].x" -1217.9752197265625;
+	setAttr ".tgi[0].ni[67].y" -1364.71923828125;
+	setAttr ".tgi[0].ni[67].nvs" 1923;
+	setAttr ".tgi[0].ni[68].x" -103.02171325683594;
+	setAttr ".tgi[0].ni[68].y" -1835.9630126953125;
+	setAttr ".tgi[0].ni[68].nvs" 1923;
+	setAttr ".tgi[0].ni[69].x" -378.84133911132812;
+	setAttr ".tgi[0].ni[69].y" -871.35845947265625;
+	setAttr ".tgi[0].ni[69].nvs" 1923;
+	setAttr ".tgi[0].ni[70].x" -1229.5394287109375;
+	setAttr ".tgi[0].ni[70].y" -1788.9832763671875;
+	setAttr ".tgi[0].ni[70].nvs" 1923;
+	setAttr ".tgi[0].ni[71].x" 401.19046020507812;
+	setAttr ".tgi[0].ni[71].y" -97.619041442871094;
+	setAttr ".tgi[0].ni[71].nvs" 1923;
+	setAttr ".tgi[0].ni[72].x" -584.94622802734375;
+	setAttr ".tgi[0].ni[72].y" -1364.71923828125;
+	setAttr ".tgi[0].ni[72].nvs" 1923;
+	setAttr ".tgi[0].ni[73].x" -324.45028686523438;
+	setAttr ".tgi[0].ni[73].y" -1835.9630126953125;
+	setAttr ".tgi[0].ni[73].nvs" 1923;
+	setAttr ".tgi[0].ni[74].x" -1868.78369140625;
+	setAttr ".tgi[0].ni[74].y" -682.8231201171875;
+	setAttr ".tgi[0].ni[74].nvs" 2131;
+	setAttr ".tgi[0].ni[75].x" -2394.356689453125;
+	setAttr ".tgi[0].ni[75].y" -2570.935791015625;
+	setAttr ".tgi[0].ni[75].nvs" 1923;
+	setAttr ".tgi[0].ni[76].x" -1613.44287109375;
+	setAttr ".tgi[0].ni[76].y" -685.89129638671875;
+	setAttr ".tgi[0].ni[76].nvs" 1923;
+	setAttr ".tgi[0].ni[77].x" -2532.9970703125;
+	setAttr ".tgi[0].ni[77].y" -934.03045654296875;
+	setAttr ".tgi[0].ni[77].nvs" 1923;
+	setAttr ".tgi[0].ni[78].x" -2297.267333984375;
+	setAttr ".tgi[0].ni[78].y" -802.098876953125;
+	setAttr ".tgi[0].ni[78].nvs" 1923;
+	setAttr ".tgi[0].ni[79].x" -2497.21875;
+	setAttr ".tgi[0].ni[79].y" -805.16705322265625;
+	setAttr ".tgi[0].ni[79].nvs" 1923;
+	setAttr ".tgi[0].ni[80].x" -2279.89794921875;
+	setAttr ".tgi[0].ni[80].y" -648.69000244140625;
+	setAttr ".tgi[0].ni[80].nvs" 1923;
+	setAttr ".tgi[0].ni[81].x" -2507.462890625;
+	setAttr ".tgi[0].ni[81].y" -660.96270751953125;
+	setAttr ".tgi[0].ni[81].nvs" 1923;
+	setAttr ".tgi[0].ni[82].x" -2180.10400390625;
+	setAttr ".tgi[0].ni[82].y" -2423.663330078125;
+	setAttr ".tgi[0].ni[82].nvs" 1923;
+	setAttr ".tgi[0].ni[83].x" -2190.297607421875;
+	setAttr ".tgi[0].ni[83].y" -2709.00390625;
+	setAttr ".tgi[0].ni[83].nvs" 1923;
+	setAttr ".tgi[0].ni[84].x" -2172.927978515625;
+	setAttr ".tgi[0].ni[84].y" -2570.935791015625;
+	setAttr ".tgi[0].ni[84].nvs" 1923;
+	setAttr ".tgi[0].ni[85].x" -2411.72607421875;
+	setAttr ".tgi[0].ni[85].y" -2709.00390625;
+	setAttr ".tgi[0].ni[85].nvs" 1923;
+	setAttr ".tgi[0].ni[86].x" -1697.4022216796875;
+	setAttr ".tgi[0].ni[86].y" -1374.8216552734375;
+	setAttr ".tgi[0].ni[86].nvs" 1923;
+	setAttr ".tgi[0].ni[87].x" -2304.392578125;
+	setAttr ".tgi[0].ni[87].y" -1069.0302734375;
+	setAttr ".tgi[0].ni[87].nvs" 1923;
+	setAttr ".tgi[0].ni[88].x" -2334.59814453125;
+	setAttr ".tgi[0].ni[88].y" -1698.2666015625;
+	setAttr ".tgi[0].ni[88].nvs" 1923;
+	setAttr ".tgi[0].ni[89].x" -1935.232666015625;
+	setAttr ".tgi[0].ni[89].y" -1376.9910888671875;
+	setAttr ".tgi[0].ni[89].nvs" 2131;
+	setAttr ".tgi[0].ni[90].x" -2276.59033203125;
+	setAttr ".tgi[0].ni[90].y" -133.25265502929688;
+	setAttr ".tgi[0].ni[90].nvs" 1923;
+	setAttr ".tgi[0].ni[91].x" -2498.018798828125;
+	setAttr ".tgi[0].ni[91].y" -133.25265502929688;
+	setAttr ".tgi[0].ni[91].nvs" 1923;
+	setAttr ".tgi[0].ni[92].x" -2536.578125;
+	setAttr ".tgi[0].ni[92].y" -1836.3345947265625;
+	setAttr ".tgi[0].ni[92].nvs" 1923;
+	setAttr ".tgi[0].ni[93].x" -2315.1494140625;
+	setAttr ".tgi[0].ni[93].y" -1836.3345947265625;
+	setAttr ".tgi[0].ni[93].nvs" 1923;
+	setAttr ".tgi[0].ni[94].x" -2556.02685546875;
+	setAttr ".tgi[0].ni[94].y" -1698.2666015625;
+	setAttr ".tgi[0].ni[94].nvs" 1923;
+	setAttr ".tgi[0].ni[95].x" -1366.56494140625;
+	setAttr ".tgi[0].ni[95].y" -835.5450439453125;
+	setAttr ".tgi[0].ni[95].nvs" 1923;
+	setAttr ".tgi[0].ni[96].x" -893.309814453125;
+	setAttr ".tgi[0].ni[96].y" -2336.249755859375;
+	setAttr ".tgi[0].ni[96].nvs" 1923;
+	setAttr ".tgi[0].ni[97].x" -1169.0936279296875;
+	setAttr ".tgi[0].ni[97].y" -30.656049728393555;
+	setAttr ".tgi[0].ni[97].nvs" 1923;
+	setAttr ".tgi[0].ni[98].x" -671.88128662109375;
+	setAttr ".tgi[0].ni[98].y" -2336.249755859375;
+	setAttr ".tgi[0].ni[98].nvs" 1923;
+	setAttr ".tgi[0].ni[99].x" -2571.94482421875;
+	setAttr ".tgi[0].ni[99].y" -1406.8909912109375;
+	setAttr ".tgi[0].ni[99].nvs" 1923;
+	setAttr ".tgi[0].ni[100].x" -1620.1083984375;
+	setAttr ".tgi[0].ni[100].y" -4.065342903137207;
+	setAttr ".tgi[0].ni[100].nvs" 1923;
+	setAttr ".tgi[0].ni[101].x" -1860.1083984375;
+	setAttr ".tgi[0].ni[101].y" -4.065342903137207;
+	setAttr ".tgi[0].ni[101].nvs" 2131;
+	setAttr ".tgi[0].ni[102].x" -2302.78662109375;
+	setAttr ".tgi[0].ni[102].y" -1402.552001953125;
+	setAttr ".tgi[0].ni[102].nvs" 1939;
+	setAttr ".tgi[0].ni[103].x" -2525.821044921875;
+	setAttr ".tgi[0].ni[103].y" -1069.0302734375;
+	setAttr ".tgi[0].ni[103].nvs" 1923;
+	setAttr ".tgi[0].ni[104].x" -2289.851806640625;
+	setAttr ".tgi[0].ni[104].y" -424.7294921875;
+	setAttr ".tgi[0].ni[104].nvs" 1923;
+	setAttr ".tgi[0].ni[105].x" -2511.280517578125;
+	setAttr ".tgi[0].ni[105].y" -424.7294921875;
+	setAttr ".tgi[0].ni[105].nvs" 1923;
+	setAttr ".tgi[0].ni[106].x" -2297.02783203125;
+	setAttr ".tgi[0].ni[106].y" -274.3887939453125;
+	setAttr ".tgi[0].ni[106].nvs" 1923;
+	setAttr ".tgi[0].ni[107].x" -2518.45654296875;
+	setAttr ".tgi[0].ni[107].y" -274.3887939453125;
+	setAttr ".tgi[0].ni[107].nvs" 1923;
+	setAttr ".tgi[0].ni[108].x" -2256.152587890625;
+	setAttr ".tgi[0].ni[108].y" 23.224388122558594;
+	setAttr ".tgi[0].ni[108].nvs" 1923;
+	setAttr ".tgi[0].ni[109].x" -2477.581298828125;
+	setAttr ".tgi[0].ni[109].y" 23.224388122558594;
+	setAttr ".tgi[0].ni[109].nvs" 1923;
+	setAttr ".tgi[0].ni[110].x" -1148.6507568359375;
+	setAttr ".tgi[0].ni[110].y" -655.40118408203125;
+	setAttr ".tgi[0].ni[110].nvs" 1923;
+	setAttr ".tgi[0].ni[111].x" -2311.568603515625;
+	setAttr ".tgi[0].ni[111].y" -934.03045654296875;
+	setAttr ".tgi[0].ni[111].nvs" 1923;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -21534,7 +21794,7 @@ select -ne :renderPartition;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 9 ".st";
+	setAttr -s 13 ".st";
 	setAttr -cb on ".an";
 	setAttr -cb on ".pt";
 select -ne :renderGlobalsList1;
@@ -21547,7 +21807,7 @@ select -ne :defaultShaderList1;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 12 ".s";
+	setAttr -s 16 ".s";
 select -ne :postProcessList1;
 	setAttr -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -21555,10 +21815,10 @@ select -ne :postProcessList1;
 	setAttr -cb on ".bnm";
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
-	setAttr -s 28 ".u";
+	setAttr -s 45 ".u";
 select -ne :defaultRenderingList1;
 select -ne :defaultTextureList1;
-	setAttr -s 28 ".tx";
+	setAttr -s 45 ".tx";
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
@@ -21567,7 +21827,6 @@ select -ne :initialShadingGroup;
 	setAttr -cb on ".ihi";
 	setAttr -av -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 6 ".dsm";
 	setAttr -k on ".mwc";
 	setAttr -cb on ".an";
 	setAttr -cb on ".il";
@@ -21653,6 +21912,10 @@ relationship "link" ":lightLinker1" "openPBRSurface4SG.message" ":defaultLightSe
 relationship "link" ":lightLinker1" "openPBRSurface5SG.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "openPBRSurface6SG.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "openPBRSurface7SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "openPBRSurface8SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "openPBRSurface9SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "openPBRSurface10SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "openPBRSurface11SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "openPBRSurface1SG.message" ":defaultLightSet.message";
@@ -21662,6 +21925,10 @@ relationship "shadowLink" ":lightLinker1" "openPBRSurface4SG.message" ":defaultL
 relationship "shadowLink" ":lightLinker1" "openPBRSurface5SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "openPBRSurface6SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "openPBRSurface7SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "openPBRSurface8SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "openPBRSurface9SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "openPBRSurface10SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "openPBRSurface11SG.message" ":defaultLightSet.message";
 connectAttr "layerManager.dli[0]" "defaultLayer.id";
 connectAttr "renderLayerManager.rlmi[0]" "defaultRenderLayer.rlid";
 connectAttr ":defaultArnoldDenoiser.msg" ":defaultArnoldRenderOptions.imagers" -na
@@ -22904,146 +23171,6 @@ connectAttr "place2dTexture30.o" "Solarium_Bench_standardSurface1_Roughness_1.uv
 		;
 connectAttr "place2dTexture30.ofs" "Solarium_Bench_standardSurface1_Roughness_1.fs"
 		;
-connectAttr "Solarium_Table_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
-		;
-connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
-		;
-connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
-		;
-connectAttr "Solarium_Chair_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
-		;
-connectAttr "openPBRSurface7SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
-		;
-connectAttr "Solarium_Plant_Pot_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
-		;
-connectAttr "place2dTexture21.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
-		;
-connectAttr "place2dTexture13.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
-		;
-connectAttr "place2dTexture19.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
-		;
-connectAttr "Solarium_Floor_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
-		;
-connectAttr "place2dTexture14.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
-		;
-connectAttr "Solarium_Floor_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
-		;
-connectAttr "place2dTexture20.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
-		;
-connectAttr "Solarium_Bench_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
-		;
-connectAttr "Solarium_Bench_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
-		;
-connectAttr "Solarium_Walls_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
-		;
-connectAttr "place2dTexture27.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
-		;
-connectAttr "Solarium_Bench_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
-		;
-connectAttr "Solarium_Plant_Pot_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
-		;
-connectAttr "Solarium_Walls_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
-		;
-connectAttr "place2dTexture30.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
-		;
-connectAttr "place2dTexture23.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
-		;
-connectAttr "Solarium_Plant_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
-		;
-connectAttr "place2dTexture8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
-		;
-connectAttr "Solarium_Plant_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[24].dn"
-		;
-connectAttr "Solarium_Plant_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[25].dn"
-		;
-connectAttr "Solarium_Table_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[26].dn"
-		;
-connectAttr "place2dTexture22.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[27].dn"
-		;
-connectAttr "place2dTexture6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[28].dn"
-		;
-connectAttr "Solarium_Bench_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[29].dn"
-		;
-connectAttr "Solarium_Floor_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[30].dn"
-		;
-connectAttr "Solarium_Chair_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[31].dn"
-		;
-connectAttr "openPBRSurface5SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[32].dn"
-		;
-connectAttr "Solarium_Chair_Mat1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[33].dn"
-		;
-connectAttr "place2dTexture16.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[34].dn"
-		;
-connectAttr "place2dTexture9.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[35].dn"
-		;
-connectAttr "Solarium_Plant_Pot_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[36].dn"
-		;
-connectAttr "Solarium_Table_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[37].dn"
-		;
-connectAttr "Solarium_Plant_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[38].dn"
-		;
-connectAttr "Solarium_Walls_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[39].dn"
-		;
-connectAttr "openPBRSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[40].dn"
-		;
-connectAttr "place2dTexture15.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[41].dn"
-		;
-connectAttr "place2dTexture10.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[42].dn"
-		;
-connectAttr "place2dTexture25.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[43].dn"
-		;
-connectAttr "place2dTexture24.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[44].dn"
-		;
-connectAttr "place2dTexture17.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[45].dn"
-		;
-connectAttr "Solarium_Floor_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[46].dn"
-		;
-connectAttr "Solarium_Table_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[47].dn"
-		;
-connectAttr "openPBRSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[48].dn"
-		;
-connectAttr "Solarium_Walls_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[49].dn"
-		;
-connectAttr "Solarium_Plant_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[50].dn"
-		;
-connectAttr "Solarium_Chair_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[51].dn"
-		;
-connectAttr "Solarium_Floor_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[52].dn"
-		;
-connectAttr "Solarium_Chair_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[53].dn"
-		;
-connectAttr "Solarium_Plant_Pot_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[54].dn"
-		;
-connectAttr "place2dTexture18.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[55].dn"
-		;
-connectAttr "Solarium_Walls_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[56].dn"
-		;
-connectAttr "place2dTexture28.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[57].dn"
-		;
-connectAttr "place2dTexture29.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[58].dn"
-		;
-connectAttr "place2dTexture26.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[59].dn"
-		;
-connectAttr "place2dTexture12.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[60].dn"
-		;
-connectAttr "openPBRSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[61].dn"
-		;
-connectAttr "openPBRSurface6SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[62].dn"
-		;
-connectAttr "place2dTexture7.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[63].dn"
-		;
-connectAttr "Solarium_Bench_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[64].dn"
-		;
-connectAttr "Solarium_Table_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[65].dn"
-		;
-connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[66].dn"
-		;
-connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[67].dn"
-		;
-connectAttr "Solarium_Plant_Pot_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[68].dn"
-		;
-connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[69].dn"
-		;
 connectAttr "polySurfaceShape4.o" "polyAutoProj1.ip";
 connectAttr "PlateShape.wm" "polyAutoProj1.mp";
 connectAttr "polySurfaceShape5.o" "polyAutoProj2.ip";
@@ -23071,6 +23198,979 @@ connectAttr "polyTweakUV6.out" "polyMapSewMove5.ip";
 connectAttr "polyMapSewMove5.out" "polyMapSewMove6.ip";
 connectAttr "polyMapSewMove6.out" "polyMapSewMove7.ip";
 connectAttr "polyMapSewMove7.out" "polyTweakUV7.ip";
+connectAttr "Solarium_Cup_standardSurface1_Roughness_1.oa" "Solarium_Cup_Mat.sr"
+		;
+connectAttr "Solarium_Cup_standardSurface1_Normal_1.oc" "Solarium_Cup_Mat.n";
+connectAttr "Solarium_Cup_standardSurface1_Metallic_1.oa" "Solarium_Cup_Mat.m";
+connectAttr "Solarium_Cup_standardSurface1_BaseColor_1.oc" "Solarium_Cup_Mat.bc"
+		;
+connectAttr "Solarium_Cup_Mat.oc" "openPBRSurface8SG.ss";
+connectAttr "CupShape.iog" "openPBRSurface8SG.dsm" -na;
+connectAttr "openPBRSurface8SG.msg" "materialInfo8.sg";
+connectAttr "Solarium_Cup_Mat.msg" "materialInfo8.m";
+connectAttr "Solarium_Cup_standardSurface1_BaseColor_1.msg" "materialInfo8.t" -na
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Cup_standardSurface1_BaseColor_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Cup_standardSurface1_BaseColor_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Cup_standardSurface1_BaseColor_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Cup_standardSurface1_BaseColor_1.ws"
+		;
+connectAttr "place2dTexture31.c" "Solarium_Cup_standardSurface1_BaseColor_1.c";
+connectAttr "place2dTexture31.tf" "Solarium_Cup_standardSurface1_BaseColor_1.tf"
+		;
+connectAttr "place2dTexture31.rf" "Solarium_Cup_standardSurface1_BaseColor_1.rf"
+		;
+connectAttr "place2dTexture31.mu" "Solarium_Cup_standardSurface1_BaseColor_1.mu"
+		;
+connectAttr "place2dTexture31.mv" "Solarium_Cup_standardSurface1_BaseColor_1.mv"
+		;
+connectAttr "place2dTexture31.s" "Solarium_Cup_standardSurface1_BaseColor_1.s";
+connectAttr "place2dTexture31.wu" "Solarium_Cup_standardSurface1_BaseColor_1.wu"
+		;
+connectAttr "place2dTexture31.wv" "Solarium_Cup_standardSurface1_BaseColor_1.wv"
+		;
+connectAttr "place2dTexture31.re" "Solarium_Cup_standardSurface1_BaseColor_1.re"
+		;
+connectAttr "place2dTexture31.of" "Solarium_Cup_standardSurface1_BaseColor_1.of"
+		;
+connectAttr "place2dTexture31.r" "Solarium_Cup_standardSurface1_BaseColor_1.ro";
+connectAttr "place2dTexture31.n" "Solarium_Cup_standardSurface1_BaseColor_1.n";
+connectAttr "place2dTexture31.vt1" "Solarium_Cup_standardSurface1_BaseColor_1.vt1"
+		;
+connectAttr "place2dTexture31.vt2" "Solarium_Cup_standardSurface1_BaseColor_1.vt2"
+		;
+connectAttr "place2dTexture31.vt3" "Solarium_Cup_standardSurface1_BaseColor_1.vt3"
+		;
+connectAttr "place2dTexture31.vc1" "Solarium_Cup_standardSurface1_BaseColor_1.vc1"
+		;
+connectAttr "place2dTexture31.o" "Solarium_Cup_standardSurface1_BaseColor_1.uv";
+connectAttr "place2dTexture31.ofs" "Solarium_Cup_standardSurface1_BaseColor_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Cup_standardSurface1_Normal_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Cup_standardSurface1_Normal_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Cup_standardSurface1_Normal_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Cup_standardSurface1_Normal_1.ws"
+		;
+connectAttr "place2dTexture33.c" "Solarium_Cup_standardSurface1_Normal_1.c";
+connectAttr "place2dTexture33.tf" "Solarium_Cup_standardSurface1_Normal_1.tf";
+connectAttr "place2dTexture33.rf" "Solarium_Cup_standardSurface1_Normal_1.rf";
+connectAttr "place2dTexture33.mu" "Solarium_Cup_standardSurface1_Normal_1.mu";
+connectAttr "place2dTexture33.mv" "Solarium_Cup_standardSurface1_Normal_1.mv";
+connectAttr "place2dTexture33.s" "Solarium_Cup_standardSurface1_Normal_1.s";
+connectAttr "place2dTexture33.wu" "Solarium_Cup_standardSurface1_Normal_1.wu";
+connectAttr "place2dTexture33.wv" "Solarium_Cup_standardSurface1_Normal_1.wv";
+connectAttr "place2dTexture33.re" "Solarium_Cup_standardSurface1_Normal_1.re";
+connectAttr "place2dTexture33.of" "Solarium_Cup_standardSurface1_Normal_1.of";
+connectAttr "place2dTexture33.r" "Solarium_Cup_standardSurface1_Normal_1.ro";
+connectAttr "place2dTexture33.n" "Solarium_Cup_standardSurface1_Normal_1.n";
+connectAttr "place2dTexture33.vt1" "Solarium_Cup_standardSurface1_Normal_1.vt1";
+connectAttr "place2dTexture33.vt2" "Solarium_Cup_standardSurface1_Normal_1.vt2";
+connectAttr "place2dTexture33.vt3" "Solarium_Cup_standardSurface1_Normal_1.vt3";
+connectAttr "place2dTexture33.vc1" "Solarium_Cup_standardSurface1_Normal_1.vc1";
+connectAttr "place2dTexture33.o" "Solarium_Cup_standardSurface1_Normal_1.uv";
+connectAttr "place2dTexture33.ofs" "Solarium_Cup_standardSurface1_Normal_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Cup_standardSurface1_Roughness_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Cup_standardSurface1_Roughness_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Cup_standardSurface1_Roughness_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Cup_standardSurface1_Roughness_1.ws"
+		;
+connectAttr "place2dTexture34.c" "Solarium_Cup_standardSurface1_Roughness_1.c";
+connectAttr "place2dTexture34.tf" "Solarium_Cup_standardSurface1_Roughness_1.tf"
+		;
+connectAttr "place2dTexture34.rf" "Solarium_Cup_standardSurface1_Roughness_1.rf"
+		;
+connectAttr "place2dTexture34.mu" "Solarium_Cup_standardSurface1_Roughness_1.mu"
+		;
+connectAttr "place2dTexture34.mv" "Solarium_Cup_standardSurface1_Roughness_1.mv"
+		;
+connectAttr "place2dTexture34.s" "Solarium_Cup_standardSurface1_Roughness_1.s";
+connectAttr "place2dTexture34.wu" "Solarium_Cup_standardSurface1_Roughness_1.wu"
+		;
+connectAttr "place2dTexture34.wv" "Solarium_Cup_standardSurface1_Roughness_1.wv"
+		;
+connectAttr "place2dTexture34.re" "Solarium_Cup_standardSurface1_Roughness_1.re"
+		;
+connectAttr "place2dTexture34.of" "Solarium_Cup_standardSurface1_Roughness_1.of"
+		;
+connectAttr "place2dTexture34.r" "Solarium_Cup_standardSurface1_Roughness_1.ro";
+connectAttr "place2dTexture34.n" "Solarium_Cup_standardSurface1_Roughness_1.n";
+connectAttr "place2dTexture34.vt1" "Solarium_Cup_standardSurface1_Roughness_1.vt1"
+		;
+connectAttr "place2dTexture34.vt2" "Solarium_Cup_standardSurface1_Roughness_1.vt2"
+		;
+connectAttr "place2dTexture34.vt3" "Solarium_Cup_standardSurface1_Roughness_1.vt3"
+		;
+connectAttr "place2dTexture34.vc1" "Solarium_Cup_standardSurface1_Roughness_1.vc1"
+		;
+connectAttr "place2dTexture34.o" "Solarium_Cup_standardSurface1_Roughness_1.uv";
+connectAttr "place2dTexture34.ofs" "Solarium_Cup_standardSurface1_Roughness_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Cup_standardSurface1_Metallic_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Cup_standardSurface1_Metallic_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Cup_standardSurface1_Metallic_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Cup_standardSurface1_Metallic_1.ws"
+		;
+connectAttr "place2dTexture32.c" "Solarium_Cup_standardSurface1_Metallic_1.c";
+connectAttr "place2dTexture32.tf" "Solarium_Cup_standardSurface1_Metallic_1.tf";
+connectAttr "place2dTexture32.rf" "Solarium_Cup_standardSurface1_Metallic_1.rf";
+connectAttr "place2dTexture32.mu" "Solarium_Cup_standardSurface1_Metallic_1.mu";
+connectAttr "place2dTexture32.mv" "Solarium_Cup_standardSurface1_Metallic_1.mv";
+connectAttr "place2dTexture32.s" "Solarium_Cup_standardSurface1_Metallic_1.s";
+connectAttr "place2dTexture32.wu" "Solarium_Cup_standardSurface1_Metallic_1.wu";
+connectAttr "place2dTexture32.wv" "Solarium_Cup_standardSurface1_Metallic_1.wv";
+connectAttr "place2dTexture32.re" "Solarium_Cup_standardSurface1_Metallic_1.re";
+connectAttr "place2dTexture32.of" "Solarium_Cup_standardSurface1_Metallic_1.of";
+connectAttr "place2dTexture32.r" "Solarium_Cup_standardSurface1_Metallic_1.ro";
+connectAttr "place2dTexture32.n" "Solarium_Cup_standardSurface1_Metallic_1.n";
+connectAttr "place2dTexture32.vt1" "Solarium_Cup_standardSurface1_Metallic_1.vt1"
+		;
+connectAttr "place2dTexture32.vt2" "Solarium_Cup_standardSurface1_Metallic_1.vt2"
+		;
+connectAttr "place2dTexture32.vt3" "Solarium_Cup_standardSurface1_Metallic_1.vt3"
+		;
+connectAttr "place2dTexture32.vc1" "Solarium_Cup_standardSurface1_Metallic_1.vc1"
+		;
+connectAttr "place2dTexture32.o" "Solarium_Cup_standardSurface1_Metallic_1.uv";
+connectAttr "place2dTexture32.ofs" "Solarium_Cup_standardSurface1_Metallic_1.fs"
+		;
+connectAttr "Solarium_Plate_standardSurface1_Roughness_1.oa" "Solarium_Plate_Mat.sr"
+		;
+connectAttr "Solarium_Plate_standardSurface1_Normal_1.oc" "Solarium_Plate_Mat.n"
+		;
+connectAttr "Solarium_Plate_standardSurface1_Metallic_1.oa" "Solarium_Plate_Mat.m"
+		;
+connectAttr "Solarium_Plate_standardSurface1_BaseColor_1.oc" "Solarium_Plate_Mat.bc"
+		;
+connectAttr "Solarium_Plate_Mat.oc" "openPBRSurface9SG.ss";
+connectAttr "PlateShape.iog" "openPBRSurface9SG.dsm" -na;
+connectAttr "openPBRSurface9SG.msg" "materialInfo9.sg";
+connectAttr "Solarium_Plate_Mat.msg" "materialInfo9.m";
+connectAttr "Solarium_Plate_standardSurface1_BaseColor_1.msg" "materialInfo9.t" 
+		-na;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Plate_standardSurface1_BaseColor_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Plate_standardSurface1_BaseColor_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Plate_standardSurface1_BaseColor_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Plate_standardSurface1_BaseColor_1.ws"
+		;
+connectAttr "place2dTexture35.c" "Solarium_Plate_standardSurface1_BaseColor_1.c"
+		;
+connectAttr "place2dTexture35.tf" "Solarium_Plate_standardSurface1_BaseColor_1.tf"
+		;
+connectAttr "place2dTexture35.rf" "Solarium_Plate_standardSurface1_BaseColor_1.rf"
+		;
+connectAttr "place2dTexture35.mu" "Solarium_Plate_standardSurface1_BaseColor_1.mu"
+		;
+connectAttr "place2dTexture35.mv" "Solarium_Plate_standardSurface1_BaseColor_1.mv"
+		;
+connectAttr "place2dTexture35.s" "Solarium_Plate_standardSurface1_BaseColor_1.s"
+		;
+connectAttr "place2dTexture35.wu" "Solarium_Plate_standardSurface1_BaseColor_1.wu"
+		;
+connectAttr "place2dTexture35.wv" "Solarium_Plate_standardSurface1_BaseColor_1.wv"
+		;
+connectAttr "place2dTexture35.re" "Solarium_Plate_standardSurface1_BaseColor_1.re"
+		;
+connectAttr "place2dTexture35.of" "Solarium_Plate_standardSurface1_BaseColor_1.of"
+		;
+connectAttr "place2dTexture35.r" "Solarium_Plate_standardSurface1_BaseColor_1.ro"
+		;
+connectAttr "place2dTexture35.n" "Solarium_Plate_standardSurface1_BaseColor_1.n"
+		;
+connectAttr "place2dTexture35.vt1" "Solarium_Plate_standardSurface1_BaseColor_1.vt1"
+		;
+connectAttr "place2dTexture35.vt2" "Solarium_Plate_standardSurface1_BaseColor_1.vt2"
+		;
+connectAttr "place2dTexture35.vt3" "Solarium_Plate_standardSurface1_BaseColor_1.vt3"
+		;
+connectAttr "place2dTexture35.vc1" "Solarium_Plate_standardSurface1_BaseColor_1.vc1"
+		;
+connectAttr "place2dTexture35.o" "Solarium_Plate_standardSurface1_BaseColor_1.uv"
+		;
+connectAttr "place2dTexture35.ofs" "Solarium_Plate_standardSurface1_BaseColor_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Plate_standardSurface1_Metallic_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Plate_standardSurface1_Metallic_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Plate_standardSurface1_Metallic_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Plate_standardSurface1_Metallic_1.ws"
+		;
+connectAttr "place2dTexture36.c" "Solarium_Plate_standardSurface1_Metallic_1.c";
+connectAttr "place2dTexture36.tf" "Solarium_Plate_standardSurface1_Metallic_1.tf"
+		;
+connectAttr "place2dTexture36.rf" "Solarium_Plate_standardSurface1_Metallic_1.rf"
+		;
+connectAttr "place2dTexture36.mu" "Solarium_Plate_standardSurface1_Metallic_1.mu"
+		;
+connectAttr "place2dTexture36.mv" "Solarium_Plate_standardSurface1_Metallic_1.mv"
+		;
+connectAttr "place2dTexture36.s" "Solarium_Plate_standardSurface1_Metallic_1.s";
+connectAttr "place2dTexture36.wu" "Solarium_Plate_standardSurface1_Metallic_1.wu"
+		;
+connectAttr "place2dTexture36.wv" "Solarium_Plate_standardSurface1_Metallic_1.wv"
+		;
+connectAttr "place2dTexture36.re" "Solarium_Plate_standardSurface1_Metallic_1.re"
+		;
+connectAttr "place2dTexture36.of" "Solarium_Plate_standardSurface1_Metallic_1.of"
+		;
+connectAttr "place2dTexture36.r" "Solarium_Plate_standardSurface1_Metallic_1.ro"
+		;
+connectAttr "place2dTexture36.n" "Solarium_Plate_standardSurface1_Metallic_1.n";
+connectAttr "place2dTexture36.vt1" "Solarium_Plate_standardSurface1_Metallic_1.vt1"
+		;
+connectAttr "place2dTexture36.vt2" "Solarium_Plate_standardSurface1_Metallic_1.vt2"
+		;
+connectAttr "place2dTexture36.vt3" "Solarium_Plate_standardSurface1_Metallic_1.vt3"
+		;
+connectAttr "place2dTexture36.vc1" "Solarium_Plate_standardSurface1_Metallic_1.vc1"
+		;
+connectAttr "place2dTexture36.o" "Solarium_Plate_standardSurface1_Metallic_1.uv"
+		;
+connectAttr "place2dTexture36.ofs" "Solarium_Plate_standardSurface1_Metallic_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Plate_standardSurface1_Normal_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Plate_standardSurface1_Normal_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Plate_standardSurface1_Normal_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Plate_standardSurface1_Normal_1.ws"
+		;
+connectAttr "place2dTexture37.c" "Solarium_Plate_standardSurface1_Normal_1.c";
+connectAttr "place2dTexture37.tf" "Solarium_Plate_standardSurface1_Normal_1.tf";
+connectAttr "place2dTexture37.rf" "Solarium_Plate_standardSurface1_Normal_1.rf";
+connectAttr "place2dTexture37.mu" "Solarium_Plate_standardSurface1_Normal_1.mu";
+connectAttr "place2dTexture37.mv" "Solarium_Plate_standardSurface1_Normal_1.mv";
+connectAttr "place2dTexture37.s" "Solarium_Plate_standardSurface1_Normal_1.s";
+connectAttr "place2dTexture37.wu" "Solarium_Plate_standardSurface1_Normal_1.wu";
+connectAttr "place2dTexture37.wv" "Solarium_Plate_standardSurface1_Normal_1.wv";
+connectAttr "place2dTexture37.re" "Solarium_Plate_standardSurface1_Normal_1.re";
+connectAttr "place2dTexture37.of" "Solarium_Plate_standardSurface1_Normal_1.of";
+connectAttr "place2dTexture37.r" "Solarium_Plate_standardSurface1_Normal_1.ro";
+connectAttr "place2dTexture37.n" "Solarium_Plate_standardSurface1_Normal_1.n";
+connectAttr "place2dTexture37.vt1" "Solarium_Plate_standardSurface1_Normal_1.vt1"
+		;
+connectAttr "place2dTexture37.vt2" "Solarium_Plate_standardSurface1_Normal_1.vt2"
+		;
+connectAttr "place2dTexture37.vt3" "Solarium_Plate_standardSurface1_Normal_1.vt3"
+		;
+connectAttr "place2dTexture37.vc1" "Solarium_Plate_standardSurface1_Normal_1.vc1"
+		;
+connectAttr "place2dTexture37.o" "Solarium_Plate_standardSurface1_Normal_1.uv";
+connectAttr "place2dTexture37.ofs" "Solarium_Plate_standardSurface1_Normal_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Plate_standardSurface1_Roughness_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Plate_standardSurface1_Roughness_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Plate_standardSurface1_Roughness_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Plate_standardSurface1_Roughness_1.ws"
+		;
+connectAttr "place2dTexture38.c" "Solarium_Plate_standardSurface1_Roughness_1.c"
+		;
+connectAttr "place2dTexture38.tf" "Solarium_Plate_standardSurface1_Roughness_1.tf"
+		;
+connectAttr "place2dTexture38.rf" "Solarium_Plate_standardSurface1_Roughness_1.rf"
+		;
+connectAttr "place2dTexture38.mu" "Solarium_Plate_standardSurface1_Roughness_1.mu"
+		;
+connectAttr "place2dTexture38.mv" "Solarium_Plate_standardSurface1_Roughness_1.mv"
+		;
+connectAttr "place2dTexture38.s" "Solarium_Plate_standardSurface1_Roughness_1.s"
+		;
+connectAttr "place2dTexture38.wu" "Solarium_Plate_standardSurface1_Roughness_1.wu"
+		;
+connectAttr "place2dTexture38.wv" "Solarium_Plate_standardSurface1_Roughness_1.wv"
+		;
+connectAttr "place2dTexture38.re" "Solarium_Plate_standardSurface1_Roughness_1.re"
+		;
+connectAttr "place2dTexture38.of" "Solarium_Plate_standardSurface1_Roughness_1.of"
+		;
+connectAttr "place2dTexture38.r" "Solarium_Plate_standardSurface1_Roughness_1.ro"
+		;
+connectAttr "place2dTexture38.n" "Solarium_Plate_standardSurface1_Roughness_1.n"
+		;
+connectAttr "place2dTexture38.vt1" "Solarium_Plate_standardSurface1_Roughness_1.vt1"
+		;
+connectAttr "place2dTexture38.vt2" "Solarium_Plate_standardSurface1_Roughness_1.vt2"
+		;
+connectAttr "place2dTexture38.vt3" "Solarium_Plate_standardSurface1_Roughness_1.vt3"
+		;
+connectAttr "place2dTexture38.vc1" "Solarium_Plate_standardSurface1_Roughness_1.vc1"
+		;
+connectAttr "place2dTexture38.o" "Solarium_Plate_standardSurface1_Roughness_1.uv"
+		;
+connectAttr "place2dTexture38.ofs" "Solarium_Plate_standardSurface1_Roughness_1.fs"
+		;
+connectAttr "Solarium_Side_Table_standardSurface1_BaseColor_1.oc" "Solarium_Side_Table_Mat.bc"
+		;
+connectAttr "Solarium_Side_Table_standardSurface1_Metallic_1.oa" "Solarium_Side_Table_Mat.m"
+		;
+connectAttr "Solarium_Side_Table_standardSurface1_Normal_1.oc" "Solarium_Side_Table_Mat.n"
+		;
+connectAttr "Solarium_Side_Table_standardSurface1_BaseMap_1.oa" "Solarium_Side_Table_Mat.sr"
+		;
+connectAttr "Solarium_Side_Table_Mat.oc" "openPBRSurface10SG.ss";
+connectAttr "Table_LegShape1.iog" "openPBRSurface10SG.dsm" -na;
+connectAttr "Table_LegShape2.iog" "openPBRSurface10SG.dsm" -na;
+connectAttr "Side_TableShape.iog" "openPBRSurface10SG.dsm" -na;
+connectAttr "openPBRSurface10SG.msg" "materialInfo10.sg";
+connectAttr "Solarium_Side_Table_Mat.msg" "materialInfo10.m";
+connectAttr "Solarium_Side_Table_standardSurface1_BaseColor_1.msg" "materialInfo10.t"
+		 -na;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Side_Table_standardSurface1_BaseColor_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Side_Table_standardSurface1_BaseColor_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Side_Table_standardSurface1_BaseColor_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Side_Table_standardSurface1_BaseColor_1.ws"
+		;
+connectAttr "place2dTexture39.c" "Solarium_Side_Table_standardSurface1_BaseColor_1.c"
+		;
+connectAttr "place2dTexture39.tf" "Solarium_Side_Table_standardSurface1_BaseColor_1.tf"
+		;
+connectAttr "place2dTexture39.rf" "Solarium_Side_Table_standardSurface1_BaseColor_1.rf"
+		;
+connectAttr "place2dTexture39.mu" "Solarium_Side_Table_standardSurface1_BaseColor_1.mu"
+		;
+connectAttr "place2dTexture39.mv" "Solarium_Side_Table_standardSurface1_BaseColor_1.mv"
+		;
+connectAttr "place2dTexture39.s" "Solarium_Side_Table_standardSurface1_BaseColor_1.s"
+		;
+connectAttr "place2dTexture39.wu" "Solarium_Side_Table_standardSurface1_BaseColor_1.wu"
+		;
+connectAttr "place2dTexture39.wv" "Solarium_Side_Table_standardSurface1_BaseColor_1.wv"
+		;
+connectAttr "place2dTexture39.re" "Solarium_Side_Table_standardSurface1_BaseColor_1.re"
+		;
+connectAttr "place2dTexture39.of" "Solarium_Side_Table_standardSurface1_BaseColor_1.of"
+		;
+connectAttr "place2dTexture39.r" "Solarium_Side_Table_standardSurface1_BaseColor_1.ro"
+		;
+connectAttr "place2dTexture39.n" "Solarium_Side_Table_standardSurface1_BaseColor_1.n"
+		;
+connectAttr "place2dTexture39.vt1" "Solarium_Side_Table_standardSurface1_BaseColor_1.vt1"
+		;
+connectAttr "place2dTexture39.vt2" "Solarium_Side_Table_standardSurface1_BaseColor_1.vt2"
+		;
+connectAttr "place2dTexture39.vt3" "Solarium_Side_Table_standardSurface1_BaseColor_1.vt3"
+		;
+connectAttr "place2dTexture39.vc1" "Solarium_Side_Table_standardSurface1_BaseColor_1.vc1"
+		;
+connectAttr "place2dTexture39.o" "Solarium_Side_Table_standardSurface1_BaseColor_1.uv"
+		;
+connectAttr "place2dTexture39.ofs" "Solarium_Side_Table_standardSurface1_BaseColor_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Side_Table_standardSurface1_Metallic_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Side_Table_standardSurface1_Metallic_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Side_Table_standardSurface1_Metallic_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Side_Table_standardSurface1_Metallic_1.ws"
+		;
+connectAttr "place2dTexture42.c" "Solarium_Side_Table_standardSurface1_Metallic_1.c"
+		;
+connectAttr "place2dTexture42.tf" "Solarium_Side_Table_standardSurface1_Metallic_1.tf"
+		;
+connectAttr "place2dTexture42.rf" "Solarium_Side_Table_standardSurface1_Metallic_1.rf"
+		;
+connectAttr "place2dTexture42.mu" "Solarium_Side_Table_standardSurface1_Metallic_1.mu"
+		;
+connectAttr "place2dTexture42.mv" "Solarium_Side_Table_standardSurface1_Metallic_1.mv"
+		;
+connectAttr "place2dTexture42.s" "Solarium_Side_Table_standardSurface1_Metallic_1.s"
+		;
+connectAttr "place2dTexture42.wu" "Solarium_Side_Table_standardSurface1_Metallic_1.wu"
+		;
+connectAttr "place2dTexture42.wv" "Solarium_Side_Table_standardSurface1_Metallic_1.wv"
+		;
+connectAttr "place2dTexture42.re" "Solarium_Side_Table_standardSurface1_Metallic_1.re"
+		;
+connectAttr "place2dTexture42.of" "Solarium_Side_Table_standardSurface1_Metallic_1.of"
+		;
+connectAttr "place2dTexture42.r" "Solarium_Side_Table_standardSurface1_Metallic_1.ro"
+		;
+connectAttr "place2dTexture42.n" "Solarium_Side_Table_standardSurface1_Metallic_1.n"
+		;
+connectAttr "place2dTexture42.vt1" "Solarium_Side_Table_standardSurface1_Metallic_1.vt1"
+		;
+connectAttr "place2dTexture42.vt2" "Solarium_Side_Table_standardSurface1_Metallic_1.vt2"
+		;
+connectAttr "place2dTexture42.vt3" "Solarium_Side_Table_standardSurface1_Metallic_1.vt3"
+		;
+connectAttr "place2dTexture42.vc1" "Solarium_Side_Table_standardSurface1_Metallic_1.vc1"
+		;
+connectAttr "place2dTexture42.o" "Solarium_Side_Table_standardSurface1_Metallic_1.uv"
+		;
+connectAttr "place2dTexture42.ofs" "Solarium_Side_Table_standardSurface1_Metallic_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Side_Table_standardSurface1_Normal_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Side_Table_standardSurface1_Normal_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Side_Table_standardSurface1_Normal_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Side_Table_standardSurface1_Normal_1.ws"
+		;
+connectAttr "place2dTexture43.c" "Solarium_Side_Table_standardSurface1_Normal_1.c"
+		;
+connectAttr "place2dTexture43.tf" "Solarium_Side_Table_standardSurface1_Normal_1.tf"
+		;
+connectAttr "place2dTexture43.rf" "Solarium_Side_Table_standardSurface1_Normal_1.rf"
+		;
+connectAttr "place2dTexture43.mu" "Solarium_Side_Table_standardSurface1_Normal_1.mu"
+		;
+connectAttr "place2dTexture43.mv" "Solarium_Side_Table_standardSurface1_Normal_1.mv"
+		;
+connectAttr "place2dTexture43.s" "Solarium_Side_Table_standardSurface1_Normal_1.s"
+		;
+connectAttr "place2dTexture43.wu" "Solarium_Side_Table_standardSurface1_Normal_1.wu"
+		;
+connectAttr "place2dTexture43.wv" "Solarium_Side_Table_standardSurface1_Normal_1.wv"
+		;
+connectAttr "place2dTexture43.re" "Solarium_Side_Table_standardSurface1_Normal_1.re"
+		;
+connectAttr "place2dTexture43.of" "Solarium_Side_Table_standardSurface1_Normal_1.of"
+		;
+connectAttr "place2dTexture43.r" "Solarium_Side_Table_standardSurface1_Normal_1.ro"
+		;
+connectAttr "place2dTexture43.n" "Solarium_Side_Table_standardSurface1_Normal_1.n"
+		;
+connectAttr "place2dTexture43.vt1" "Solarium_Side_Table_standardSurface1_Normal_1.vt1"
+		;
+connectAttr "place2dTexture43.vt2" "Solarium_Side_Table_standardSurface1_Normal_1.vt2"
+		;
+connectAttr "place2dTexture43.vt3" "Solarium_Side_Table_standardSurface1_Normal_1.vt3"
+		;
+connectAttr "place2dTexture43.vc1" "Solarium_Side_Table_standardSurface1_Normal_1.vc1"
+		;
+connectAttr "place2dTexture43.o" "Solarium_Side_Table_standardSurface1_Normal_1.uv"
+		;
+connectAttr "place2dTexture43.ofs" "Solarium_Side_Table_standardSurface1_Normal_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Side_Table_standardSurface1_BaseMap_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Side_Table_standardSurface1_BaseMap_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Side_Table_standardSurface1_BaseMap_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Side_Table_standardSurface1_BaseMap_1.ws"
+		;
+connectAttr "place2dTexture40.c" "Solarium_Side_Table_standardSurface1_BaseMap_1.c"
+		;
+connectAttr "place2dTexture40.tf" "Solarium_Side_Table_standardSurface1_BaseMap_1.tf"
+		;
+connectAttr "place2dTexture40.rf" "Solarium_Side_Table_standardSurface1_BaseMap_1.rf"
+		;
+connectAttr "place2dTexture40.mu" "Solarium_Side_Table_standardSurface1_BaseMap_1.mu"
+		;
+connectAttr "place2dTexture40.mv" "Solarium_Side_Table_standardSurface1_BaseMap_1.mv"
+		;
+connectAttr "place2dTexture40.s" "Solarium_Side_Table_standardSurface1_BaseMap_1.s"
+		;
+connectAttr "place2dTexture40.wu" "Solarium_Side_Table_standardSurface1_BaseMap_1.wu"
+		;
+connectAttr "place2dTexture40.wv" "Solarium_Side_Table_standardSurface1_BaseMap_1.wv"
+		;
+connectAttr "place2dTexture40.re" "Solarium_Side_Table_standardSurface1_BaseMap_1.re"
+		;
+connectAttr "place2dTexture40.of" "Solarium_Side_Table_standardSurface1_BaseMap_1.of"
+		;
+connectAttr "place2dTexture40.r" "Solarium_Side_Table_standardSurface1_BaseMap_1.ro"
+		;
+connectAttr "place2dTexture40.n" "Solarium_Side_Table_standardSurface1_BaseMap_1.n"
+		;
+connectAttr "place2dTexture40.vt1" "Solarium_Side_Table_standardSurface1_BaseMap_1.vt1"
+		;
+connectAttr "place2dTexture40.vt2" "Solarium_Side_Table_standardSurface1_BaseMap_1.vt2"
+		;
+connectAttr "place2dTexture40.vt3" "Solarium_Side_Table_standardSurface1_BaseMap_1.vt3"
+		;
+connectAttr "place2dTexture40.vc1" "Solarium_Side_Table_standardSurface1_BaseMap_1.vc1"
+		;
+connectAttr "place2dTexture40.o" "Solarium_Side_Table_standardSurface1_BaseMap_1.uv"
+		;
+connectAttr "place2dTexture40.ofs" "Solarium_Side_Table_standardSurface1_BaseMap_1.fs"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Roughness_1.oa" "Solarium_Cigar_Box_Mat.sr"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Normal_1.oc" "Solarium_Cigar_Box_Mat.n"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Metallic_1.oa" "Solarium_Cigar_Box_Mat.m"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Height_1.oa" "Solarium_Cigar_Box_Mat.s"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_BaseColor_1.oc" "Solarium_Cigar_Box_Mat.bc"
+		;
+connectAttr "Solarium_Cigar_Box_Mat.oc" "openPBRSurface11SG.ss";
+connectAttr "Cigar_BoxShape.iog" "openPBRSurface11SG.dsm" -na;
+connectAttr "openPBRSurface11SG.msg" "materialInfo11.sg";
+connectAttr "Solarium_Cigar_Box_Mat.msg" "materialInfo11.m";
+connectAttr "Solarium_Cigar_Box_standardSurface1_BaseColor_1.msg" "materialInfo11.t"
+		 -na;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.ws"
+		;
+connectAttr "place2dTexture44.c" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.c"
+		;
+connectAttr "place2dTexture44.tf" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.tf"
+		;
+connectAttr "place2dTexture44.rf" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.rf"
+		;
+connectAttr "place2dTexture44.mu" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.mu"
+		;
+connectAttr "place2dTexture44.mv" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.mv"
+		;
+connectAttr "place2dTexture44.s" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.s"
+		;
+connectAttr "place2dTexture44.wu" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.wu"
+		;
+connectAttr "place2dTexture44.wv" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.wv"
+		;
+connectAttr "place2dTexture44.re" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.re"
+		;
+connectAttr "place2dTexture44.of" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.of"
+		;
+connectAttr "place2dTexture44.r" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.ro"
+		;
+connectAttr "place2dTexture44.n" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.n"
+		;
+connectAttr "place2dTexture44.vt1" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.vt1"
+		;
+connectAttr "place2dTexture44.vt2" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.vt2"
+		;
+connectAttr "place2dTexture44.vt3" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.vt3"
+		;
+connectAttr "place2dTexture44.vc1" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.vc1"
+		;
+connectAttr "place2dTexture44.o" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.uv"
+		;
+connectAttr "place2dTexture44.ofs" "Solarium_Cigar_Box_standardSurface1_BaseColor_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Cigar_Box_standardSurface1_Height_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Cigar_Box_standardSurface1_Height_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Cigar_Box_standardSurface1_Height_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Cigar_Box_standardSurface1_Height_1.ws"
+		;
+connectAttr "place2dTexture45.c" "Solarium_Cigar_Box_standardSurface1_Height_1.c"
+		;
+connectAttr "place2dTexture45.tf" "Solarium_Cigar_Box_standardSurface1_Height_1.tf"
+		;
+connectAttr "place2dTexture45.rf" "Solarium_Cigar_Box_standardSurface1_Height_1.rf"
+		;
+connectAttr "place2dTexture45.mu" "Solarium_Cigar_Box_standardSurface1_Height_1.mu"
+		;
+connectAttr "place2dTexture45.mv" "Solarium_Cigar_Box_standardSurface1_Height_1.mv"
+		;
+connectAttr "place2dTexture45.s" "Solarium_Cigar_Box_standardSurface1_Height_1.s"
+		;
+connectAttr "place2dTexture45.wu" "Solarium_Cigar_Box_standardSurface1_Height_1.wu"
+		;
+connectAttr "place2dTexture45.wv" "Solarium_Cigar_Box_standardSurface1_Height_1.wv"
+		;
+connectAttr "place2dTexture45.re" "Solarium_Cigar_Box_standardSurface1_Height_1.re"
+		;
+connectAttr "place2dTexture45.of" "Solarium_Cigar_Box_standardSurface1_Height_1.of"
+		;
+connectAttr "place2dTexture45.r" "Solarium_Cigar_Box_standardSurface1_Height_1.ro"
+		;
+connectAttr "place2dTexture45.n" "Solarium_Cigar_Box_standardSurface1_Height_1.n"
+		;
+connectAttr "place2dTexture45.vt1" "Solarium_Cigar_Box_standardSurface1_Height_1.vt1"
+		;
+connectAttr "place2dTexture45.vt2" "Solarium_Cigar_Box_standardSurface1_Height_1.vt2"
+		;
+connectAttr "place2dTexture45.vt3" "Solarium_Cigar_Box_standardSurface1_Height_1.vt3"
+		;
+connectAttr "place2dTexture45.vc1" "Solarium_Cigar_Box_standardSurface1_Height_1.vc1"
+		;
+connectAttr "place2dTexture45.o" "Solarium_Cigar_Box_standardSurface1_Height_1.uv"
+		;
+connectAttr "place2dTexture45.ofs" "Solarium_Cigar_Box_standardSurface1_Height_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Cigar_Box_standardSurface1_Metallic_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Cigar_Box_standardSurface1_Metallic_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Cigar_Box_standardSurface1_Metallic_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Cigar_Box_standardSurface1_Metallic_1.ws"
+		;
+connectAttr "place2dTexture46.c" "Solarium_Cigar_Box_standardSurface1_Metallic_1.c"
+		;
+connectAttr "place2dTexture46.tf" "Solarium_Cigar_Box_standardSurface1_Metallic_1.tf"
+		;
+connectAttr "place2dTexture46.rf" "Solarium_Cigar_Box_standardSurface1_Metallic_1.rf"
+		;
+connectAttr "place2dTexture46.mu" "Solarium_Cigar_Box_standardSurface1_Metallic_1.mu"
+		;
+connectAttr "place2dTexture46.mv" "Solarium_Cigar_Box_standardSurface1_Metallic_1.mv"
+		;
+connectAttr "place2dTexture46.s" "Solarium_Cigar_Box_standardSurface1_Metallic_1.s"
+		;
+connectAttr "place2dTexture46.wu" "Solarium_Cigar_Box_standardSurface1_Metallic_1.wu"
+		;
+connectAttr "place2dTexture46.wv" "Solarium_Cigar_Box_standardSurface1_Metallic_1.wv"
+		;
+connectAttr "place2dTexture46.re" "Solarium_Cigar_Box_standardSurface1_Metallic_1.re"
+		;
+connectAttr "place2dTexture46.of" "Solarium_Cigar_Box_standardSurface1_Metallic_1.of"
+		;
+connectAttr "place2dTexture46.r" "Solarium_Cigar_Box_standardSurface1_Metallic_1.ro"
+		;
+connectAttr "place2dTexture46.n" "Solarium_Cigar_Box_standardSurface1_Metallic_1.n"
+		;
+connectAttr "place2dTexture46.vt1" "Solarium_Cigar_Box_standardSurface1_Metallic_1.vt1"
+		;
+connectAttr "place2dTexture46.vt2" "Solarium_Cigar_Box_standardSurface1_Metallic_1.vt2"
+		;
+connectAttr "place2dTexture46.vt3" "Solarium_Cigar_Box_standardSurface1_Metallic_1.vt3"
+		;
+connectAttr "place2dTexture46.vc1" "Solarium_Cigar_Box_standardSurface1_Metallic_1.vc1"
+		;
+connectAttr "place2dTexture46.o" "Solarium_Cigar_Box_standardSurface1_Metallic_1.uv"
+		;
+connectAttr "place2dTexture46.ofs" "Solarium_Cigar_Box_standardSurface1_Metallic_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Cigar_Box_standardSurface1_Normal_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Cigar_Box_standardSurface1_Normal_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Cigar_Box_standardSurface1_Normal_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Cigar_Box_standardSurface1_Normal_1.ws"
+		;
+connectAttr "place2dTexture47.c" "Solarium_Cigar_Box_standardSurface1_Normal_1.c"
+		;
+connectAttr "place2dTexture47.tf" "Solarium_Cigar_Box_standardSurface1_Normal_1.tf"
+		;
+connectAttr "place2dTexture47.rf" "Solarium_Cigar_Box_standardSurface1_Normal_1.rf"
+		;
+connectAttr "place2dTexture47.mu" "Solarium_Cigar_Box_standardSurface1_Normal_1.mu"
+		;
+connectAttr "place2dTexture47.mv" "Solarium_Cigar_Box_standardSurface1_Normal_1.mv"
+		;
+connectAttr "place2dTexture47.s" "Solarium_Cigar_Box_standardSurface1_Normal_1.s"
+		;
+connectAttr "place2dTexture47.wu" "Solarium_Cigar_Box_standardSurface1_Normal_1.wu"
+		;
+connectAttr "place2dTexture47.wv" "Solarium_Cigar_Box_standardSurface1_Normal_1.wv"
+		;
+connectAttr "place2dTexture47.re" "Solarium_Cigar_Box_standardSurface1_Normal_1.re"
+		;
+connectAttr "place2dTexture47.of" "Solarium_Cigar_Box_standardSurface1_Normal_1.of"
+		;
+connectAttr "place2dTexture47.r" "Solarium_Cigar_Box_standardSurface1_Normal_1.ro"
+		;
+connectAttr "place2dTexture47.n" "Solarium_Cigar_Box_standardSurface1_Normal_1.n"
+		;
+connectAttr "place2dTexture47.vt1" "Solarium_Cigar_Box_standardSurface1_Normal_1.vt1"
+		;
+connectAttr "place2dTexture47.vt2" "Solarium_Cigar_Box_standardSurface1_Normal_1.vt2"
+		;
+connectAttr "place2dTexture47.vt3" "Solarium_Cigar_Box_standardSurface1_Normal_1.vt3"
+		;
+connectAttr "place2dTexture47.vc1" "Solarium_Cigar_Box_standardSurface1_Normal_1.vc1"
+		;
+connectAttr "place2dTexture47.o" "Solarium_Cigar_Box_standardSurface1_Normal_1.uv"
+		;
+connectAttr "place2dTexture47.ofs" "Solarium_Cigar_Box_standardSurface1_Normal_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Solarium_Cigar_Box_standardSurface1_Roughness_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Solarium_Cigar_Box_standardSurface1_Roughness_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Solarium_Cigar_Box_standardSurface1_Roughness_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Solarium_Cigar_Box_standardSurface1_Roughness_1.ws"
+		;
+connectAttr "place2dTexture48.c" "Solarium_Cigar_Box_standardSurface1_Roughness_1.c"
+		;
+connectAttr "place2dTexture48.tf" "Solarium_Cigar_Box_standardSurface1_Roughness_1.tf"
+		;
+connectAttr "place2dTexture48.rf" "Solarium_Cigar_Box_standardSurface1_Roughness_1.rf"
+		;
+connectAttr "place2dTexture48.mu" "Solarium_Cigar_Box_standardSurface1_Roughness_1.mu"
+		;
+connectAttr "place2dTexture48.mv" "Solarium_Cigar_Box_standardSurface1_Roughness_1.mv"
+		;
+connectAttr "place2dTexture48.s" "Solarium_Cigar_Box_standardSurface1_Roughness_1.s"
+		;
+connectAttr "place2dTexture48.wu" "Solarium_Cigar_Box_standardSurface1_Roughness_1.wu"
+		;
+connectAttr "place2dTexture48.wv" "Solarium_Cigar_Box_standardSurface1_Roughness_1.wv"
+		;
+connectAttr "place2dTexture48.re" "Solarium_Cigar_Box_standardSurface1_Roughness_1.re"
+		;
+connectAttr "place2dTexture48.of" "Solarium_Cigar_Box_standardSurface1_Roughness_1.of"
+		;
+connectAttr "place2dTexture48.r" "Solarium_Cigar_Box_standardSurface1_Roughness_1.ro"
+		;
+connectAttr "place2dTexture48.n" "Solarium_Cigar_Box_standardSurface1_Roughness_1.n"
+		;
+connectAttr "place2dTexture48.vt1" "Solarium_Cigar_Box_standardSurface1_Roughness_1.vt1"
+		;
+connectAttr "place2dTexture48.vt2" "Solarium_Cigar_Box_standardSurface1_Roughness_1.vt2"
+		;
+connectAttr "place2dTexture48.vt3" "Solarium_Cigar_Box_standardSurface1_Roughness_1.vt3"
+		;
+connectAttr "place2dTexture48.vc1" "Solarium_Cigar_Box_standardSurface1_Roughness_1.vc1"
+		;
+connectAttr "place2dTexture48.o" "Solarium_Cigar_Box_standardSurface1_Roughness_1.uv"
+		;
+connectAttr "place2dTexture48.ofs" "Solarium_Cigar_Box_standardSurface1_Roughness_1.fs"
+		;
+connectAttr "place2dTexture18.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+		;
+connectAttr "place2dTexture8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+		;
+connectAttr "Solarium_Bench_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+		;
+connectAttr "place2dTexture46.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+		;
+connectAttr "Solarium_Cigar_Box_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+		;
+connectAttr "Solarium_Walls_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
+		;
+connectAttr "place2dTexture24.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
+		;
+connectAttr "place2dTexture10.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
+		;
+connectAttr "Solarium_Plant_Pot_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
+		;
+connectAttr "Solarium_Plant_Pot_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
+		;
+connectAttr "place2dTexture22.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
+		;
+connectAttr "Solarium_Bench_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
+		;
+connectAttr "Solarium_Plant_Pot_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
+		;
+connectAttr "Solarium_Plant_Pot_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
+		;
+connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
+		;
+connectAttr "place2dTexture19.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
+		;
+connectAttr "place2dTexture16.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
+		;
+connectAttr "place2dTexture30.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
+		;
+connectAttr "Solarium_Bench_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
+		;
+connectAttr "place2dTexture20.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
+		;
+connectAttr "Solarium_Chair_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
+		;
+connectAttr "Solarium_Table_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
+		;
+connectAttr "Solarium_Plant_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
+		;
+connectAttr "place2dTexture25.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
+		;
+connectAttr "place2dTexture27.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[24].dn"
+		;
+connectAttr "Solarium_Bench_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[25].dn"
+		;
+connectAttr "Solarium_Plant_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[26].dn"
+		;
+connectAttr "openPBRSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[27].dn"
+		;
+connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[28].dn"
+		;
+connectAttr "Solarium_Floor_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[29].dn"
+		;
+connectAttr "Solarium_Plant_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[30].dn"
+		;
+connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[31].dn"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Height_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[32].dn"
+		;
+connectAttr "place2dTexture40.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[33].dn"
+		;
+connectAttr "openPBRSurface11SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[34].dn"
+		;
+connectAttr "Solarium_Side_Table_standardSurface1_BaseMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[35].dn"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[36].dn"
+		;
+connectAttr "place2dTexture45.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[37].dn"
+		;
+connectAttr "place2dTexture44.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[38].dn"
+		;
+connectAttr "Solarium_Walls_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[39].dn"
+		;
+connectAttr "Solarium_Walls_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[40].dn"
+		;
+connectAttr "place2dTexture17.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[41].dn"
+		;
+connectAttr "place2dTexture13.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[42].dn"
+		;
+connectAttr "Solarium_Walls_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[43].dn"
+		;
+connectAttr "place2dTexture14.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[44].dn"
+		;
+connectAttr "openPBRSurface5SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[45].dn"
+		;
+connectAttr "Solarium_Chair_Mat1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[46].dn"
+		;
+connectAttr "Solarium_Chair_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[47].dn"
+		;
+connectAttr "Solarium_Table_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[48].dn"
+		;
+connectAttr "Solarium_Plant_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[49].dn"
+		;
+connectAttr "Solarium_Floor_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[50].dn"
+		;
+connectAttr "Solarium_Table_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[51].dn"
+		;
+connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[52].dn"
+		;
+connectAttr "openPBRSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[53].dn"
+		;
+connectAttr "Solarium_Table_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[54].dn"
+		;
+connectAttr "Solarium_Floor_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[55].dn"
+		;
+connectAttr "place2dTexture29.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[56].dn"
+		;
+connectAttr "place2dTexture23.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[57].dn"
+		;
+connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[58].dn"
+		;
+connectAttr "Solarium_Chair_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[59].dn"
+		;
+connectAttr "place2dTexture21.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[60].dn"
+		;
+connectAttr "place2dTexture6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[61].dn"
+		;
+connectAttr "Solarium_Walls_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[62].dn"
+		;
+connectAttr "openPBRSurface7SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[63].dn"
+		;
+connectAttr "place2dTexture9.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[64].dn"
+		;
+connectAttr "Solarium_Table_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[65].dn"
+		;
+connectAttr "place2dTexture15.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[66].dn"
+		;
+connectAttr "Solarium_Floor_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[67].dn"
+		;
+connectAttr "Solarium_Chair_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[68].dn"
+		;
+connectAttr "place2dTexture7.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[69].dn"
+		;
+connectAttr "Solarium_Floor_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[70].dn"
+		;
+connectAttr "openPBRSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[71].dn"
+		;
+connectAttr "openPBRSurface6SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[72].dn"
+		;
+connectAttr "place2dTexture26.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[73].dn"
+		;
+connectAttr "Solarium_Plate_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[74].dn"
+		;
+connectAttr "place2dTexture47.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[75].dn"
+		;
+connectAttr "openPBRSurface9SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[76].dn"
+		;
+connectAttr "place2dTexture37.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[77].dn"
+		;
+connectAttr "Solarium_Plate_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[78].dn"
+		;
+connectAttr "place2dTexture36.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[79].dn"
+		;
+connectAttr "Solarium_Plate_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[80].dn"
+		;
+connectAttr "place2dTexture35.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[81].dn"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[82].dn"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[83].dn"
+		;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[84].dn"
+		;
+connectAttr "place2dTexture48.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[85].dn"
+		;
+connectAttr "openPBRSurface10SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[86].dn"
+		;
+connectAttr "Solarium_Plate_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[87].dn"
+		;
+connectAttr "Solarium_Side_Table_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[88].dn"
+		;
+connectAttr "Solarium_Side_Table_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[89].dn"
+		;
+connectAttr "Solarium_Cup_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[90].dn"
+		;
+connectAttr "place2dTexture32.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[91].dn"
+		;
+connectAttr "place2dTexture43.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[92].dn"
+		;
+connectAttr "Solarium_Side_Table_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[93].dn"
+		;
+connectAttr "place2dTexture42.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[94].dn"
+		;
+connectAttr "place2dTexture12.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[95].dn"
+		;
+connectAttr "place2dTexture28.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[96].dn"
+		;
+connectAttr "Solarium_Plant_Pot_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[97].dn"
+		;
+connectAttr "Solarium_Bench_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[98].dn"
+		;
+connectAttr "place2dTexture39.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[99].dn"
+		;
+connectAttr "openPBRSurface8SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[100].dn"
+		;
+connectAttr "Solarium_Cup_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[101].dn"
+		;
+connectAttr "Solarium_Side_Table_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[102].dn"
+		;
+connectAttr "place2dTexture38.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[103].dn"
+		;
+connectAttr "Solarium_Cup_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[104].dn"
+		;
+connectAttr "place2dTexture34.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[105].dn"
+		;
+connectAttr "Solarium_Cup_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[106].dn"
+		;
+connectAttr "place2dTexture33.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[107].dn"
+		;
+connectAttr "Solarium_Cup_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[108].dn"
+		;
+connectAttr "place2dTexture31.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[109].dn"
+		;
+connectAttr "Solarium_Plant_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[110].dn"
+		;
+connectAttr "Solarium_Plate_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[111].dn"
+		;
 connectAttr "openPBRSurface1SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface2SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface3SG.pa" ":renderPartition.st" -na;
@@ -23078,6 +24178,10 @@ connectAttr "openPBRSurface4SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface5SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface6SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface7SG.pa" ":renderPartition.st" -na;
+connectAttr "openPBRSurface8SG.pa" ":renderPartition.st" -na;
+connectAttr "openPBRSurface9SG.pa" ":renderPartition.st" -na;
+connectAttr "openPBRSurface10SG.pa" ":renderPartition.st" -na;
+connectAttr "openPBRSurface11SG.pa" ":renderPartition.st" -na;
 connectAttr "Solarium_Walls_Mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "Solarium_Table_Mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "Solarium_Plant_Mat.msg" ":defaultShaderList1.s" -na;
@@ -23085,6 +24189,10 @@ connectAttr "Solarium_Plant_Pot_Mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "Solarium_Chair_Mat1.msg" ":defaultShaderList1.s" -na;
 connectAttr "Solarium_Floor_Mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "Solarium_Bench_Mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "Solarium_Cup_Mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "Solarium_Plate_Mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "Solarium_Side_Table_Mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "Solarium_Cigar_Box_Mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "place2dTexture1.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture3.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture4.msg" ":defaultRenderUtilityList1.u" -na;
@@ -23113,6 +24221,23 @@ connectAttr "place2dTexture27.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture28.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture29.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture30.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture31.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture32.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture33.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture34.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture35.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture36.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture37.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture38.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture39.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture40.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture42.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture43.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture44.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture45.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture46.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture47.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture48.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "Solarium_Walls_standardSurface1_BaseColor_1.msg" ":defaultTextureList1.tx"
 		 -na;
@@ -23169,10 +24294,38 @@ connectAttr "Solarium_Bench_standardSurface1_Normal_1.msg" ":defaultTextureList1
 		 -na;
 connectAttr "Solarium_Bench_standardSurface1_Roughness_1.msg" ":defaultTextureList1.tx"
 		 -na;
-connectAttr "CupShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "PlateShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "Table_LegShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "Table_LegShape2.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "Side_TableShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "Cigar_BoxShape.iog" ":initialShadingGroup.dsm" -na;
+connectAttr "Solarium_Cup_standardSurface1_BaseColor_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Cup_standardSurface1_Metallic_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Cup_standardSurface1_Normal_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Cup_standardSurface1_Roughness_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Plate_standardSurface1_BaseColor_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Plate_standardSurface1_Metallic_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Plate_standardSurface1_Normal_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Plate_standardSurface1_Roughness_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Side_Table_standardSurface1_BaseColor_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Side_Table_standardSurface1_BaseMap_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Side_Table_standardSurface1_Metallic_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Side_Table_standardSurface1_Normal_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Cigar_Box_standardSurface1_BaseColor_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Height_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Metallic_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Normal_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Solarium_Cigar_Box_standardSurface1_Roughness_1.msg" ":defaultTextureList1.tx"
+		 -na;
 // End of Solarium.ma
