@@ -1,6 +1,6 @@
 //Maya ASCII 2025ff03 scene
 //Name: SWFloatingPlatform.ma
-//Last modified: Tue, Dec 08, 2026 02:53:41 PM
+//Last modified: Tue, Dec 08, 2026 04:07:50 PM
 //Codeset: UTF-8
 requires maya "2025ff03";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" -nodeType "aiImagerDenoiserOidn"
@@ -11,18 +11,18 @@ fileInfo "product" "Maya 2025";
 fileInfo "version" "2025";
 fileInfo "cutIdentifier" "202512041342-b90de33065";
 fileInfo "osv" "Mac OS X 20.6.2";
-fileInfo "UUID" "259E9EDD-7942-44EA-ABC0-1EB39C23BFA1";
+fileInfo "UUID" "A367DD51-3D4C-3AE9-851B-0ABE1B8385F3";
 createNode transform -s -n "persp";
 	rename -uid "0D0EEDB4-4A5A-E6F7-954E-2AA42484E502";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -9.775817185720074 25.768247046973286 -35.53516642147644 ;
-	setAttr ".r" -type "double3" -27.600000000015687 552.4000000000035 0 ;
+	setAttr ".t" -type "double3" -9.0212786585242792 12.911111310085474 -30.6794466696279 ;
+	setAttr ".r" -type "double3" -15.600000000016943 556.39999999996121 0 ;
 	setAttr ".rpt" -type "double3" -1.0081986427226639e-16 2.649231423031005e-18 3.0923342220184561e-17 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "7AA81470-4C0A-8233-1519-5D9E3E089352";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 42.337174844469857;
+	setAttr ".coi" 34.133555156656143;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -3267,8 +3267,8 @@ createNode mesh -n "polySurfaceShape1" -p "pCube5";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
 	rename -uid "CE965559-A645-514D-58BD-CE91C92DD933";
-	setAttr -s 2 ".lnk";
-	setAttr -s 2 ".slnk";
+	setAttr -s 4 ".lnk";
+	setAttr -s 4 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
 	rename -uid "6A616FC8-A94F-6574-BA7C-3D8C471DDF3E";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
@@ -3297,7 +3297,7 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n"
 		+ "            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n"
 		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n"
-		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
+		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
 		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
 		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1820\n            -height 1136\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n"
@@ -3323,8 +3323,8 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n"
 		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n"
 		+ "\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1820\\n    -height 1136\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1820\\n    -height 1136\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1820\\n    -height 1136\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1820\\n    -height 1136\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -4043,6 +4043,161 @@ createNode polyTweakUV -n "polyTweakUV6";
 		 -0.52581823 0.18245606 0.075133882 0.19571047 0.057995342 0.20896479 0.040856626
 		 -0.063021988 -0.52581829 -0.063021988 -0.52581829 -0.063021988 -0.52581829 -0.063022003
 		 -0.52581835 -0.063022003 -0.52581829 -0.063022017 -0.52581829 -0.36231616 0.10834386;
+createNode openPBRSurface -n "Floating_Platforms_Mat1";
+	rename -uid "44EF1DC5-D645-F19C-A194-C28A028176A8";
+createNode shadingEngine -n "openPBRSurface1SG";
+	rename -uid "CFCC20B8-564B-0BD4-405F-BA90D02A9C19";
+	setAttr ".ihi" 0;
+	setAttr -s 4 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo1";
+	rename -uid "E6ECF9B7-3542-FD31-5411-BEABAB95389D";
+createNode file -n "SW_Floating_Platforms1_lambert1_BaseColor_1";
+	rename -uid "5AD40EAA-F545-F828-0D05-D7AA732ECA07";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms1_lambert1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture1";
+	rename -uid "65F71D08-104D-2335-E8FF-CF854D1FE518";
+createNode file -n "SW_Floating_Platforms1_lambert1_Height_1";
+	rename -uid "8C25C740-1142-2295-C4B4-599072969B84";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms1_lambert1_Height.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture2";
+	rename -uid "5089DCF6-284D-592F-A315-25AF2757F998";
+createNode file -n "SW_Floating_Platforms1_lambert1_Metallic_1";
+	rename -uid "B390272F-D34E-B3EB-7FF7-339C344F0DE7";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms1_lambert1_Metallic.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture3";
+	rename -uid "6A4DA80D-9147-6251-514B-159B22871231";
+createNode file -n "SW_Floating_Platforms1_lambert1_Normal_1";
+	rename -uid "B70D7FD0-9946-1769-8C4A-818FF3C92086";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms1_lambert1_Normal.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture4";
+	rename -uid "622E6F45-DD40-3A77-6C5D-9782FE069D83";
+createNode file -n "SW_Floating_Platforms1_lambert1_Roughness_1";
+	rename -uid "45863B71-2941-D263-4D0C-5685C1B8CEB5";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms1_lambert1_Roughness.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture5";
+	rename -uid "DDE0C0B0-7246-F604-9A48-79979DEA5C89";
+createNode openPBRSurface -n "Floating_Platform_Mat2";
+	rename -uid "0BD4094F-844A-2C82-BCA6-1C9A4DBACCC8";
+createNode shadingEngine -n "openPBRSurface2SG";
+	rename -uid "91EDD95E-414E-F53E-DD8B-88B0237E44A4";
+	setAttr ".ihi" 0;
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo2";
+	rename -uid "8362480A-BD4D-5011-4F4B-83A214D8175F";
+createNode file -n "SW_Floating_Platforms2_lambert1_BaseColor_1";
+	rename -uid "0F2D4045-3A40-A703-694B-78A02B0F6699";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms2_lambert1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture6";
+	rename -uid "989F510E-3D4D-3AAD-AAD0-7D9E556E813B";
+createNode file -n "SW_Floating_Platforms2_lambert1_Height_1";
+	rename -uid "D2B3E818-7043-3046-0B1B-E795B9CDAD63";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms2_lambert1_Height.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture7";
+	rename -uid "BB39FFD9-4E48-5958-6F0A-0EB271FD3125";
+createNode file -n "SW_Floating_Platforms2_lambert1_Metallic_1";
+	rename -uid "64E73B77-6F4E-3AC0-838F-49B65F752D63";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms2_lambert1_Metallic.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture8";
+	rename -uid "9687FFEA-F640-4948-C2B4-E1AECE202104";
+createNode file -n "SW_Floating_Platforms2_lambert1_Normal_1";
+	rename -uid "63A40212-E14C-B796-C631-44868B4BF5F8";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms2_lambert1_Normal.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture9";
+	rename -uid "2937CCCA-384C-C7CD-0F16-3F9CD4B6F89C";
+createNode file -n "SW_Floating_Platforms2_lambert1_Roughness_1";
+	rename -uid "0BF3632C-3E41-0025-702A-F08AD52295B0";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/SW_Floating_Platform_Textures/SW_Floating_Platforms2_lambert1_Roughness.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture10";
+	rename -uid "E8E1D566-0349-9A5C-6940-3290DFB17AFD";
+createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
+	rename -uid "5DAD3F05-2845-0160-04AE-F28FA96DDC87";
+	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
+	setAttr ".tgi[0].vl" -type "double2" -1336.8267800057381 -747.66712567088223 ;
+	setAttr ".tgi[0].vh" -type "double2" -206.99962685044528 47.608840001878924 ;
+	setAttr -s 24 ".tgi[0].ni";
+	setAttr ".tgi[0].ni[0].x" 298.09521484375;
+	setAttr ".tgi[0].ni[0].y" -98.809516906738281;
+	setAttr ".tgi[0].ni[0].nvs" 2131;
+	setAttr ".tgi[0].ni[1].x" 538.09521484375;
+	setAttr ".tgi[0].ni[1].y" -98.809516906738281;
+	setAttr ".tgi[0].ni[1].nvs" 1923;
+	setAttr ".tgi[0].ni[2].x" 27.656833648681641;
+	setAttr ".tgi[0].ni[2].y" -570.368408203125;
+	setAttr ".tgi[0].ni[2].nvs" 1923;
+	setAttr ".tgi[0].ni[3].x" -193.77174377441406;
+	setAttr ".tgi[0].ni[3].y" -570.368408203125;
+	setAttr ".tgi[0].ni[3].nvs" 1923;
+	setAttr ".tgi[0].ni[4].x" 46.704380035400391;
+	setAttr ".tgi[0].ni[4].y" -56.082744598388672;
+	setAttr ".tgi[0].ni[4].nvs" 1923;
+	setAttr ".tgi[0].ni[5].x" -174.72419738769531;
+	setAttr ".tgi[0].ni[5].y" -56.082744598388672;
+	setAttr ".tgi[0].ni[5].nvs" 1923;
+	setAttr ".tgi[0].ni[6].x" -162.86544799804688;
+	setAttr ".tgi[0].ni[6].y" -190.76974487304688;
+	setAttr ".tgi[0].ni[6].nvs" 1923;
+	setAttr ".tgi[0].ni[7].x" 58.563121795654297;
+	setAttr ".tgi[0].ni[7].y" -190.76974487304688;
+	setAttr ".tgi[0].ni[7].nvs" 1923;
+	setAttr ".tgi[0].ni[8].x" -177.94410705566406;
+	setAttr ".tgi[0].ni[8].y" -301.88653564453125;
+	setAttr ".tgi[0].ni[8].nvs" 1923;
+	setAttr ".tgi[0].ni[9].x" 43.484462738037109;
+	setAttr ".tgi[0].ni[9].y" -301.88653564453125;
+	setAttr ".tgi[0].ni[9].nvs" 1923;
+	setAttr ".tgi[0].ni[10].x" -189.00985717773438;
+	setAttr ".tgi[0].ni[10].y" -446.55892944335938;
+	setAttr ".tgi[0].ni[10].nvs" 1923;
+	setAttr ".tgi[0].ni[11].x" 32.418720245361328;
+	setAttr ".tgi[0].ni[11].y" -444.177978515625;
+	setAttr ".tgi[0].ni[11].nvs" 1923;
+	setAttr ".tgi[0].ni[12].x" -1232.67431640625;
+	setAttr ".tgi[0].ni[12].y" -34.308010101318359;
+	setAttr ".tgi[0].ni[12].nvs" 1923;
+	setAttr ".tgi[0].ni[13].x" -1011.2457275390625;
+	setAttr ".tgi[0].ni[13].y" -34.308010101318359;
+	setAttr ".tgi[0].ni[13].nvs" 1923;
+	setAttr ".tgi[0].ni[14].x" -1225.5216064453125;
+	setAttr ".tgi[0].ni[14].y" -167.55741882324219;
+	setAttr ".tgi[0].ni[14].nvs" 1923;
+	setAttr ".tgi[0].ni[15].x" -1004.093017578125;
+	setAttr ".tgi[0].ni[15].y" -167.55741882324219;
+	setAttr ".tgi[0].ni[15].nvs" 1923;
+	setAttr ".tgi[0].ni[16].x" -1231.0592041015625;
+	setAttr ".tgi[0].ni[16].y" -302.92190551757812;
+	setAttr ".tgi[0].ni[16].nvs" 1923;
+	setAttr ".tgi[0].ni[17].x" -1009.6306762695312;
+	setAttr ".tgi[0].ni[17].y" -302.92190551757812;
+	setAttr ".tgi[0].ni[17].nvs" 1923;
+	setAttr ".tgi[0].ni[18].x" -1232.3668212890625;
+	setAttr ".tgi[0].ni[18].y" -415.02059936523438;
+	setAttr ".tgi[0].ni[18].nvs" 1923;
+	setAttr ".tgi[0].ni[19].x" -1013.0532836914062;
+	setAttr ".tgi[0].ni[19].y" -415.02059936523438;
+	setAttr ".tgi[0].ni[19].nvs" 1923;
+	setAttr ".tgi[0].ni[20].x" -1240.01953125;
+	setAttr ".tgi[0].ni[20].y" -552.5001220703125;
+	setAttr ".tgi[0].ni[20].nvs" 1923;
+	setAttr ".tgi[0].ni[21].x" -1018.5910034179688;
+	setAttr ".tgi[0].ni[21].y" -552.5001220703125;
+	setAttr ".tgi[0].ni[21].nvs" 1923;
+	setAttr ".tgi[0].ni[22].x" -622.78045654296875;
+	setAttr ".tgi[0].ni[22].y" -66.743499755859375;
+	setAttr ".tgi[0].ni[22].nvs" 2131;
+	setAttr ".tgi[0].ni[23].x" -382.78045654296875;
+	setAttr ".tgi[0].ni[23].y" -66.743499755859375;
+	setAttr ".tgi[0].ni[23].nvs" 1923;
 select -ne :time1;
 	setAttr ".o" 0;
 select -ne :hardwareRenderingGlobals;
@@ -4053,18 +4208,21 @@ select -ne :hardwareRenderingGlobals;
 	setAttr ".fprt" yes;
 	setAttr ".rtfm" 1;
 select -ne :renderPartition;
-	setAttr -s 2 ".st";
+	setAttr -s 4 ".st";
 select -ne :renderGlobalsList1;
 select -ne :defaultShaderList1;
-	setAttr -s 5 ".s";
+	setAttr -s 7 ".s";
 select -ne :postProcessList1;
 	setAttr -s 2 ".p";
+select -ne :defaultRenderUtilityList1;
+	setAttr -s 10 ".u";
 select -ne :defaultRenderingList1;
+select -ne :defaultTextureList1;
+	setAttr -s 10 ".tx";
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
 select -ne :initialShadingGroup;
-	setAttr -s 5 ".dsm";
 	setAttr ".ro" yes;
 select -ne :initialParticleSE;
 	setAttr ".ro" yes;
@@ -4098,8 +4256,12 @@ connectAttr "polyTweakUV1.out" "pCubeShape5.i";
 connectAttr "polyTweakUV1.uvtk[0]" "pCubeShape5.uvst[0].uvtw";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "openPBRSurface1SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "openPBRSurface2SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "openPBRSurface1SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "openPBRSurface2SG.message" ":defaultLightSet.message";
 connectAttr "layerManager.dli[0]" "defaultLayer.id";
 connectAttr "renderLayerManager.rlmi[0]" "defaultRenderLayer.rlid";
 connectAttr ":defaultArnoldDenoiser.msg" ":defaultArnoldRenderOptions.imagers" -na
@@ -4142,10 +4304,487 @@ connectAttr "pCubeShape1.wm" "polyAutoProj5.mp";
 connectAttr "polyAutoProj5.out" "polyMapCut6.ip";
 connectAttr "polyMapCut6.out" "polyMapSewMove12.ip";
 connectAttr "polyMapSewMove12.out" "polyTweakUV6.ip";
+connectAttr "SW_Floating_Platforms1_lambert1_Height_1.ag" "Floating_Platforms_Mat1.b"
+		;
+connectAttr "SW_Floating_Platforms1_lambert1_BaseColor_1.oc" "Floating_Platforms_Mat1.bc"
+		;
+connectAttr "SW_Floating_Platforms1_lambert1_Metallic_1.oa" "Floating_Platforms_Mat1.m"
+		;
+connectAttr "SW_Floating_Platforms1_lambert1_Normal_1.oc" "Floating_Platforms_Mat1.n"
+		;
+connectAttr "SW_Floating_Platforms1_lambert1_Roughness_1.oa" "Floating_Platforms_Mat1.sr"
+		;
+connectAttr "Floating_Platforms_Mat1.oc" "openPBRSurface1SG.ss";
+connectAttr "pCubeShape2.iog" "openPBRSurface1SG.dsm" -na;
+connectAttr "pCubeShape5.iog" "openPBRSurface1SG.dsm" -na;
+connectAttr "pCubeShape3.iog" "openPBRSurface1SG.dsm" -na;
+connectAttr "pCubeShape4.iog" "openPBRSurface1SG.dsm" -na;
+connectAttr "openPBRSurface1SG.msg" "materialInfo1.sg";
+connectAttr "Floating_Platforms_Mat1.msg" "materialInfo1.m";
+connectAttr "SW_Floating_Platforms1_lambert1_BaseColor_1.msg" "materialInfo1.t" 
+		-na;
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms1_lambert1_BaseColor_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms1_lambert1_BaseColor_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms1_lambert1_BaseColor_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms1_lambert1_BaseColor_1.ws"
+		;
+connectAttr "place2dTexture1.c" "SW_Floating_Platforms1_lambert1_BaseColor_1.c";
+connectAttr "place2dTexture1.tf" "SW_Floating_Platforms1_lambert1_BaseColor_1.tf"
+		;
+connectAttr "place2dTexture1.rf" "SW_Floating_Platforms1_lambert1_BaseColor_1.rf"
+		;
+connectAttr "place2dTexture1.mu" "SW_Floating_Platforms1_lambert1_BaseColor_1.mu"
+		;
+connectAttr "place2dTexture1.mv" "SW_Floating_Platforms1_lambert1_BaseColor_1.mv"
+		;
+connectAttr "place2dTexture1.s" "SW_Floating_Platforms1_lambert1_BaseColor_1.s";
+connectAttr "place2dTexture1.wu" "SW_Floating_Platforms1_lambert1_BaseColor_1.wu"
+		;
+connectAttr "place2dTexture1.wv" "SW_Floating_Platforms1_lambert1_BaseColor_1.wv"
+		;
+connectAttr "place2dTexture1.re" "SW_Floating_Platforms1_lambert1_BaseColor_1.re"
+		;
+connectAttr "place2dTexture1.of" "SW_Floating_Platforms1_lambert1_BaseColor_1.of"
+		;
+connectAttr "place2dTexture1.r" "SW_Floating_Platforms1_lambert1_BaseColor_1.ro"
+		;
+connectAttr "place2dTexture1.n" "SW_Floating_Platforms1_lambert1_BaseColor_1.n";
+connectAttr "place2dTexture1.vt1" "SW_Floating_Platforms1_lambert1_BaseColor_1.vt1"
+		;
+connectAttr "place2dTexture1.vt2" "SW_Floating_Platforms1_lambert1_BaseColor_1.vt2"
+		;
+connectAttr "place2dTexture1.vt3" "SW_Floating_Platforms1_lambert1_BaseColor_1.vt3"
+		;
+connectAttr "place2dTexture1.vc1" "SW_Floating_Platforms1_lambert1_BaseColor_1.vc1"
+		;
+connectAttr "place2dTexture1.o" "SW_Floating_Platforms1_lambert1_BaseColor_1.uv"
+		;
+connectAttr "place2dTexture1.ofs" "SW_Floating_Platforms1_lambert1_BaseColor_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms1_lambert1_Height_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms1_lambert1_Height_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms1_lambert1_Height_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms1_lambert1_Height_1.ws"
+		;
+connectAttr "place2dTexture2.c" "SW_Floating_Platforms1_lambert1_Height_1.c";
+connectAttr "place2dTexture2.tf" "SW_Floating_Platforms1_lambert1_Height_1.tf";
+connectAttr "place2dTexture2.rf" "SW_Floating_Platforms1_lambert1_Height_1.rf";
+connectAttr "place2dTexture2.mu" "SW_Floating_Platforms1_lambert1_Height_1.mu";
+connectAttr "place2dTexture2.mv" "SW_Floating_Platforms1_lambert1_Height_1.mv";
+connectAttr "place2dTexture2.s" "SW_Floating_Platforms1_lambert1_Height_1.s";
+connectAttr "place2dTexture2.wu" "SW_Floating_Platforms1_lambert1_Height_1.wu";
+connectAttr "place2dTexture2.wv" "SW_Floating_Platforms1_lambert1_Height_1.wv";
+connectAttr "place2dTexture2.re" "SW_Floating_Platforms1_lambert1_Height_1.re";
+connectAttr "place2dTexture2.of" "SW_Floating_Platforms1_lambert1_Height_1.of";
+connectAttr "place2dTexture2.r" "SW_Floating_Platforms1_lambert1_Height_1.ro";
+connectAttr "place2dTexture2.n" "SW_Floating_Platforms1_lambert1_Height_1.n";
+connectAttr "place2dTexture2.vt1" "SW_Floating_Platforms1_lambert1_Height_1.vt1"
+		;
+connectAttr "place2dTexture2.vt2" "SW_Floating_Platforms1_lambert1_Height_1.vt2"
+		;
+connectAttr "place2dTexture2.vt3" "SW_Floating_Platforms1_lambert1_Height_1.vt3"
+		;
+connectAttr "place2dTexture2.vc1" "SW_Floating_Platforms1_lambert1_Height_1.vc1"
+		;
+connectAttr "place2dTexture2.o" "SW_Floating_Platforms1_lambert1_Height_1.uv";
+connectAttr "place2dTexture2.ofs" "SW_Floating_Platforms1_lambert1_Height_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms1_lambert1_Metallic_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms1_lambert1_Metallic_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms1_lambert1_Metallic_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms1_lambert1_Metallic_1.ws"
+		;
+connectAttr "place2dTexture3.c" "SW_Floating_Platforms1_lambert1_Metallic_1.c";
+connectAttr "place2dTexture3.tf" "SW_Floating_Platforms1_lambert1_Metallic_1.tf"
+		;
+connectAttr "place2dTexture3.rf" "SW_Floating_Platforms1_lambert1_Metallic_1.rf"
+		;
+connectAttr "place2dTexture3.mu" "SW_Floating_Platforms1_lambert1_Metallic_1.mu"
+		;
+connectAttr "place2dTexture3.mv" "SW_Floating_Platforms1_lambert1_Metallic_1.mv"
+		;
+connectAttr "place2dTexture3.s" "SW_Floating_Platforms1_lambert1_Metallic_1.s";
+connectAttr "place2dTexture3.wu" "SW_Floating_Platforms1_lambert1_Metallic_1.wu"
+		;
+connectAttr "place2dTexture3.wv" "SW_Floating_Platforms1_lambert1_Metallic_1.wv"
+		;
+connectAttr "place2dTexture3.re" "SW_Floating_Platforms1_lambert1_Metallic_1.re"
+		;
+connectAttr "place2dTexture3.of" "SW_Floating_Platforms1_lambert1_Metallic_1.of"
+		;
+connectAttr "place2dTexture3.r" "SW_Floating_Platforms1_lambert1_Metallic_1.ro";
+connectAttr "place2dTexture3.n" "SW_Floating_Platforms1_lambert1_Metallic_1.n";
+connectAttr "place2dTexture3.vt1" "SW_Floating_Platforms1_lambert1_Metallic_1.vt1"
+		;
+connectAttr "place2dTexture3.vt2" "SW_Floating_Platforms1_lambert1_Metallic_1.vt2"
+		;
+connectAttr "place2dTexture3.vt3" "SW_Floating_Platforms1_lambert1_Metallic_1.vt3"
+		;
+connectAttr "place2dTexture3.vc1" "SW_Floating_Platforms1_lambert1_Metallic_1.vc1"
+		;
+connectAttr "place2dTexture3.o" "SW_Floating_Platforms1_lambert1_Metallic_1.uv";
+connectAttr "place2dTexture3.ofs" "SW_Floating_Platforms1_lambert1_Metallic_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms1_lambert1_Normal_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms1_lambert1_Normal_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms1_lambert1_Normal_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms1_lambert1_Normal_1.ws"
+		;
+connectAttr "place2dTexture4.c" "SW_Floating_Platforms1_lambert1_Normal_1.c";
+connectAttr "place2dTexture4.tf" "SW_Floating_Platforms1_lambert1_Normal_1.tf";
+connectAttr "place2dTexture4.rf" "SW_Floating_Platforms1_lambert1_Normal_1.rf";
+connectAttr "place2dTexture4.mu" "SW_Floating_Platforms1_lambert1_Normal_1.mu";
+connectAttr "place2dTexture4.mv" "SW_Floating_Platforms1_lambert1_Normal_1.mv";
+connectAttr "place2dTexture4.s" "SW_Floating_Platforms1_lambert1_Normal_1.s";
+connectAttr "place2dTexture4.wu" "SW_Floating_Platforms1_lambert1_Normal_1.wu";
+connectAttr "place2dTexture4.wv" "SW_Floating_Platforms1_lambert1_Normal_1.wv";
+connectAttr "place2dTexture4.re" "SW_Floating_Platforms1_lambert1_Normal_1.re";
+connectAttr "place2dTexture4.of" "SW_Floating_Platforms1_lambert1_Normal_1.of";
+connectAttr "place2dTexture4.r" "SW_Floating_Platforms1_lambert1_Normal_1.ro";
+connectAttr "place2dTexture4.n" "SW_Floating_Platforms1_lambert1_Normal_1.n";
+connectAttr "place2dTexture4.vt1" "SW_Floating_Platforms1_lambert1_Normal_1.vt1"
+		;
+connectAttr "place2dTexture4.vt2" "SW_Floating_Platforms1_lambert1_Normal_1.vt2"
+		;
+connectAttr "place2dTexture4.vt3" "SW_Floating_Platforms1_lambert1_Normal_1.vt3"
+		;
+connectAttr "place2dTexture4.vc1" "SW_Floating_Platforms1_lambert1_Normal_1.vc1"
+		;
+connectAttr "place2dTexture4.o" "SW_Floating_Platforms1_lambert1_Normal_1.uv";
+connectAttr "place2dTexture4.ofs" "SW_Floating_Platforms1_lambert1_Normal_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms1_lambert1_Roughness_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms1_lambert1_Roughness_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms1_lambert1_Roughness_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms1_lambert1_Roughness_1.ws"
+		;
+connectAttr "place2dTexture5.c" "SW_Floating_Platforms1_lambert1_Roughness_1.c";
+connectAttr "place2dTexture5.tf" "SW_Floating_Platforms1_lambert1_Roughness_1.tf"
+		;
+connectAttr "place2dTexture5.rf" "SW_Floating_Platforms1_lambert1_Roughness_1.rf"
+		;
+connectAttr "place2dTexture5.mu" "SW_Floating_Platforms1_lambert1_Roughness_1.mu"
+		;
+connectAttr "place2dTexture5.mv" "SW_Floating_Platforms1_lambert1_Roughness_1.mv"
+		;
+connectAttr "place2dTexture5.s" "SW_Floating_Platforms1_lambert1_Roughness_1.s";
+connectAttr "place2dTexture5.wu" "SW_Floating_Platforms1_lambert1_Roughness_1.wu"
+		;
+connectAttr "place2dTexture5.wv" "SW_Floating_Platforms1_lambert1_Roughness_1.wv"
+		;
+connectAttr "place2dTexture5.re" "SW_Floating_Platforms1_lambert1_Roughness_1.re"
+		;
+connectAttr "place2dTexture5.of" "SW_Floating_Platforms1_lambert1_Roughness_1.of"
+		;
+connectAttr "place2dTexture5.r" "SW_Floating_Platforms1_lambert1_Roughness_1.ro"
+		;
+connectAttr "place2dTexture5.n" "SW_Floating_Platforms1_lambert1_Roughness_1.n";
+connectAttr "place2dTexture5.vt1" "SW_Floating_Platforms1_lambert1_Roughness_1.vt1"
+		;
+connectAttr "place2dTexture5.vt2" "SW_Floating_Platforms1_lambert1_Roughness_1.vt2"
+		;
+connectAttr "place2dTexture5.vt3" "SW_Floating_Platforms1_lambert1_Roughness_1.vt3"
+		;
+connectAttr "place2dTexture5.vc1" "SW_Floating_Platforms1_lambert1_Roughness_1.vc1"
+		;
+connectAttr "place2dTexture5.o" "SW_Floating_Platforms1_lambert1_Roughness_1.uv"
+		;
+connectAttr "place2dTexture5.ofs" "SW_Floating_Platforms1_lambert1_Roughness_1.fs"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_Roughness_1.oa" "Floating_Platform_Mat2.dr"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_Normal_1.oc" "Floating_Platform_Mat2.n"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_Metallic_1.oa" "Floating_Platform_Mat2.m"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_Height_1.ag" "Floating_Platform_Mat2.b"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_BaseColor_1.oc" "Floating_Platform_Mat2.bc"
+		;
+connectAttr "Floating_Platform_Mat2.oc" "openPBRSurface2SG.ss";
+connectAttr "pCubeShape1.iog" "openPBRSurface2SG.dsm" -na;
+connectAttr "openPBRSurface2SG.msg" "materialInfo2.sg";
+connectAttr "Floating_Platform_Mat2.msg" "materialInfo2.m";
+connectAttr "SW_Floating_Platforms2_lambert1_BaseColor_1.msg" "materialInfo2.t" 
+		-na;
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms2_lambert1_BaseColor_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms2_lambert1_BaseColor_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms2_lambert1_BaseColor_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms2_lambert1_BaseColor_1.ws"
+		;
+connectAttr "place2dTexture6.c" "SW_Floating_Platforms2_lambert1_BaseColor_1.c";
+connectAttr "place2dTexture6.tf" "SW_Floating_Platforms2_lambert1_BaseColor_1.tf"
+		;
+connectAttr "place2dTexture6.rf" "SW_Floating_Platforms2_lambert1_BaseColor_1.rf"
+		;
+connectAttr "place2dTexture6.mu" "SW_Floating_Platforms2_lambert1_BaseColor_1.mu"
+		;
+connectAttr "place2dTexture6.mv" "SW_Floating_Platforms2_lambert1_BaseColor_1.mv"
+		;
+connectAttr "place2dTexture6.s" "SW_Floating_Platforms2_lambert1_BaseColor_1.s";
+connectAttr "place2dTexture6.wu" "SW_Floating_Platforms2_lambert1_BaseColor_1.wu"
+		;
+connectAttr "place2dTexture6.wv" "SW_Floating_Platforms2_lambert1_BaseColor_1.wv"
+		;
+connectAttr "place2dTexture6.re" "SW_Floating_Platforms2_lambert1_BaseColor_1.re"
+		;
+connectAttr "place2dTexture6.of" "SW_Floating_Platforms2_lambert1_BaseColor_1.of"
+		;
+connectAttr "place2dTexture6.r" "SW_Floating_Platforms2_lambert1_BaseColor_1.ro"
+		;
+connectAttr "place2dTexture6.n" "SW_Floating_Platforms2_lambert1_BaseColor_1.n";
+connectAttr "place2dTexture6.vt1" "SW_Floating_Platforms2_lambert1_BaseColor_1.vt1"
+		;
+connectAttr "place2dTexture6.vt2" "SW_Floating_Platforms2_lambert1_BaseColor_1.vt2"
+		;
+connectAttr "place2dTexture6.vt3" "SW_Floating_Platforms2_lambert1_BaseColor_1.vt3"
+		;
+connectAttr "place2dTexture6.vc1" "SW_Floating_Platforms2_lambert1_BaseColor_1.vc1"
+		;
+connectAttr "place2dTexture6.o" "SW_Floating_Platforms2_lambert1_BaseColor_1.uv"
+		;
+connectAttr "place2dTexture6.ofs" "SW_Floating_Platforms2_lambert1_BaseColor_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms2_lambert1_Height_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms2_lambert1_Height_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms2_lambert1_Height_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms2_lambert1_Height_1.ws"
+		;
+connectAttr "place2dTexture7.c" "SW_Floating_Platforms2_lambert1_Height_1.c";
+connectAttr "place2dTexture7.tf" "SW_Floating_Platforms2_lambert1_Height_1.tf";
+connectAttr "place2dTexture7.rf" "SW_Floating_Platforms2_lambert1_Height_1.rf";
+connectAttr "place2dTexture7.mu" "SW_Floating_Platforms2_lambert1_Height_1.mu";
+connectAttr "place2dTexture7.mv" "SW_Floating_Platforms2_lambert1_Height_1.mv";
+connectAttr "place2dTexture7.s" "SW_Floating_Platforms2_lambert1_Height_1.s";
+connectAttr "place2dTexture7.wu" "SW_Floating_Platforms2_lambert1_Height_1.wu";
+connectAttr "place2dTexture7.wv" "SW_Floating_Platforms2_lambert1_Height_1.wv";
+connectAttr "place2dTexture7.re" "SW_Floating_Platforms2_lambert1_Height_1.re";
+connectAttr "place2dTexture7.of" "SW_Floating_Platforms2_lambert1_Height_1.of";
+connectAttr "place2dTexture7.r" "SW_Floating_Platforms2_lambert1_Height_1.ro";
+connectAttr "place2dTexture7.n" "SW_Floating_Platforms2_lambert1_Height_1.n";
+connectAttr "place2dTexture7.vt1" "SW_Floating_Platforms2_lambert1_Height_1.vt1"
+		;
+connectAttr "place2dTexture7.vt2" "SW_Floating_Platforms2_lambert1_Height_1.vt2"
+		;
+connectAttr "place2dTexture7.vt3" "SW_Floating_Platforms2_lambert1_Height_1.vt3"
+		;
+connectAttr "place2dTexture7.vc1" "SW_Floating_Platforms2_lambert1_Height_1.vc1"
+		;
+connectAttr "place2dTexture7.o" "SW_Floating_Platforms2_lambert1_Height_1.uv";
+connectAttr "place2dTexture7.ofs" "SW_Floating_Platforms2_lambert1_Height_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms2_lambert1_Metallic_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms2_lambert1_Metallic_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms2_lambert1_Metallic_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms2_lambert1_Metallic_1.ws"
+		;
+connectAttr "place2dTexture8.c" "SW_Floating_Platforms2_lambert1_Metallic_1.c";
+connectAttr "place2dTexture8.tf" "SW_Floating_Platforms2_lambert1_Metallic_1.tf"
+		;
+connectAttr "place2dTexture8.rf" "SW_Floating_Platforms2_lambert1_Metallic_1.rf"
+		;
+connectAttr "place2dTexture8.mu" "SW_Floating_Platforms2_lambert1_Metallic_1.mu"
+		;
+connectAttr "place2dTexture8.mv" "SW_Floating_Platforms2_lambert1_Metallic_1.mv"
+		;
+connectAttr "place2dTexture8.s" "SW_Floating_Platforms2_lambert1_Metallic_1.s";
+connectAttr "place2dTexture8.wu" "SW_Floating_Platforms2_lambert1_Metallic_1.wu"
+		;
+connectAttr "place2dTexture8.wv" "SW_Floating_Platforms2_lambert1_Metallic_1.wv"
+		;
+connectAttr "place2dTexture8.re" "SW_Floating_Platforms2_lambert1_Metallic_1.re"
+		;
+connectAttr "place2dTexture8.of" "SW_Floating_Platforms2_lambert1_Metallic_1.of"
+		;
+connectAttr "place2dTexture8.r" "SW_Floating_Platforms2_lambert1_Metallic_1.ro";
+connectAttr "place2dTexture8.n" "SW_Floating_Platforms2_lambert1_Metallic_1.n";
+connectAttr "place2dTexture8.vt1" "SW_Floating_Platforms2_lambert1_Metallic_1.vt1"
+		;
+connectAttr "place2dTexture8.vt2" "SW_Floating_Platforms2_lambert1_Metallic_1.vt2"
+		;
+connectAttr "place2dTexture8.vt3" "SW_Floating_Platforms2_lambert1_Metallic_1.vt3"
+		;
+connectAttr "place2dTexture8.vc1" "SW_Floating_Platforms2_lambert1_Metallic_1.vc1"
+		;
+connectAttr "place2dTexture8.o" "SW_Floating_Platforms2_lambert1_Metallic_1.uv";
+connectAttr "place2dTexture8.ofs" "SW_Floating_Platforms2_lambert1_Metallic_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms2_lambert1_Normal_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms2_lambert1_Normal_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms2_lambert1_Normal_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms2_lambert1_Normal_1.ws"
+		;
+connectAttr "place2dTexture9.c" "SW_Floating_Platforms2_lambert1_Normal_1.c";
+connectAttr "place2dTexture9.tf" "SW_Floating_Platforms2_lambert1_Normal_1.tf";
+connectAttr "place2dTexture9.rf" "SW_Floating_Platforms2_lambert1_Normal_1.rf";
+connectAttr "place2dTexture9.mu" "SW_Floating_Platforms2_lambert1_Normal_1.mu";
+connectAttr "place2dTexture9.mv" "SW_Floating_Platforms2_lambert1_Normal_1.mv";
+connectAttr "place2dTexture9.s" "SW_Floating_Platforms2_lambert1_Normal_1.s";
+connectAttr "place2dTexture9.wu" "SW_Floating_Platforms2_lambert1_Normal_1.wu";
+connectAttr "place2dTexture9.wv" "SW_Floating_Platforms2_lambert1_Normal_1.wv";
+connectAttr "place2dTexture9.re" "SW_Floating_Platforms2_lambert1_Normal_1.re";
+connectAttr "place2dTexture9.of" "SW_Floating_Platforms2_lambert1_Normal_1.of";
+connectAttr "place2dTexture9.r" "SW_Floating_Platforms2_lambert1_Normal_1.ro";
+connectAttr "place2dTexture9.n" "SW_Floating_Platforms2_lambert1_Normal_1.n";
+connectAttr "place2dTexture9.vt1" "SW_Floating_Platforms2_lambert1_Normal_1.vt1"
+		;
+connectAttr "place2dTexture9.vt2" "SW_Floating_Platforms2_lambert1_Normal_1.vt2"
+		;
+connectAttr "place2dTexture9.vt3" "SW_Floating_Platforms2_lambert1_Normal_1.vt3"
+		;
+connectAttr "place2dTexture9.vc1" "SW_Floating_Platforms2_lambert1_Normal_1.vc1"
+		;
+connectAttr "place2dTexture9.o" "SW_Floating_Platforms2_lambert1_Normal_1.uv";
+connectAttr "place2dTexture9.ofs" "SW_Floating_Platforms2_lambert1_Normal_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "SW_Floating_Platforms2_lambert1_Roughness_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "SW_Floating_Platforms2_lambert1_Roughness_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "SW_Floating_Platforms2_lambert1_Roughness_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "SW_Floating_Platforms2_lambert1_Roughness_1.ws"
+		;
+connectAttr "place2dTexture10.c" "SW_Floating_Platforms2_lambert1_Roughness_1.c"
+		;
+connectAttr "place2dTexture10.tf" "SW_Floating_Platforms2_lambert1_Roughness_1.tf"
+		;
+connectAttr "place2dTexture10.rf" "SW_Floating_Platforms2_lambert1_Roughness_1.rf"
+		;
+connectAttr "place2dTexture10.mu" "SW_Floating_Platforms2_lambert1_Roughness_1.mu"
+		;
+connectAttr "place2dTexture10.mv" "SW_Floating_Platforms2_lambert1_Roughness_1.mv"
+		;
+connectAttr "place2dTexture10.s" "SW_Floating_Platforms2_lambert1_Roughness_1.s"
+		;
+connectAttr "place2dTexture10.wu" "SW_Floating_Platforms2_lambert1_Roughness_1.wu"
+		;
+connectAttr "place2dTexture10.wv" "SW_Floating_Platforms2_lambert1_Roughness_1.wv"
+		;
+connectAttr "place2dTexture10.re" "SW_Floating_Platforms2_lambert1_Roughness_1.re"
+		;
+connectAttr "place2dTexture10.of" "SW_Floating_Platforms2_lambert1_Roughness_1.of"
+		;
+connectAttr "place2dTexture10.r" "SW_Floating_Platforms2_lambert1_Roughness_1.ro"
+		;
+connectAttr "place2dTexture10.n" "SW_Floating_Platforms2_lambert1_Roughness_1.n"
+		;
+connectAttr "place2dTexture10.vt1" "SW_Floating_Platforms2_lambert1_Roughness_1.vt1"
+		;
+connectAttr "place2dTexture10.vt2" "SW_Floating_Platforms2_lambert1_Roughness_1.vt2"
+		;
+connectAttr "place2dTexture10.vt3" "SW_Floating_Platforms2_lambert1_Roughness_1.vt3"
+		;
+connectAttr "place2dTexture10.vc1" "SW_Floating_Platforms2_lambert1_Roughness_1.vc1"
+		;
+connectAttr "place2dTexture10.o" "SW_Floating_Platforms2_lambert1_Roughness_1.uv"
+		;
+connectAttr "place2dTexture10.ofs" "SW_Floating_Platforms2_lambert1_Roughness_1.fs"
+		;
+connectAttr "Floating_Platforms_Mat1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+		;
+connectAttr "openPBRSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+		;
+connectAttr "SW_Floating_Platforms1_lambert1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+		;
+connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+		;
+connectAttr "SW_Floating_Platforms1_lambert1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+		;
+connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
+		;
+connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
+		;
+connectAttr "SW_Floating_Platforms1_lambert1_Height_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
+		;
+connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
+		;
+connectAttr "SW_Floating_Platforms1_lambert1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
+		;
+connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
+		;
+connectAttr "SW_Floating_Platforms1_lambert1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
+		;
+connectAttr "place2dTexture6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
+		;
+connectAttr "place2dTexture7.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_Height_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
+		;
+connectAttr "place2dTexture8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
+		;
+connectAttr "place2dTexture9.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
+		;
+connectAttr "place2dTexture10.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
+		;
+connectAttr "SW_Floating_Platforms2_lambert1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
+		;
+connectAttr "Floating_Platform_Mat2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
+		;
+connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
+		;
+connectAttr "openPBRSurface1SG.pa" ":renderPartition.st" -na;
+connectAttr "openPBRSurface2SG.pa" ":renderPartition.st" -na;
+connectAttr "Floating_Platforms_Mat1.msg" ":defaultShaderList1.s" -na;
+connectAttr "Floating_Platform_Mat2.msg" ":defaultShaderList1.s" -na;
+connectAttr "place2dTexture1.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture2.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture3.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture4.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture5.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture6.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture7.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture8.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture9.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture10.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
-connectAttr "pCubeShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape2.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape3.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape4.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "pCubeShape5.iog" ":initialShadingGroup.dsm" -na;
+connectAttr "SW_Floating_Platforms1_lambert1_BaseColor_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "SW_Floating_Platforms1_lambert1_Height_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "SW_Floating_Platforms1_lambert1_Metallic_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "SW_Floating_Platforms1_lambert1_Normal_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "SW_Floating_Platforms1_lambert1_Roughness_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "SW_Floating_Platforms2_lambert1_BaseColor_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "SW_Floating_Platforms2_lambert1_Height_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "SW_Floating_Platforms2_lambert1_Metallic_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "SW_Floating_Platforms2_lambert1_Normal_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "SW_Floating_Platforms2_lambert1_Roughness_1.msg" ":defaultTextureList1.tx"
+		 -na;
 // End of SWFloatingPlatform.ma
