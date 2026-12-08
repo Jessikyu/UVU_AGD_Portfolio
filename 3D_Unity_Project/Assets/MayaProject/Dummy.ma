@@ -1,6 +1,6 @@
 //Maya ASCII 2025ff03 scene
 //Name: Dummy.ma
-//Last modified: Mon, Dec 07, 2026 02:47:49 PM
+//Last modified: Mon, Dec 07, 2026 02:56:03 PM
 //Codeset: UTF-8
 requires maya "2025ff03";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" "mtoa" "5.4.8.2";
@@ -12,11 +12,11 @@ fileInfo "product" "Maya 2025";
 fileInfo "version" "2025";
 fileInfo "cutIdentifier" "202512041342-b90de33065";
 fileInfo "osv" "Mac OS X 20.6.2";
-fileInfo "UUID" "959040B3-1D4F-88CB-DE89-BAB3B2BC652E";
+fileInfo "UUID" "AD46B6A7-B248-66A6-DFF8-A2B9450052B5";
 createNode transform -s -n "persp";
 	rename -uid "50A247D5-C042-AED7-01B4-DCB89E9990C4";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -16.631399841237553 -5.9043634044987101 32.686127276263434 ;
+	setAttr ".t" -type "double3" -6.7941063926976044 3.8693264159506326 14.028040016638139 ;
 	setAttr ".r" -type "double3" 24.861647364793285 -27.800000000003401 0 ;
 	setAttr ".rp" -type "double3" 2.6645352591003757e-15 0 0 ;
 	setAttr ".rpt" -type "double3" -1.2133253466090372e-15 1.9721522630525295e-31 -2.2346672989230386e-15 ;
@@ -24,7 +24,7 @@ createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "3E7BF761-AD4B-B431-9D2F-639FCB2FAE79";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999986;
-	setAttr ".coi" 40.035028349189162;
+	setAttr ".coi" 16.788059185729722;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
