@@ -3,7 +3,62 @@ guid: b689eb0e626064fd9a4155ac596adcc6
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Base_Sword_Base_Sword_Mat
+    second: {fileID: 2100000, guid: 817e8417799ec47bbaba4bc55f5a1d00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Door_Frame_Mat
+    second: {fileID: 2100000, guid: 6e66eb2bc63e04f3b8081bb5bc4b445d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Door_Mat
+    second: {fileID: 2100000, guid: 9fa30031ac6144f4590f1982491e2f3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Floor_Mat
+    second: {fileID: 2100000, guid: 284aebf042bf14f89b7cd39ae935a3cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lantern_Lantern_Mat
+    second: {fileID: 2100000, guid: f4e27f1eec70c402e8094cf6f4eae1f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Modular_Crates_Long_Crate_Mat
+    second: {fileID: 2100000, guid: ad952d8b9d5d84dc0844a92f17141e69, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Modular_Crates_Regular_Crate_Mat
+    second: {fileID: 2100000, guid: ddc899a99029549ca99c4687107c97f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Modular_Crates_Small_Crate_Mat
+    second: {fileID: 2100000, guid: 8f154826e8cf8437f86d8b2835440983, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Modular_Crates_Small_Long_Crate_Mat
+    second: {fileID: 2100000, guid: 369207d7df00e403cb499f5e3b4ecf31, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Modular_Crates_Tall_Crate_Mat
+    second: {fileID: 2100000, guid: bd49e8ca4eb5b4232ad36f439d88de8b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Walls_Mat
+    second: {fileID: 2100000, guid: d1da91e2a0893419b9cf7fc5dc2cfc0e, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
