@@ -1,6 +1,6 @@
 //Maya ASCII 2025ff03 scene
 //Name: Dungeon_Room.ma
-//Last modified: Tue, Dec 08, 2026 07:56:27 PM
+//Last modified: Wed, Dec 09, 2026 09:51:19 AM
 //Codeset: UTF-8
 file -rdi 1 -ns "Modular_Crates" -rfn "Modular_CratesRN" -op "v=0;" -typ "mayaAscii"
 		 "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Modular_Crates.ma";
@@ -20,18 +20,18 @@ fileInfo "product" "Maya 2025";
 fileInfo "version" "2025";
 fileInfo "cutIdentifier" "202512041342-b90de33065";
 fileInfo "osv" "Mac OS X 20.6.2";
-fileInfo "UUID" "186B5180-D344-16D9-DDE0-6FAE14C677FF";
+fileInfo "UUID" "65665F73-C349-A87B-C16E-A0AD4127920E";
 createNode transform -s -n "persp";
 	rename -uid "B65DE531-D54B-1FE1-A4D7-84B9F3C9BED0";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 44.214162764903222 25.513208496411984 1.0492135148963748 ;
-	setAttr ".r" -type "double3" -379.19999999285881 -2437.5999999992196 0 ;
+	setAttr ".t" -type "double3" 4.7259035713295638 15.28691748858677 31.244559513661315 ;
+	setAttr ".r" -type "double3" -376.79999999229278 -2515.9999999997103 1.9927007948989827e-16 ;
 	setAttr ".rpt" -type "double3" -4.8646324452650431e-18 7.8889622364975861e-18 -5.7448114302870475e-17 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "834AC105-5544-075A-89C7-EB84605CCD35";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999986;
-	setAttr ".coi" 48.358070333611025;
+	setAttr ".coi" 30.135532161758899;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -124585,20 +124585,20 @@ createNode mesh -n "polySurfaceShape3" -p "|Dungeon_Room|Weapons|Base_Sword2|Bas
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "8DB80E03-D44D-CA7D-FD87-CB939F4008EE";
-	setAttr -s 12 ".lnk";
-	setAttr -s 12 ".slnk";
+	rename -uid "5EB783CF-1C46-1FD3-B64B-F7AA8AF1AF80";
+	setAttr -s 13 ".lnk";
+	setAttr -s 13 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "EB5CC6C2-DE49-32ED-063E-6E899F12A50A";
+	rename -uid "CB8A98BD-E948-AAD4-F5DE-9890DFEF1EEC";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "B5ED4C77-6A46-B5BF-4C22-B9AD6208F105";
+	rename -uid "A1CE4C8C-DD49-8278-06D8-3AAA1C15849B";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "DDF6AED2-094A-9C50-B825-F7BB5025C401";
+	rename -uid "414DD7BC-EC4C-2715-274B-629221209E2F";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "1CF31724-C342-16F0-CA01-598E04F9F219";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "5A5E8CD8-FD41-7F38-BEB5-2FAC3B787394";
+	rename -uid "563B26AE-C544-5ADA-3B51-3FBECBEB4EA8";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "CC09EB84-DD43-1567-4256-999E4A04EBFC";
 	setAttr ".g" yes;
@@ -124639,7 +124639,7 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n"
 		+ "            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 16384\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n"
 		+ "            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n"
-		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1814\n            -height 1136\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
+		+ "            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1806\n            -height 1136\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n"
 		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n"
 		+ "            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n"
 		+ "            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n"
@@ -124663,8 +124663,8 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n"
 		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n"
 		+ "\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1814\\n    -height 1136\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1814\\n    -height 1136\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1806\\n    -height 1136\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -cam `findStartUpCamera persp` \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 0\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 16384\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1806\\n    -height 1136\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -124739,24 +124739,6 @@ createNode shadingEngine -n "openPBRSurface3SG";
 	setAttr ".ro" yes;
 createNode materialInfo -n "materialInfo3";
 	rename -uid "F2105021-9B49-2E9E-492F-2AA7E7DF2F9E";
-createNode file -n "Dungeon_Floor_standardSurface1_BaseMap_1";
-	rename -uid "AAACCB0C-1749-66EA-A480-7B957C8299CD";
-	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Floor_Texture/Dungeon_Floor_standardSurface1_BaseMap.png";
-	setAttr ".cs" -type "string" "sRGB";
-createNode place2dTexture -n "place2dTexture7";
-	rename -uid "9DCFD065-A643-59E5-BFEC-E7BE5DDD9F58";
-createNode file -n "Dungeon_Floor_standardSurface1_MaskMap_1";
-	rename -uid "CCEBD0E1-2947-27FF-68B9-56B0C65810ED";
-	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Floor_Texture/Dungeon_Floor_standardSurface1_MaskMap.png";
-	setAttr ".cs" -type "string" "sRGB";
-createNode place2dTexture -n "place2dTexture9";
-	rename -uid "BB46C301-144F-198C-1E13-C8BFFC13910C";
-createNode file -n "Dungeon_Floor_standardSurface1_Normal_1";
-	rename -uid "B78B6E88-884D-4750-9573-0A97C77AF495";
-	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Floor_Texture/Dungeon_Floor_standardSurface1_Normal.png";
-	setAttr ".cs" -type "string" "sRGB";
-createNode place2dTexture -n "place2dTexture10";
-	rename -uid "D14EA585-4B4C-1442-743D-289EE8273964";
 createNode reference -n "Modular_CratesRN";
 	rename -uid "F3EA186F-6346-1FD2-AEC5-CCAE9CB2B645";
 	setAttr ".ed" -type "dataReferenceEdits" 
@@ -124839,84 +124821,6 @@ createNode reference -n "Base_SwordRN";
 		"";
 	setAttr ".ptag" -type "string" "";
 lockNode -l 1 ;
-createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "C72463A6-8A46-AC85-05BB-B5843329251E";
-	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" -2184.5237227186362 -651.20757222179714 ;
-	setAttr ".tgi[0].vh" -type "double2" -1533.3332724041436 -192.84001328638433 ;
-	setAttr -s 24 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" -776.0343017578125;
-	setAttr ".tgi[0].ni[0].y" -150.54969787597656;
-	setAttr ".tgi[0].ni[0].nvs" 1923;
-	setAttr ".tgi[0].ni[1].x" -2652.859375;
-	setAttr ".tgi[0].ni[1].y" -486.76412963867188;
-	setAttr ".tgi[0].ni[1].nvs" 1923;
-	setAttr ".tgi[0].ni[2].x" -1290.299560546875;
-	setAttr ".tgi[0].ni[2].y" -158.37245178222656;
-	setAttr ".tgi[0].ni[2].nvs" 1923;
-	setAttr ".tgi[0].ni[3].x" -1324.5784912109375;
-	setAttr ".tgi[0].ni[3].y" -325.75485229492188;
-	setAttr ".tgi[0].ni[3].nvs" 1923;
-	setAttr ".tgi[0].ni[4].x" 155.23808288574219;
-	setAttr ".tgi[0].ni[4].y" -180.95237731933594;
-	setAttr ".tgi[0].ni[4].nvs" 2131;
-	setAttr ".tgi[0].ni[5].x" -333.33331298828125;
-	setAttr ".tgi[0].ni[5].y" -234.5238037109375;
-	setAttr ".tgi[0].ni[5].nvs" 1923;
-	setAttr ".tgi[0].ni[6].x" -1511.7281494140625;
-	setAttr ".tgi[0].ni[6].y" -158.37245178222656;
-	setAttr ".tgi[0].ni[6].nvs" 1923;
-	setAttr ".tgi[0].ni[7].x" -2401.549560546875;
-	setAttr ".tgi[0].ni[7].y" -625.2874755859375;
-	setAttr ".tgi[0].ni[7].nvs" 1923;
-	setAttr ".tgi[0].ni[8].x" -1587.981689453125;
-	setAttr ".tgi[0].ni[8].y" -514.300537109375;
-	setAttr ".tgi[0].ni[8].nvs" 1923;
-	setAttr ".tgi[0].ni[9].x" -2633.971923828125;
-	setAttr ".tgi[0].ni[9].y" -653.8717041015625;
-	setAttr ".tgi[0].ni[9].nvs" 1923;
-	setAttr ".tgi[0].ni[10].x" -1764.040283203125;
-	setAttr ".tgi[0].ni[10].y" -270.30783081054688;
-	setAttr ".tgi[0].ni[10].nvs" 1923;
-	setAttr ".tgi[0].ni[11].x" -2004.040283203125;
-	setAttr ".tgi[0].ni[11].y" -273.41738891601562;
-	setAttr ".tgi[0].ni[11].nvs" 2131;
-	setAttr ".tgi[0].ni[12].x" -364.28567504882812;
-	setAttr ".tgi[0].ni[12].y" -589.28570556640625;
-	setAttr ".tgi[0].ni[12].nvs" 1923;
-	setAttr ".tgi[0].ni[13].x" -2431.430908203125;
-	setAttr ".tgi[0].ni[13].y" -486.76412963867188;
-	setAttr ".tgi[0].ni[13].nvs" 1923;
-	setAttr ".tgi[0].ni[14].x" -111.90474700927734;
-	setAttr ".tgi[0].ni[14].y" -234.5238037109375;
-	setAttr ".tgi[0].ni[14].nvs" 1923;
-	setAttr ".tgi[0].ni[15].x" -149.99996948242188;
-	setAttr ".tgi[0].ni[15].y" -398.80950927734375;
-	setAttr ".tgi[0].ni[15].nvs" 1923;
-	setAttr ".tgi[0].ni[16].x" -1546.007080078125;
-	setAttr ".tgi[0].ni[16].y" -325.75485229492188;
-	setAttr ".tgi[0].ni[16].nvs" 1923;
-	setAttr ".tgi[0].ni[17].x" -371.42852783203125;
-	setAttr ".tgi[0].ni[17].y" -398.80950927734375;
-	setAttr ".tgi[0].ni[17].nvs" 1923;
-	setAttr ".tgi[0].ni[18].x" -1366.5531005859375;
-	setAttr ".tgi[0].ni[18].y" -514.300537109375;
-	setAttr ".tgi[0].ni[18].nvs" 1923;
-	setAttr ".tgi[0].ni[19].x" 395.23809814453125;
-	setAttr ".tgi[0].ni[19].y" -180.95237731933594;
-	setAttr ".tgi[0].ni[19].nvs" 1923;
-	setAttr ".tgi[0].ni[20].x" -1016.0343017578125;
-	setAttr ".tgi[0].ni[20].y" -150.54969787597656;
-	setAttr ".tgi[0].ni[20].nvs" 2131;
-	setAttr ".tgi[0].ni[21].x" -142.85708618164062;
-	setAttr ".tgi[0].ni[21].y" -589.28570556640625;
-	setAttr ".tgi[0].ni[21].nvs" 1923;
-	setAttr ".tgi[0].ni[22].x" -2659.9619140625;
-	setAttr ".tgi[0].ni[22].y" -324.05413818359375;
-	setAttr ".tgi[0].ni[22].nvs" 1923;
-	setAttr ".tgi[0].ni[23].x" -2438.533203125;
-	setAttr ".tgi[0].ni[23].y" -324.05413818359375;
-	setAttr ".tgi[0].ni[23].nvs" 1923;
 createNode reference -n "LanternRN";
 	rename -uid "DD02682E-2E4F-8E64-7470-AEB6F0001EF1";
 	setAttr -s 15 ".phl";
@@ -124974,6 +124878,201 @@ createNode reference -n "LanternRN";
 		"";
 	setAttr ".ptag" -type "string" "";
 lockNode -l 1 ;
+createNode file -n "Dungeon_Floor_standardSurface1_BaseColor_1";
+	rename -uid "456B5897-EC46-3941-1EBD-2DA1AB68D738";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Floor/Dungeon_Floor_standardSurface1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture7";
+	rename -uid "B6C6A29D-874B-A08C-D4CB-2D9D118604E9";
+createNode file -n "Dungeon_Floor_standardSurface1_Height_1";
+	rename -uid "ECF16CBE-E040-63E6-4974-91A4DE56D3C8";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Floor/Dungeon_Floor_standardSurface1_Height.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture8";
+	rename -uid "7F08A2F4-C54D-F9EC-6F95-A389DF4D8D28";
+createNode file -n "Dungeon_Floor_standardSurface1_Metallic_1";
+	rename -uid "DBBD1917-1542-B4A6-6078-1FA2F9826E36";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Floor/Dungeon_Floor_standardSurface1_Metallic.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture9";
+	rename -uid "1B1EA53B-6444-5B30-C45F-95952A4B2DB8";
+createNode file -n "Dungeon_Floor_standardSurface1_Normal_1";
+	rename -uid "09068A64-4F46-76D8-B175-F8BC293033B7";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Floor/Dungeon_Floor_standardSurface1_Normal.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture10";
+	rename -uid "51A0F239-1349-2AB3-9529-ABA53E9E3CA1";
+createNode file -n "Dungeon_Floor_standardSurface1_Roughness_1";
+	rename -uid "5B81A4B1-014B-D9A6-9859-7B82B0FCBE48";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Floor/Dungeon_Floor_standardSurface1_Roughness.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture11";
+	rename -uid "57381343-4449-0B50-9606-2D95253B25D3";
+createNode openPBRSurface -n "Walls_Mat";
+	rename -uid "2E5E0E3B-D143-D15B-A017-85A0B0C97A59";
+createNode shadingEngine -n "openPBRSurface4SG";
+	rename -uid "AAFD4117-8041-5BD1-C5F0-089A54DC2840";
+	setAttr ".ihi" 0;
+	setAttr -s 4 ".dsm";
+	setAttr ".ro" yes;
+createNode materialInfo -n "materialInfo4";
+	rename -uid "7145E47C-6746-F22D-A400-EEB521712350";
+createNode file -n "Dungeon_Walls_standardSurface1_BaseColor_1";
+	rename -uid "7A44715C-E34E-D70E-B21D-B49739CDE3EF";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Walls/Dungeon_Walls_standardSurface1_BaseColor.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture12";
+	rename -uid "64C776A6-4D40-EA72-BAD4-5C9F0E7A81ED";
+createNode file -n "Dungeon_Walls_standardSurface1_Height_1";
+	rename -uid "B4D664DB-CE4A-2DEB-7094-8D9CCA8923E7";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Walls/Dungeon_Walls_standardSurface1_Height.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture13";
+	rename -uid "E090CBB6-A54C-C724-3DC3-758DDA9091A9";
+createNode file -n "Dungeon_Walls_standardSurface1_Metallic_1";
+	rename -uid "4A45D4D5-0641-9270-356E-CA96F2AFCF46";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Walls/Dungeon_Walls_standardSurface1_Metallic.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture14";
+	rename -uid "1B1FC05C-0F4B-9587-3765-A9B3F4A8CFB3";
+createNode file -n "Dungeon_Walls_standardSurface1_Normal_1";
+	rename -uid "EC711741-764D-A936-7E9A-2E84AC39E308";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Walls/Dungeon_Walls_standardSurface1_Normal.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture15";
+	rename -uid "7AD60A81-2C4B-8371-5372-F5BFC7E67AF4";
+createNode file -n "Dungeon_Walls_standardSurface1_Roughness_1";
+	rename -uid "DF5C704E-3049-B37D-5693-1184C23ACBD5";
+	setAttr ".ftn" -type "string" "/Users/jessiegrulich/UVU/UVU_AGD_Repo/UVU_AGD_Portfolio/3D_Unity_Project/Assets/MayaProject//Textures/Dungeon_Bones_Textures/Dungeon_Walls/Dungeon_Walls_standardSurface1_Roughness.png";
+	setAttr ".cs" -type "string" "sRGB";
+createNode place2dTexture -n "place2dTexture16";
+	rename -uid "97C542D2-AC4B-E16D-CFDB-FDB9E56918B4";
+createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
+	rename -uid "E7D90E2C-8D41-89D1-A03C-F1852BA2A271";
+	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
+	setAttr ".tgi[0].vl" -type "double2" -2037.3398597266871 -2656.9036195269086 ;
+	setAttr ".tgi[0].vh" -type "double2" 1882.8793347229191 102.50616878279419 ;
+	setAttr -s 40 ".tgi[0].ni";
+	setAttr ".tgi[0].ni[0].x" -283.214599609375;
+	setAttr ".tgi[0].ni[0].y" -565.89276123046875;
+	setAttr ".tgi[0].ni[0].nvs" 1923;
+	setAttr ".tgi[0].ni[1].x" -504.6431884765625;
+	setAttr ".tgi[0].ni[1].y" -565.89276123046875;
+	setAttr ".tgi[0].ni[1].nvs" 1923;
+	setAttr ".tgi[0].ni[2].x" 14.880556106567383;
+	setAttr ".tgi[0].ni[2].y" -157.55946350097656;
+	setAttr ".tgi[0].ni[2].nvs" 2131;
+	setAttr ".tgi[0].ni[3].x" -750.3470458984375;
+	setAttr ".tgi[0].ni[3].y" -777.15447998046875;
+	setAttr ".tgi[0].ni[3].nvs" 1923;
+	setAttr ".tgi[0].ni[4].x" -1290.299560546875;
+	setAttr ".tgi[0].ni[4].y" -158.37245178222656;
+	setAttr ".tgi[0].ni[4].nvs" 1923;
+	setAttr ".tgi[0].ni[5].x" -252.26226806640625;
+	setAttr ".tgi[0].ni[5].y" -211.13088989257812;
+	setAttr ".tgi[0].ni[5].nvs" 1923;
+	setAttr ".tgi[0].ni[6].x" -1599.3402099609375;
+	setAttr ".tgi[0].ni[6].y" -768.2415771484375;
+	setAttr ".tgi[0].ni[6].nvs" 1923;
+	setAttr ".tgi[0].ni[7].x" -1377.91162109375;
+	setAttr ".tgi[0].ni[7].y" -768.2415771484375;
+	setAttr ".tgi[0].ni[7].nvs" 1923;
+	setAttr ".tgi[0].ni[8].x" -1601.3040771484375;
+	setAttr ".tgi[0].ni[8].y" -897.61181640625;
+	setAttr ".tgi[0].ni[8].nvs" 1923;
+	setAttr ".tgi[0].ni[9].x" -1379.87548828125;
+	setAttr ".tgi[0].ni[9].y" -897.61181640625;
+	setAttr ".tgi[0].ni[9].nvs" 1923;
+	setAttr ".tgi[0].ni[10].x" -1612.12890625;
+	setAttr ".tgi[0].ni[10].y" -1028.7542724609375;
+	setAttr ".tgi[0].ni[10].nvs" 1923;
+	setAttr ".tgi[0].ni[11].x" -1390.700439453125;
+	setAttr ".tgi[0].ni[11].y" -1028.7542724609375;
+	setAttr ".tgi[0].ni[11].nvs" 1923;
+	setAttr ".tgi[0].ni[12].x" -1622.953857421875;
+	setAttr ".tgi[0].ni[12].y" -1163.441162109375;
+	setAttr ".tgi[0].ni[12].nvs" 1923;
+	setAttr ".tgi[0].ni[13].x" -1401.5252685546875;
+	setAttr ".tgi[0].ni[13].y" -1163.441162109375;
+	setAttr ".tgi[0].ni[13].nvs" 1923;
+	setAttr ".tgi[0].ni[14].x" -1639.09521484375;
+	setAttr ".tgi[0].ni[14].y" -1283.950439453125;
+	setAttr ".tgi[0].ni[14].nvs" 1923;
+	setAttr ".tgi[0].ni[15].x" -1417.666748046875;
+	setAttr ".tgi[0].ni[15].y" -1283.950439453125;
+	setAttr ".tgi[0].ni[15].nvs" 1923;
+	setAttr ".tgi[0].ni[16].x" 242.19223022460938;
+	setAttr ".tgi[0].ni[16].y" -776.16552734375;
+	setAttr ".tgi[0].ni[16].nvs" 1923;
+	setAttr ".tgi[0].ni[17].x" 2.1922366619110107;
+	setAttr ".tgi[0].ni[17].y" -776.16552734375;
+	setAttr ".tgi[0].ni[17].nvs" 2131;
+	setAttr ".tgi[0].ni[18].x" -453.37542724609375;
+	setAttr ".tgi[0].ni[18].y" -723.7392578125;
+	setAttr ".tgi[0].ni[18].nvs" 1923;
+	setAttr ".tgi[0].ni[19].x" -231.94683837890625;
+	setAttr ".tgi[0].ni[19].y" -723.7392578125;
+	setAttr ".tgi[0].ni[19].nvs" 1923;
+	setAttr ".tgi[0].ni[20].x" -468.16070556640625;
+	setAttr ".tgi[0].ni[20].y" -864.34027099609375;
+	setAttr ".tgi[0].ni[20].nvs" 1923;
+	setAttr ".tgi[0].ni[21].x" -246.73214721679688;
+	setAttr ".tgi[0].ni[21].y" -864.34027099609375;
+	setAttr ".tgi[0].ni[21].nvs" 1923;
+	setAttr ".tgi[0].ni[22].x" -482.94601440429688;
+	setAttr ".tgi[0].ni[22].y" -1007.6981201171875;
+	setAttr ".tgi[0].ni[22].nvs" 1923;
+	setAttr ".tgi[0].ni[23].x" -261.5174560546875;
+	setAttr ".tgi[0].ni[23].y" -1007.6981201171875;
+	setAttr ".tgi[0].ni[23].nvs" 1923;
+	setAttr ".tgi[0].ni[24].x" -528.3792724609375;
+	setAttr ".tgi[0].ni[24].y" -1168.204833984375;
+	setAttr ".tgi[0].ni[24].nvs" 1923;
+	setAttr ".tgi[0].ni[25].x" -306.95068359375;
+	setAttr ".tgi[0].ni[25].y" -1168.204833984375;
+	setAttr ".tgi[0].ni[25].nvs" 1923;
+	setAttr ".tgi[0].ni[26].x" -526.08880615234375;
+	setAttr ".tgi[0].ni[26].y" -1312.461181640625;
+	setAttr ".tgi[0].ni[26].nvs" 1923;
+	setAttr ".tgi[0].ni[27].x" -304.66021728515625;
+	setAttr ".tgi[0].ni[27].y" -1312.461181640625;
+	setAttr ".tgi[0].ni[27].nvs" 1923;
+	setAttr ".tgi[0].ni[28].x" -1016.0343017578125;
+	setAttr ".tgi[0].ni[28].y" -150.54969787597656;
+	setAttr ".tgi[0].ni[28].nvs" 2131;
+	setAttr ".tgi[0].ni[29].x" -1324.5784912109375;
+	setAttr ".tgi[0].ni[29].y" -325.75485229492188;
+	setAttr ".tgi[0].ni[29].nvs" 1923;
+	setAttr ".tgi[0].ni[30].x" -1546.007080078125;
+	setAttr ".tgi[0].ni[30].y" -325.75485229492188;
+	setAttr ".tgi[0].ni[30].nvs" 1923;
+	setAttr ".tgi[0].ni[31].x" -1587.981689453125;
+	setAttr ".tgi[0].ni[31].y" -514.300537109375;
+	setAttr ".tgi[0].ni[31].nvs" 1923;
+	setAttr ".tgi[0].ni[32].x" -990.3470458984375;
+	setAttr ".tgi[0].ni[32].y" -780.2640380859375;
+	setAttr ".tgi[0].ni[32].nvs" 2131;
+	setAttr ".tgi[0].ni[33].x" -1511.7281494140625;
+	setAttr ".tgi[0].ni[33].y" -158.37245178222656;
+	setAttr ".tgi[0].ni[33].nvs" 1923;
+	setAttr ".tgi[0].ni[34].x" 254.88056945800781;
+	setAttr ".tgi[0].ni[34].y" -157.55946350097656;
+	setAttr ".tgi[0].ni[34].nvs" 1923;
+	setAttr ".tgi[0].ni[35].x" -1366.5531005859375;
+	setAttr ".tgi[0].ni[35].y" -514.300537109375;
+	setAttr ".tgi[0].ni[35].nvs" 1923;
+	setAttr ".tgi[0].ni[36].x" -776.0343017578125;
+	setAttr ".tgi[0].ni[36].y" -150.54969787597656;
+	setAttr ".tgi[0].ni[36].nvs" 1923;
+	setAttr ".tgi[0].ni[37].x" -511.78604125976562;
+	setAttr ".tgi[0].ni[37].y" -375.41659545898438;
+	setAttr ".tgi[0].ni[37].nvs" 1923;
+	setAttr ".tgi[0].ni[38].x" -290.35748291015625;
+	setAttr ".tgi[0].ni[38].y" -375.41659545898438;
+	setAttr ".tgi[0].ni[38].nvs" 1923;
+	setAttr ".tgi[0].ni[39].x" -473.69082641601562;
+	setAttr ".tgi[0].ni[39].y" -211.13088989257812;
+	setAttr ".tgi[0].ni[39].nvs" 1923;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -124993,7 +125092,7 @@ select -ne :renderPartition;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 12 ".st";
+	setAttr -s 13 ".st";
 	setAttr -cb on ".an";
 	setAttr -cb on ".pt";
 select -ne :renderGlobalsList1;
@@ -125006,7 +125105,7 @@ select -ne :defaultShaderList1;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 15 ".s";
+	setAttr -s 16 ".s";
 select -ne :postProcessList1;
 	setAttr -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -125014,11 +125113,11 @@ select -ne :postProcessList1;
 	setAttr -cb on ".bnm";
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
-	setAttr -s 41 ".u";
+	setAttr -s 48 ".u";
 select -ne :defaultRenderingList1;
 	setAttr -s 4 ".r";
 select -ne :defaultTextureList1;
-	setAttr -s 36 ".tx";
+	setAttr -s 43 ".tx";
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
@@ -125027,7 +125126,6 @@ select -ne :initialShadingGroup;
 	setAttr -cb on ".ihi";
 	setAttr -av -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 5 ".dsm";
 	setAttr -k on ".mwc";
 	setAttr -cb on ".an";
 	setAttr -cb on ".il";
@@ -125136,11 +125234,13 @@ relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightS
 relationship "link" ":lightLinker1" "openPBRSurface1SG.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "openPBRSurface2SG.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "openPBRSurface3SG.message" ":defaultLightSet.message";
+relationship "link" ":lightLinker1" "openPBRSurface4SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "openPBRSurface1SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "openPBRSurface2SG.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" "openPBRSurface3SG.message" ":defaultLightSet.message";
+relationship "shadowLink" ":lightLinker1" "openPBRSurface4SG.message" ":defaultLightSet.message";
 connectAttr "layerManager.dli[0]" "defaultLayer.id";
 connectAttr "renderLayerManager.rlmi[0]" "defaultRenderLayer.rlid";
 connectAttr ":defaultArnoldDenoiser.msg" ":defaultArnoldRenderOptions.imagers" -na
@@ -125417,74 +125517,113 @@ connectAttr "place2dTexture6.vt3" "Dungeon_Door_standardSurface1_Normal_1.vt3";
 connectAttr "place2dTexture6.vc1" "Dungeon_Door_standardSurface1_Normal_1.vc1";
 connectAttr "place2dTexture6.o" "Dungeon_Door_standardSurface1_Normal_1.uv";
 connectAttr "place2dTexture6.ofs" "Dungeon_Door_standardSurface1_Normal_1.fs";
-connectAttr "Dungeon_Floor_standardSurface1_MaskMap_1.oa" "Floor_Mat.b";
+connectAttr "Dungeon_Floor_standardSurface1_Height_1.oa" "Floor_Mat.b";
 connectAttr "Dungeon_Floor_standardSurface1_Normal_1.oc" "Floor_Mat.n";
-connectAttr "Dungeon_Floor_standardSurface1_BaseMap_1.oc" "Floor_Mat.bc";
+connectAttr "Dungeon_Floor_standardSurface1_BaseColor_1.oc" "Floor_Mat.bc";
+connectAttr "Dungeon_Floor_standardSurface1_Roughness_1.oa" "Floor_Mat.sr";
+connectAttr "Dungeon_Floor_standardSurface1_Metallic_1.oa" "Floor_Mat.m";
 connectAttr "Floor_Mat.oc" "openPBRSurface3SG.ss";
+connectAttr "FloorShape.iog" "openPBRSurface3SG.dsm" -na;
 connectAttr "openPBRSurface3SG.msg" "materialInfo3.sg";
 connectAttr "Floor_Mat.msg" "materialInfo3.m";
-connectAttr "Dungeon_Floor_standardSurface1_BaseMap_1.msg" "materialInfo3.t" -na
+connectAttr "Dungeon_Floor_standardSurface1_BaseColor_1.msg" "materialInfo3.t" -na
 		;
-connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Floor_standardSurface1_BaseMap_1.cme"
+connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Floor_standardSurface1_BaseColor_1.cme"
 		;
-connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Floor_standardSurface1_BaseMap_1.cmcf"
+connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Floor_standardSurface1_BaseColor_1.cmcf"
 		;
-connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Floor_standardSurface1_BaseMap_1.cmcp"
+connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Floor_standardSurface1_BaseColor_1.cmcp"
 		;
-connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Floor_standardSurface1_BaseMap_1.ws"
+connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Floor_standardSurface1_BaseColor_1.ws"
 		;
-connectAttr "place2dTexture7.c" "Dungeon_Floor_standardSurface1_BaseMap_1.c";
-connectAttr "place2dTexture7.tf" "Dungeon_Floor_standardSurface1_BaseMap_1.tf";
-connectAttr "place2dTexture7.rf" "Dungeon_Floor_standardSurface1_BaseMap_1.rf";
-connectAttr "place2dTexture7.mu" "Dungeon_Floor_standardSurface1_BaseMap_1.mu";
-connectAttr "place2dTexture7.mv" "Dungeon_Floor_standardSurface1_BaseMap_1.mv";
-connectAttr "place2dTexture7.s" "Dungeon_Floor_standardSurface1_BaseMap_1.s";
-connectAttr "place2dTexture7.wu" "Dungeon_Floor_standardSurface1_BaseMap_1.wu";
-connectAttr "place2dTexture7.wv" "Dungeon_Floor_standardSurface1_BaseMap_1.wv";
-connectAttr "place2dTexture7.re" "Dungeon_Floor_standardSurface1_BaseMap_1.re";
-connectAttr "place2dTexture7.of" "Dungeon_Floor_standardSurface1_BaseMap_1.of";
-connectAttr "place2dTexture7.r" "Dungeon_Floor_standardSurface1_BaseMap_1.ro";
-connectAttr "place2dTexture7.n" "Dungeon_Floor_standardSurface1_BaseMap_1.n";
-connectAttr "place2dTexture7.vt1" "Dungeon_Floor_standardSurface1_BaseMap_1.vt1"
+connectAttr "place2dTexture7.c" "Dungeon_Floor_standardSurface1_BaseColor_1.c";
+connectAttr "place2dTexture7.tf" "Dungeon_Floor_standardSurface1_BaseColor_1.tf"
 		;
-connectAttr "place2dTexture7.vt2" "Dungeon_Floor_standardSurface1_BaseMap_1.vt2"
+connectAttr "place2dTexture7.rf" "Dungeon_Floor_standardSurface1_BaseColor_1.rf"
 		;
-connectAttr "place2dTexture7.vt3" "Dungeon_Floor_standardSurface1_BaseMap_1.vt3"
+connectAttr "place2dTexture7.mu" "Dungeon_Floor_standardSurface1_BaseColor_1.mu"
 		;
-connectAttr "place2dTexture7.vc1" "Dungeon_Floor_standardSurface1_BaseMap_1.vc1"
+connectAttr "place2dTexture7.mv" "Dungeon_Floor_standardSurface1_BaseColor_1.mv"
 		;
-connectAttr "place2dTexture7.o" "Dungeon_Floor_standardSurface1_BaseMap_1.uv";
-connectAttr "place2dTexture7.ofs" "Dungeon_Floor_standardSurface1_BaseMap_1.fs";
-connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Floor_standardSurface1_MaskMap_1.cme"
+connectAttr "place2dTexture7.s" "Dungeon_Floor_standardSurface1_BaseColor_1.s";
+connectAttr "place2dTexture7.wu" "Dungeon_Floor_standardSurface1_BaseColor_1.wu"
 		;
-connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Floor_standardSurface1_MaskMap_1.cmcf"
+connectAttr "place2dTexture7.wv" "Dungeon_Floor_standardSurface1_BaseColor_1.wv"
 		;
-connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Floor_standardSurface1_MaskMap_1.cmcp"
+connectAttr "place2dTexture7.re" "Dungeon_Floor_standardSurface1_BaseColor_1.re"
 		;
-connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Floor_standardSurface1_MaskMap_1.ws"
+connectAttr "place2dTexture7.of" "Dungeon_Floor_standardSurface1_BaseColor_1.of"
 		;
-connectAttr "place2dTexture9.c" "Dungeon_Floor_standardSurface1_MaskMap_1.c";
-connectAttr "place2dTexture9.tf" "Dungeon_Floor_standardSurface1_MaskMap_1.tf";
-connectAttr "place2dTexture9.rf" "Dungeon_Floor_standardSurface1_MaskMap_1.rf";
-connectAttr "place2dTexture9.mu" "Dungeon_Floor_standardSurface1_MaskMap_1.mu";
-connectAttr "place2dTexture9.mv" "Dungeon_Floor_standardSurface1_MaskMap_1.mv";
-connectAttr "place2dTexture9.s" "Dungeon_Floor_standardSurface1_MaskMap_1.s";
-connectAttr "place2dTexture9.wu" "Dungeon_Floor_standardSurface1_MaskMap_1.wu";
-connectAttr "place2dTexture9.wv" "Dungeon_Floor_standardSurface1_MaskMap_1.wv";
-connectAttr "place2dTexture9.re" "Dungeon_Floor_standardSurface1_MaskMap_1.re";
-connectAttr "place2dTexture9.of" "Dungeon_Floor_standardSurface1_MaskMap_1.of";
-connectAttr "place2dTexture9.r" "Dungeon_Floor_standardSurface1_MaskMap_1.ro";
-connectAttr "place2dTexture9.n" "Dungeon_Floor_standardSurface1_MaskMap_1.n";
-connectAttr "place2dTexture9.vt1" "Dungeon_Floor_standardSurface1_MaskMap_1.vt1"
+connectAttr "place2dTexture7.r" "Dungeon_Floor_standardSurface1_BaseColor_1.ro";
+connectAttr "place2dTexture7.n" "Dungeon_Floor_standardSurface1_BaseColor_1.n";
+connectAttr "place2dTexture7.vt1" "Dungeon_Floor_standardSurface1_BaseColor_1.vt1"
 		;
-connectAttr "place2dTexture9.vt2" "Dungeon_Floor_standardSurface1_MaskMap_1.vt2"
+connectAttr "place2dTexture7.vt2" "Dungeon_Floor_standardSurface1_BaseColor_1.vt2"
 		;
-connectAttr "place2dTexture9.vt3" "Dungeon_Floor_standardSurface1_MaskMap_1.vt3"
+connectAttr "place2dTexture7.vt3" "Dungeon_Floor_standardSurface1_BaseColor_1.vt3"
 		;
-connectAttr "place2dTexture9.vc1" "Dungeon_Floor_standardSurface1_MaskMap_1.vc1"
+connectAttr "place2dTexture7.vc1" "Dungeon_Floor_standardSurface1_BaseColor_1.vc1"
 		;
-connectAttr "place2dTexture9.o" "Dungeon_Floor_standardSurface1_MaskMap_1.uv";
-connectAttr "place2dTexture9.ofs" "Dungeon_Floor_standardSurface1_MaskMap_1.fs";
+connectAttr "place2dTexture7.o" "Dungeon_Floor_standardSurface1_BaseColor_1.uv";
+connectAttr "place2dTexture7.ofs" "Dungeon_Floor_standardSurface1_BaseColor_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Floor_standardSurface1_Height_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Floor_standardSurface1_Height_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Floor_standardSurface1_Height_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Floor_standardSurface1_Height_1.ws"
+		;
+connectAttr "place2dTexture8.c" "Dungeon_Floor_standardSurface1_Height_1.c";
+connectAttr "place2dTexture8.tf" "Dungeon_Floor_standardSurface1_Height_1.tf";
+connectAttr "place2dTexture8.rf" "Dungeon_Floor_standardSurface1_Height_1.rf";
+connectAttr "place2dTexture8.mu" "Dungeon_Floor_standardSurface1_Height_1.mu";
+connectAttr "place2dTexture8.mv" "Dungeon_Floor_standardSurface1_Height_1.mv";
+connectAttr "place2dTexture8.s" "Dungeon_Floor_standardSurface1_Height_1.s";
+connectAttr "place2dTexture8.wu" "Dungeon_Floor_standardSurface1_Height_1.wu";
+connectAttr "place2dTexture8.wv" "Dungeon_Floor_standardSurface1_Height_1.wv";
+connectAttr "place2dTexture8.re" "Dungeon_Floor_standardSurface1_Height_1.re";
+connectAttr "place2dTexture8.of" "Dungeon_Floor_standardSurface1_Height_1.of";
+connectAttr "place2dTexture8.r" "Dungeon_Floor_standardSurface1_Height_1.ro";
+connectAttr "place2dTexture8.n" "Dungeon_Floor_standardSurface1_Height_1.n";
+connectAttr "place2dTexture8.vt1" "Dungeon_Floor_standardSurface1_Height_1.vt1";
+connectAttr "place2dTexture8.vt2" "Dungeon_Floor_standardSurface1_Height_1.vt2";
+connectAttr "place2dTexture8.vt3" "Dungeon_Floor_standardSurface1_Height_1.vt3";
+connectAttr "place2dTexture8.vc1" "Dungeon_Floor_standardSurface1_Height_1.vc1";
+connectAttr "place2dTexture8.o" "Dungeon_Floor_standardSurface1_Height_1.uv";
+connectAttr "place2dTexture8.ofs" "Dungeon_Floor_standardSurface1_Height_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Floor_standardSurface1_Metallic_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Floor_standardSurface1_Metallic_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Floor_standardSurface1_Metallic_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Floor_standardSurface1_Metallic_1.ws"
+		;
+connectAttr "place2dTexture9.c" "Dungeon_Floor_standardSurface1_Metallic_1.c";
+connectAttr "place2dTexture9.tf" "Dungeon_Floor_standardSurface1_Metallic_1.tf";
+connectAttr "place2dTexture9.rf" "Dungeon_Floor_standardSurface1_Metallic_1.rf";
+connectAttr "place2dTexture9.mu" "Dungeon_Floor_standardSurface1_Metallic_1.mu";
+connectAttr "place2dTexture9.mv" "Dungeon_Floor_standardSurface1_Metallic_1.mv";
+connectAttr "place2dTexture9.s" "Dungeon_Floor_standardSurface1_Metallic_1.s";
+connectAttr "place2dTexture9.wu" "Dungeon_Floor_standardSurface1_Metallic_1.wu";
+connectAttr "place2dTexture9.wv" "Dungeon_Floor_standardSurface1_Metallic_1.wv";
+connectAttr "place2dTexture9.re" "Dungeon_Floor_standardSurface1_Metallic_1.re";
+connectAttr "place2dTexture9.of" "Dungeon_Floor_standardSurface1_Metallic_1.of";
+connectAttr "place2dTexture9.r" "Dungeon_Floor_standardSurface1_Metallic_1.ro";
+connectAttr "place2dTexture9.n" "Dungeon_Floor_standardSurface1_Metallic_1.n";
+connectAttr "place2dTexture9.vt1" "Dungeon_Floor_standardSurface1_Metallic_1.vt1"
+		;
+connectAttr "place2dTexture9.vt2" "Dungeon_Floor_standardSurface1_Metallic_1.vt2"
+		;
+connectAttr "place2dTexture9.vt3" "Dungeon_Floor_standardSurface1_Metallic_1.vt3"
+		;
+connectAttr "place2dTexture9.vc1" "Dungeon_Floor_standardSurface1_Metallic_1.vc1"
+		;
+connectAttr "place2dTexture9.o" "Dungeon_Floor_standardSurface1_Metallic_1.uv";
+connectAttr "place2dTexture9.ofs" "Dungeon_Floor_standardSurface1_Metallic_1.fs"
+		;
 connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Floor_standardSurface1_Normal_1.cme"
 		;
 connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Floor_standardSurface1_Normal_1.cmcf"
@@ -125515,60 +125654,330 @@ connectAttr "place2dTexture10.vc1" "Dungeon_Floor_standardSurface1_Normal_1.vc1"
 		;
 connectAttr "place2dTexture10.o" "Dungeon_Floor_standardSurface1_Normal_1.uv";
 connectAttr "place2dTexture10.ofs" "Dungeon_Floor_standardSurface1_Normal_1.fs";
-connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Floor_standardSurface1_Roughness_1.cme"
 		;
-connectAttr "place2dTexture10.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Floor_standardSurface1_Roughness_1.cmcf"
 		;
-connectAttr "Dungeon_Door_standardSurface1_BaseMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Floor_standardSurface1_Roughness_1.cmcp"
 		;
-connectAttr "Dungeon_Door_standardSurface1_MaskMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Floor_standardSurface1_Roughness_1.ws"
 		;
-connectAttr "Door_Frame_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+connectAttr "place2dTexture11.c" "Dungeon_Floor_standardSurface1_Roughness_1.c";
+connectAttr "place2dTexture11.tf" "Dungeon_Floor_standardSurface1_Roughness_1.tf"
 		;
-connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
+connectAttr "place2dTexture11.rf" "Dungeon_Floor_standardSurface1_Roughness_1.rf"
 		;
-connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
+connectAttr "place2dTexture11.mu" "Dungeon_Floor_standardSurface1_Roughness_1.mu"
 		;
-connectAttr "Dungeon_Floor_standardSurface1_MaskMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
+connectAttr "place2dTexture11.mv" "Dungeon_Floor_standardSurface1_Roughness_1.mv"
 		;
-connectAttr "place2dTexture6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
+connectAttr "place2dTexture11.s" "Dungeon_Floor_standardSurface1_Roughness_1.s";
+connectAttr "place2dTexture11.wu" "Dungeon_Floor_standardSurface1_Roughness_1.wu"
 		;
-connectAttr "place2dTexture9.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
+connectAttr "place2dTexture11.wv" "Dungeon_Floor_standardSurface1_Roughness_1.wv"
 		;
-connectAttr "openPBRSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
+connectAttr "place2dTexture11.re" "Dungeon_Floor_standardSurface1_Roughness_1.re"
 		;
-connectAttr "Floor_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
+connectAttr "place2dTexture11.of" "Dungeon_Floor_standardSurface1_Roughness_1.of"
 		;
-connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
+connectAttr "place2dTexture11.r" "Dungeon_Floor_standardSurface1_Roughness_1.ro"
+		;
+connectAttr "place2dTexture11.n" "Dungeon_Floor_standardSurface1_Roughness_1.n";
+connectAttr "place2dTexture11.vt1" "Dungeon_Floor_standardSurface1_Roughness_1.vt1"
+		;
+connectAttr "place2dTexture11.vt2" "Dungeon_Floor_standardSurface1_Roughness_1.vt2"
+		;
+connectAttr "place2dTexture11.vt3" "Dungeon_Floor_standardSurface1_Roughness_1.vt3"
+		;
+connectAttr "place2dTexture11.vc1" "Dungeon_Floor_standardSurface1_Roughness_1.vc1"
+		;
+connectAttr "place2dTexture11.o" "Dungeon_Floor_standardSurface1_Roughness_1.uv"
+		;
+connectAttr "place2dTexture11.ofs" "Dungeon_Floor_standardSurface1_Roughness_1.fs"
+		;
+connectAttr "Dungeon_Walls_standardSurface1_Roughness_1.oa" "Walls_Mat.sr";
+connectAttr "Dungeon_Walls_standardSurface1_Normal_1.oc" "Walls_Mat.n";
+connectAttr "Dungeon_Walls_standardSurface1_Metallic_1.oa" "Walls_Mat.m";
+connectAttr "Dungeon_Walls_standardSurface1_Height_1.oa" "Walls_Mat.b";
+connectAttr "Dungeon_Walls_standardSurface1_BaseColor_1.oc" "Walls_Mat.bc";
+connectAttr "Walls_Mat.oc" "openPBRSurface4SG.ss";
+connectAttr "WallShape4.iog" "openPBRSurface4SG.dsm" -na;
+connectAttr "WallShape3.iog" "openPBRSurface4SG.dsm" -na;
+connectAttr "WallShape2.iog" "openPBRSurface4SG.dsm" -na;
+connectAttr "WallShape1.iog" "openPBRSurface4SG.dsm" -na;
+connectAttr "openPBRSurface4SG.msg" "materialInfo4.sg";
+connectAttr "Walls_Mat.msg" "materialInfo4.m";
+connectAttr "Dungeon_Walls_standardSurface1_BaseColor_1.msg" "materialInfo4.t" -na
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Walls_standardSurface1_BaseColor_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Walls_standardSurface1_BaseColor_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Walls_standardSurface1_BaseColor_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Walls_standardSurface1_BaseColor_1.ws"
+		;
+connectAttr "place2dTexture12.c" "Dungeon_Walls_standardSurface1_BaseColor_1.c";
+connectAttr "place2dTexture12.tf" "Dungeon_Walls_standardSurface1_BaseColor_1.tf"
+		;
+connectAttr "place2dTexture12.rf" "Dungeon_Walls_standardSurface1_BaseColor_1.rf"
+		;
+connectAttr "place2dTexture12.mu" "Dungeon_Walls_standardSurface1_BaseColor_1.mu"
+		;
+connectAttr "place2dTexture12.mv" "Dungeon_Walls_standardSurface1_BaseColor_1.mv"
+		;
+connectAttr "place2dTexture12.s" "Dungeon_Walls_standardSurface1_BaseColor_1.s";
+connectAttr "place2dTexture12.wu" "Dungeon_Walls_standardSurface1_BaseColor_1.wu"
+		;
+connectAttr "place2dTexture12.wv" "Dungeon_Walls_standardSurface1_BaseColor_1.wv"
+		;
+connectAttr "place2dTexture12.re" "Dungeon_Walls_standardSurface1_BaseColor_1.re"
+		;
+connectAttr "place2dTexture12.of" "Dungeon_Walls_standardSurface1_BaseColor_1.of"
+		;
+connectAttr "place2dTexture12.r" "Dungeon_Walls_standardSurface1_BaseColor_1.ro"
+		;
+connectAttr "place2dTexture12.n" "Dungeon_Walls_standardSurface1_BaseColor_1.n";
+connectAttr "place2dTexture12.vt1" "Dungeon_Walls_standardSurface1_BaseColor_1.vt1"
+		;
+connectAttr "place2dTexture12.vt2" "Dungeon_Walls_standardSurface1_BaseColor_1.vt2"
+		;
+connectAttr "place2dTexture12.vt3" "Dungeon_Walls_standardSurface1_BaseColor_1.vt3"
+		;
+connectAttr "place2dTexture12.vc1" "Dungeon_Walls_standardSurface1_BaseColor_1.vc1"
+		;
+connectAttr "place2dTexture12.o" "Dungeon_Walls_standardSurface1_BaseColor_1.uv"
+		;
+connectAttr "place2dTexture12.ofs" "Dungeon_Walls_standardSurface1_BaseColor_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Walls_standardSurface1_Height_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Walls_standardSurface1_Height_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Walls_standardSurface1_Height_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Walls_standardSurface1_Height_1.ws"
+		;
+connectAttr "place2dTexture13.c" "Dungeon_Walls_standardSurface1_Height_1.c";
+connectAttr "place2dTexture13.tf" "Dungeon_Walls_standardSurface1_Height_1.tf";
+connectAttr "place2dTexture13.rf" "Dungeon_Walls_standardSurface1_Height_1.rf";
+connectAttr "place2dTexture13.mu" "Dungeon_Walls_standardSurface1_Height_1.mu";
+connectAttr "place2dTexture13.mv" "Dungeon_Walls_standardSurface1_Height_1.mv";
+connectAttr "place2dTexture13.s" "Dungeon_Walls_standardSurface1_Height_1.s";
+connectAttr "place2dTexture13.wu" "Dungeon_Walls_standardSurface1_Height_1.wu";
+connectAttr "place2dTexture13.wv" "Dungeon_Walls_standardSurface1_Height_1.wv";
+connectAttr "place2dTexture13.re" "Dungeon_Walls_standardSurface1_Height_1.re";
+connectAttr "place2dTexture13.of" "Dungeon_Walls_standardSurface1_Height_1.of";
+connectAttr "place2dTexture13.r" "Dungeon_Walls_standardSurface1_Height_1.ro";
+connectAttr "place2dTexture13.n" "Dungeon_Walls_standardSurface1_Height_1.n";
+connectAttr "place2dTexture13.vt1" "Dungeon_Walls_standardSurface1_Height_1.vt1"
+		;
+connectAttr "place2dTexture13.vt2" "Dungeon_Walls_standardSurface1_Height_1.vt2"
+		;
+connectAttr "place2dTexture13.vt3" "Dungeon_Walls_standardSurface1_Height_1.vt3"
+		;
+connectAttr "place2dTexture13.vc1" "Dungeon_Walls_standardSurface1_Height_1.vc1"
+		;
+connectAttr "place2dTexture13.o" "Dungeon_Walls_standardSurface1_Height_1.uv";
+connectAttr "place2dTexture13.ofs" "Dungeon_Walls_standardSurface1_Height_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Walls_standardSurface1_Metallic_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Walls_standardSurface1_Metallic_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Walls_standardSurface1_Metallic_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Walls_standardSurface1_Metallic_1.ws"
+		;
+connectAttr "place2dTexture14.c" "Dungeon_Walls_standardSurface1_Metallic_1.c";
+connectAttr "place2dTexture14.tf" "Dungeon_Walls_standardSurface1_Metallic_1.tf"
+		;
+connectAttr "place2dTexture14.rf" "Dungeon_Walls_standardSurface1_Metallic_1.rf"
+		;
+connectAttr "place2dTexture14.mu" "Dungeon_Walls_standardSurface1_Metallic_1.mu"
+		;
+connectAttr "place2dTexture14.mv" "Dungeon_Walls_standardSurface1_Metallic_1.mv"
+		;
+connectAttr "place2dTexture14.s" "Dungeon_Walls_standardSurface1_Metallic_1.s";
+connectAttr "place2dTexture14.wu" "Dungeon_Walls_standardSurface1_Metallic_1.wu"
+		;
+connectAttr "place2dTexture14.wv" "Dungeon_Walls_standardSurface1_Metallic_1.wv"
+		;
+connectAttr "place2dTexture14.re" "Dungeon_Walls_standardSurface1_Metallic_1.re"
+		;
+connectAttr "place2dTexture14.of" "Dungeon_Walls_standardSurface1_Metallic_1.of"
+		;
+connectAttr "place2dTexture14.r" "Dungeon_Walls_standardSurface1_Metallic_1.ro";
+connectAttr "place2dTexture14.n" "Dungeon_Walls_standardSurface1_Metallic_1.n";
+connectAttr "place2dTexture14.vt1" "Dungeon_Walls_standardSurface1_Metallic_1.vt1"
+		;
+connectAttr "place2dTexture14.vt2" "Dungeon_Walls_standardSurface1_Metallic_1.vt2"
+		;
+connectAttr "place2dTexture14.vt3" "Dungeon_Walls_standardSurface1_Metallic_1.vt3"
+		;
+connectAttr "place2dTexture14.vc1" "Dungeon_Walls_standardSurface1_Metallic_1.vc1"
+		;
+connectAttr "place2dTexture14.o" "Dungeon_Walls_standardSurface1_Metallic_1.uv";
+connectAttr "place2dTexture14.ofs" "Dungeon_Walls_standardSurface1_Metallic_1.fs"
+		;
+connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Walls_standardSurface1_Normal_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Walls_standardSurface1_Normal_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Walls_standardSurface1_Normal_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Walls_standardSurface1_Normal_1.ws"
+		;
+connectAttr "place2dTexture15.c" "Dungeon_Walls_standardSurface1_Normal_1.c";
+connectAttr "place2dTexture15.tf" "Dungeon_Walls_standardSurface1_Normal_1.tf";
+connectAttr "place2dTexture15.rf" "Dungeon_Walls_standardSurface1_Normal_1.rf";
+connectAttr "place2dTexture15.mu" "Dungeon_Walls_standardSurface1_Normal_1.mu";
+connectAttr "place2dTexture15.mv" "Dungeon_Walls_standardSurface1_Normal_1.mv";
+connectAttr "place2dTexture15.s" "Dungeon_Walls_standardSurface1_Normal_1.s";
+connectAttr "place2dTexture15.wu" "Dungeon_Walls_standardSurface1_Normal_1.wu";
+connectAttr "place2dTexture15.wv" "Dungeon_Walls_standardSurface1_Normal_1.wv";
+connectAttr "place2dTexture15.re" "Dungeon_Walls_standardSurface1_Normal_1.re";
+connectAttr "place2dTexture15.of" "Dungeon_Walls_standardSurface1_Normal_1.of";
+connectAttr "place2dTexture15.r" "Dungeon_Walls_standardSurface1_Normal_1.ro";
+connectAttr "place2dTexture15.n" "Dungeon_Walls_standardSurface1_Normal_1.n";
+connectAttr "place2dTexture15.vt1" "Dungeon_Walls_standardSurface1_Normal_1.vt1"
+		;
+connectAttr "place2dTexture15.vt2" "Dungeon_Walls_standardSurface1_Normal_1.vt2"
+		;
+connectAttr "place2dTexture15.vt3" "Dungeon_Walls_standardSurface1_Normal_1.vt3"
+		;
+connectAttr "place2dTexture15.vc1" "Dungeon_Walls_standardSurface1_Normal_1.vc1"
+		;
+connectAttr "place2dTexture15.o" "Dungeon_Walls_standardSurface1_Normal_1.uv";
+connectAttr "place2dTexture15.ofs" "Dungeon_Walls_standardSurface1_Normal_1.fs";
+connectAttr ":defaultColorMgtGlobals.cme" "Dungeon_Walls_standardSurface1_Roughness_1.cme"
+		;
+connectAttr ":defaultColorMgtGlobals.cfe" "Dungeon_Walls_standardSurface1_Roughness_1.cmcf"
+		;
+connectAttr ":defaultColorMgtGlobals.cfp" "Dungeon_Walls_standardSurface1_Roughness_1.cmcp"
+		;
+connectAttr ":defaultColorMgtGlobals.wsn" "Dungeon_Walls_standardSurface1_Roughness_1.ws"
+		;
+connectAttr "place2dTexture16.c" "Dungeon_Walls_standardSurface1_Roughness_1.c";
+connectAttr "place2dTexture16.tf" "Dungeon_Walls_standardSurface1_Roughness_1.tf"
+		;
+connectAttr "place2dTexture16.rf" "Dungeon_Walls_standardSurface1_Roughness_1.rf"
+		;
+connectAttr "place2dTexture16.mu" "Dungeon_Walls_standardSurface1_Roughness_1.mu"
+		;
+connectAttr "place2dTexture16.mv" "Dungeon_Walls_standardSurface1_Roughness_1.mv"
+		;
+connectAttr "place2dTexture16.s" "Dungeon_Walls_standardSurface1_Roughness_1.s";
+connectAttr "place2dTexture16.wu" "Dungeon_Walls_standardSurface1_Roughness_1.wu"
+		;
+connectAttr "place2dTexture16.wv" "Dungeon_Walls_standardSurface1_Roughness_1.wv"
+		;
+connectAttr "place2dTexture16.re" "Dungeon_Walls_standardSurface1_Roughness_1.re"
+		;
+connectAttr "place2dTexture16.of" "Dungeon_Walls_standardSurface1_Roughness_1.of"
+		;
+connectAttr "place2dTexture16.r" "Dungeon_Walls_standardSurface1_Roughness_1.ro"
+		;
+connectAttr "place2dTexture16.n" "Dungeon_Walls_standardSurface1_Roughness_1.n";
+connectAttr "place2dTexture16.vt1" "Dungeon_Walls_standardSurface1_Roughness_1.vt1"
+		;
+connectAttr "place2dTexture16.vt2" "Dungeon_Walls_standardSurface1_Roughness_1.vt2"
+		;
+connectAttr "place2dTexture16.vt3" "Dungeon_Walls_standardSurface1_Roughness_1.vt3"
+		;
+connectAttr "place2dTexture16.vc1" "Dungeon_Walls_standardSurface1_Roughness_1.vc1"
+		;
+connectAttr "place2dTexture16.o" "Dungeon_Walls_standardSurface1_Roughness_1.uv"
+		;
+connectAttr "place2dTexture16.ofs" "Dungeon_Walls_standardSurface1_Roughness_1.fs"
+		;
+connectAttr "Dungeon_Door_Frame_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+		;
+connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+		;
+connectAttr "Door_Frame_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+		;
+connectAttr "openPBRSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+		;
+connectAttr "Dungeon_Door_standardSurface1_BaseMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+		;
+connectAttr "Dungeon_Door_Frame_standardSurface1_BaseMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
+		;
+connectAttr "place2dTexture7.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
+		;
+connectAttr "Dungeon_Floor_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
+		;
+connectAttr "place2dTexture8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
+		;
+connectAttr "Dungeon_Floor_standardSurface1_Height_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
+		;
+connectAttr "place2dTexture9.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
+		;
+connectAttr "Dungeon_Floor_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
+		;
+connectAttr "place2dTexture10.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
 		;
 connectAttr "Dungeon_Floor_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
 		;
-connectAttr "Dungeon_Door_Frame_standardSurface1_BaseMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
+connectAttr "place2dTexture11.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
 		;
-connectAttr "Dungeon_Door_Frame_standardSurface1_MaskMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
+connectAttr "Dungeon_Floor_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
 		;
-connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
+connectAttr "openPBRSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
 		;
-connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
+connectAttr "Walls_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
 		;
-connectAttr "Dungeon_Door_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
+connectAttr "place2dTexture12.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
 		;
-connectAttr "openPBRSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
+connectAttr "Dungeon_Walls_standardSurface1_BaseColor_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
 		;
-connectAttr "Door_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
+connectAttr "place2dTexture13.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
 		;
-connectAttr "Dungeon_Door_Frame_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
+connectAttr "Dungeon_Walls_standardSurface1_Height_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
 		;
-connectAttr "place2dTexture7.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
+connectAttr "place2dTexture14.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
 		;
-connectAttr "Dungeon_Floor_standardSurface1_BaseMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
+connectAttr "Dungeon_Walls_standardSurface1_Metallic_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
+		;
+connectAttr "place2dTexture15.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[24].dn"
+		;
+connectAttr "Dungeon_Walls_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[25].dn"
+		;
+connectAttr "place2dTexture16.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[26].dn"
+		;
+connectAttr "Dungeon_Walls_standardSurface1_Roughness_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[27].dn"
+		;
+connectAttr "Door_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[28].dn"
+		;
+connectAttr "Dungeon_Door_standardSurface1_MaskMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[29].dn"
+		;
+connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[30].dn"
+		;
+connectAttr "place2dTexture6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[31].dn"
+		;
+connectAttr "Floor_Mat.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[32].dn"
+		;
+connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[33].dn"
+		;
+connectAttr "openPBRSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[34].dn"
+		;
+connectAttr "Dungeon_Door_standardSurface1_Normal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[35].dn"
+		;
+connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[36].dn"
+		;
+connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[37].dn"
+		;
+connectAttr "Dungeon_Door_Frame_standardSurface1_MaskMap_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[38].dn"
+		;
+connectAttr "place2dTexture1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[39].dn"
 		;
 connectAttr "openPBRSurface1SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface2SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface3SG.pa" ":renderPartition.st" -na;
+connectAttr "openPBRSurface4SG.pa" ":renderPartition.st" -na;
 connectAttr "Door_Frame_Mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "Door_Mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "Floor_Mat.msg" ":defaultShaderList1.s" -na;
+connectAttr "Walls_Mat.msg" ":defaultShaderList1.s" -na;
 connectAttr "place2dTexture1.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture2.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture3.msg" ":defaultRenderUtilityList1.u" -na;
@@ -125576,8 +125985,15 @@ connectAttr "place2dTexture4.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture5.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture6.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture7.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture8.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture9.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "place2dTexture10.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture11.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture12.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture13.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture14.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture15.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "place2dTexture16.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "Dungeon_Door_Frame_standardSurface1_BaseMap_1.msg" ":defaultTextureList1.tx"
 		 -na;
@@ -125591,15 +126007,24 @@ connectAttr "Dungeon_Door_standardSurface1_MaskMap_1.msg" ":defaultTextureList1.
 		 -na;
 connectAttr "Dungeon_Door_standardSurface1_Normal_1.msg" ":defaultTextureList1.tx"
 		 -na;
-connectAttr "Dungeon_Floor_standardSurface1_BaseMap_1.msg" ":defaultTextureList1.tx"
+connectAttr "Dungeon_Floor_standardSurface1_BaseColor_1.msg" ":defaultTextureList1.tx"
 		 -na;
-connectAttr "Dungeon_Floor_standardSurface1_MaskMap_1.msg" ":defaultTextureList1.tx"
+connectAttr "Dungeon_Floor_standardSurface1_Height_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Dungeon_Floor_standardSurface1_Metallic_1.msg" ":defaultTextureList1.tx"
 		 -na;
 connectAttr "Dungeon_Floor_standardSurface1_Normal_1.msg" ":defaultTextureList1.tx"
 		 -na;
-connectAttr "WallShape4.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "WallShape3.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "WallShape2.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "WallShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "FloorShape.iog" ":initialShadingGroup.dsm" -na;
+connectAttr "Dungeon_Floor_standardSurface1_Roughness_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Dungeon_Walls_standardSurface1_BaseColor_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Dungeon_Walls_standardSurface1_Height_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Dungeon_Walls_standardSurface1_Metallic_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Dungeon_Walls_standardSurface1_Normal_1.msg" ":defaultTextureList1.tx"
+		 -na;
+connectAttr "Dungeon_Walls_standardSurface1_Roughness_1.msg" ":defaultTextureList1.tx"
+		 -na;
 // End of Dungeon_Room.ma
