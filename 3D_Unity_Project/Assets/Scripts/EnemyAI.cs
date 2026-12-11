@@ -221,7 +221,7 @@ public class EnemyAI : MonoBehaviour
 
         if (distance <= attackRange)
         {
-            playerHealth.TakeDamage(10);
+            playerHealth.TakeDamage(1);
             Debug.Log("Player took 10 damage!");
         }
         else

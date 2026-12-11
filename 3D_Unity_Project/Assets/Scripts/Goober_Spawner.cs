@@ -16,13 +16,13 @@ public class Goober_Spawner : MonoBehaviour
 
     [SerializeField][NonReorderable]WaveContent[] waves;
     int currentWave = 0;
-    float spawnRange = 10;
+    float spawnRange = 5;
     public EnemyHealth enemyHealth;
     public List <GameObject> currentGoober;
 
     void Start()
     {
-        enemyHealth = GetComponent<EnemyHealth>();
+        enemyHealth = GameObject.Find("Goober").GetComponent<EnemyHealth>();
         SpawnGoobers();
     }
 

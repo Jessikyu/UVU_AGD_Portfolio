@@ -24,10 +24,7 @@ public class Material_Manager : MonoBehaviour
 
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Space))
-        {
-            AddMaterials(10);
-        }
+       
     }
 
     public void AddMaterials(int amount)

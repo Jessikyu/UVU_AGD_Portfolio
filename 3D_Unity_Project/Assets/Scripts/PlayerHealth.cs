@@ -18,11 +18,6 @@ public class PlayerHealth : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.X))
-        {
-            TakeDamage(1);
-        }
-
         if (currentHealth <= 0)
         {
             UnityEngine.SceneManagement.SceneManager.LoadScene("Main_Menu");
